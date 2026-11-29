@@ -1,0 +1,22 @@
+{
+  "name": "ai-gap-miner",
+  "version": "0.1.1",
+  "private": true,
+  "description": "AI 缺口挖掘助手 MVP：本地 Node 服务 + 原生网页",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "fixtures": "node scripts/make-fixtures.js",
+    "smoke": "node scripts/smoke.js",
+    "test": "node --test ../tests/unit.test.js"
+  },
+  "dependencies": {
+    "busboy": "^1.6.0",
+    "pdfjs-dist": "^4.10.38"
+  },
+  "devDependencies": {
+    "pdfkit": "^0.15.0"
+  }
+}

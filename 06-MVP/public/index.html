@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="csrf-token" content="__CSRF_TOKEN__">
+<title>AI 缺口挖掘助手</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="app-header">
+  <div class="header-inner">
+    <div class="brand"><span class="brand-mark">缺</span>AI 缺口挖掘助手</div>
+    <nav class="steps" id="steps" aria-label="步骤">
+      <button type="button" class="step" data-step="config"><span class="num">1</span>配置</button>
+      <span class="sep" aria-hidden="true">›</span>
+      <button type="button" class="step" data-step="upload"><span class="num">2</span>文献</button>
+      <span class="sep" aria-hidden="true">›</span>
+      <button type="button" class="step" data-step="progress"><span class="num">3</span>分析</button>
+      <span class="sep" aria-hidden="true">›</span>
+      <button type="button" class="step" data-step="results"><span class="num">4</span>结果</button>
+    </nav>
+    <div class="header-actions">
+      <span id="mockBadge" class="pill ok" hidden>Mock 模式</span>
+      <button type="button" id="btnHeaderSettings" class="ghost">设置</button>
+      <button type="button" id="btnHeaderClear" class="ghost">清空任务</button>
+    </div>
+  </div>
+</header>
+
+<main class="app-main">
+  <!-- 1. 配置 -->
+  <section id="view-config" class="view">
+    <div class="card narrow">
+      <h1>配置模型 API</h1>
+      <p class="muted">Key 只保存在本机 %APPDATA%\AI-Gap-Miner\config.json，不会写入页面源码、URL 或日志；界面只显示掩码。</p>
+      <div id="mockBanner" class="banner ok" hidden></div>
+      <label for="provider">服务商</label>
+      <select id="provider">
+        <option value="deepseek">DeepSeek</option>
+        <option value="qwen">通义千问（阿里云）</option>
+        <option value="kimi">Kimi（月之暗面）</option>
+        <option value="custom">自定义（OpenAI 兼容）</option>
+      </select>
+      <label for="baseUrl">Base URL</label>
+      <input id="baseUrl" type="text" autocomplete="off" spellcheck="false" placeholder="https://api.deepseek.com/v1">
+      <p class="hint">远程 Base URL 必须使用 HTTPS；只有 http://127.0.0.1 或 http://localhost 允许 http。内网与元数据地址会被拒绝。</p>
+      <label for="model">模型名</label>
+      <input id="model" type="text" autocomplete="off" spellcheck="false" placeholder="deepseek-chat">
+      <label for="apiKey">API Key</label>
+      <input id="apiKey" type="password" autocomplete="off" placeholder="sk-...">
+      <p id="keyState" class="hint">尚未保存 Key</p>
+      <div class="row wrap mt">
+        <button type="button" id="btnTest">测试连接</button>
+        <button type="button" id="btnSaveConfig" class="primary">保存并进入文献选择</button>
+        <button type="button" id="btnClearKey" class="ghost">清除 Key</button>
+        <button type="button" id="btnGoUpload" class="ghost" hidden>进入文献选择</button>
+      </div>
+      <div id="configStatus" class="status-line" role="status">尚未配置。填写 Base URL、模型名与 Key 后点「测试连接」。</div>
+    </div>
+  </section>
+
+  <!-- 2. 文献 -->
+  <section id="view-upload" class="view">
+    <div class="card">
+      <div class="row between wrap">
+        <div>
+          <h1>选择文献</h1>
+          <p class="muted">一次导入 1–100 篇文本型 PDF；扫描件、加密件、损坏件会标红并跳过，不阻断整批。CAJ 需先转换为 PDF。</p>
+        </div>
+        <span class="pill">单文件 ≤50 MB · 单任务 ≤500 MB</span>
+      </div>
+
+      <div id="dropzone" class="dropzone">
+        <p class="dropzone-title">把 PDF 拖到这里，或</p>
+        <div class="row center wrap">
+          <button type="button" id="btnChoose" class="primary">选择 PDF</button>
+          <span class="hint">支持 .pdf；.caj 会提示先转 PDF</span>
+        </div>
+        <input id="fileInput" type="file" accept=".pdf,.caj" multiple hidden>
+      </div>
+
+      <div id="fileSummary" class="file-summary"><span class="pill">尚未选择文献</span></div>
+
+      <div id="uploadProgressWrap" class="upload-progress" hidden>
+        <progress id="uploadProgress" max="100" value="0"></progress>
+        <span id="uploadProgressText" class="hint">上传中…</span>
+      </div>
+
+      <div class="file-list-wrap">
+        <table>
+          <thead>
+            <tr><th class="col-name">文件名</th><th>大小</th><th>页数</th><th>状态</th><th class="col-action">操作</th></tr>
+          </thead>
+          <tbody id="fileTableBody">
+            <tr><td colspan="5" class="table-empty">还没有文献。选择 PDF 或拖入文件。</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="row between wrap mt">
+        <button type="button" id="btnBackConfig" class="ghost">上一步</button>
+        <div class="row wrap end">
+          <span id="uploadHint" class="hint"></span>
+          <button type="button" id="btnClearTask" class="ghost">清空本次任务</button>
+          <button type="button" id="btnStart" class="primary" disabled>开始分析</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 进度 -->
+  <section id="view-progress" class="view">
+    <div class="card progress-wrap">
+      <div class="row between wrap">
+        <div>
+          <h1>正在分析</h1>
+          <p class="muted" id="progressSub">准备中…</p>
+        </div>
+        <span class="pill warn" id="progressPercent">0%</span>
+      </div>
+      <progress id="progressBar" class="progress-bar" max="100" value="0"></progress>
+      <div class="phase-steps" id="phaseSteps">
+        <span class="phase" data-phase="parse">解析</span>
+        <span class="phase" data-phase="extract">抽取</span>
+        <span class="phase" data-phase="compare">比对</span>
+        <span class="phase" data-phase="generate">生成</span>
+      </div>
+      <div class="progress-stats">
+        <div class="stat"><div class="k">总文献</div><div class="v" id="statTotal">0</div></div>
+        <div class="stat"><div class="k">已解析</div><div class="v" id="statParsed">0</div></div>
+        <div class="stat"><div class="k">解析失败</div><div class="v" id="statParseFailed">0</div></div>
+        <div class="stat"><div class="k">已抽取</div><div class="v" id="statExtracted">0</div></div>
+        <div class="stat"><div class="k">抽取失败</div><div class="v" id="statExtractFailed">0</div></div>
+      </div>
+      <div class="current-paper" id="currentPaper">等待开始…</div>
+      <div class="log" id="progressLog" aria-live="polite"></div>
+      <div class="row between wrap mt">
+        <span id="sseState" class="hint"></span>
+        <button type="button" id="btnStop" class="danger" disabled>停止分析</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 结果 -->
+  <section id="view-results" class="view">
+    <div class="results-head">
+      <div>
+        <h1>选题初筛结果</h1>
+        <p class="muted" id="resultMeta">—</p>
+      </div>
+      <div class="row wrap">
+        <button type="button" id="btnCopy" class="primary">复制结果</button>
+        <button type="button" id="btnRestart" class="ghost">重新开始</button>
+      </div>
+    </div>
+    <div id="resultBanners"></div>
+    <div class="results-grid" id="resultsGrid">
+      <aside class="panel gaps-panel">
+        <h2>研究缺口</h2>
+        <p class="hint panel-hint">按 A/B/C 筛选；点缺口联动选题。</p>
+        <div id="gapFilter" class="gap-filter" role="group" aria-label="缺口类型筛选"></div>
+        <div id="gapDetail" class="gap-detail" hidden></div>
+        <div id="gapList"></div>
+      </aside>
+      <section class="panel topics-panel">
+        <h2>候选选题</h2>
+        <p class="hint panel-hint">每个合格选题至少 2 条有效证据；证据不足项不计入合格选题。</p>
+        <div id="topicList"></div>
+      </section>
+      <aside class="panel evidence-panel" id="evidencePanel">
+        <div class="panel-head">
+          <h2>证据 / 原文</h2>
+          <button type="button" id="btnCloseDrawer" class="ghost btn-sm drawer-close">关闭</button>
+        </div>
+        <div id="evidencePanelBody">
+          <div class="evidence-empty">从中间选择一个选题，再点证据查看原文。</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <p class="footer-note"><span id="footerBuild">build —</span> · 本地运行 · 仅监听 127.0.0.1 · 无遥测</p>
+</main>
+
+<div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<dialog id="copyDialog" class="copy-dialog">
+  <form method="dialog" class="dialog-form">
+    <h2>复制失败，请手动全选复制</h2>
+    <p class="hint">浏览器拒绝了剪贴板写入。下面的文本已全选，可按 Ctrl+C 复制。</p>
+    <textarea id="copyText" rows="16" readonly></textarea>
+    <div class="row end">
+      <button type="submit" class="primary">关闭</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="/app.js" defer></script>
+</body>
+</html>

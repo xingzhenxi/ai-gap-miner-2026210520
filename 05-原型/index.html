@@ -1,0 +1,1046 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 缺口挖掘助手 · 交互原型 v0.1</title>
+<style>
+  :root{
+    --bg:#f4f6fa; --panel:#ffffff; --ink:#1f2937; --muted:#6b7280; --line:#e5e7eb;
+    --brand:#2563eb; --brand-2:#1d4ed8; --brand-soft:#eff6ff;
+    --green:#059669; --green-soft:#ecfdf5; --amber:#d97706; --amber-soft:#fffbeb;
+    --red:#dc2626; --red-soft:#fef2f2; --purple:#7c3aed; --purple-soft:#f5f3ff;
+    --shadow:0 8px 24px rgba(15,23,42,.08); --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:linear-gradient(180deg,#f8fafc 0%,var(--bg) 260px);
+    color:var(--ink); font-family:"Segoe UI","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    font-size:14px; line-height:1.6; min-height:100vh;
+  }
+  button{font:inherit;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink);
+    padding:9px 16px;border-radius:10px;transition:.16s ease;white-space:nowrap}
+  button:hover{border-color:#cbd5e1;background:#f8fafc}
+  button:focus-visible{outline:3px solid rgba(37,99,235,.28);outline-offset:2px}
+  button.primary{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+  button.primary:hover{background:var(--brand-2);border-color:var(--brand-2)}
+  button.ghost{background:transparent}
+  button.danger{color:var(--red);border-color:#fecaca;background:var(--red-soft)}
+  button:disabled{opacity:.45;cursor:not-allowed;background:#f3f4f6}
+  input,select{font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);
+    border-radius:10px;padding:10px 12px;width:100%}
+  input:focus,select:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(37,99,235,.12)}
+  label{display:block;font-weight:600;margin:14px 0 6px}
+  h1{font-size:22px;margin:0 0 6px}
+  h2{font-size:16px;margin:0 0 12px}
+  p{margin:6px 0}
+  .muted{color:var(--muted)}
+  .hint{color:var(--muted);font-size:12.5px}
+  .app-header{
+    position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{max-width:1480px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;gap:24px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;white-space:nowrap}
+  .brand-mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),#7c3aed);
+    color:#fff;display:grid;place-items:center;font-size:15px;font-weight:800}
+  .steps{display:flex;align-items:center;gap:6px;flex:1;justify-content:center}
+  .step{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:13px;padding:6px 10px;border-radius:999px}
+  .step .num{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;
+    background:#e5e7eb;color:#64748b;font-size:12px;font-weight:700}
+  .step.active{background:var(--brand-soft);color:var(--brand);font-weight:600}
+  .step.active .num{background:var(--brand);color:#fff}
+  .step.done .num{background:var(--green);color:#fff}
+  .sep{color:#cbd5e1}
+  .header-actions{display:flex;gap:8px}
+  .app-main{max-width:1480px;margin:0 auto;padding:26px 28px 60px}
+  .view{display:none}
+  .view.active{display:block;animation:fade .18s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:26px}
+  .card.narrow{max-width:640px;margin:40px auto}
+  .row{display:flex;align-items:center;gap:10px}
+  .row.between{justify-content:space-between}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .status-line{margin-top:14px;padding:10px 12px;border-radius:10px;font-size:13px;background:#f8fafc;color:var(--muted)}
+  .status-line.ok{background:var(--green-soft);color:#065f46}
+  .status-line.err{background:var(--red-soft);color:#991b1b}
+  .dropzone{border:2px dashed #cbd5e1;border-radius:14px;padding:26px;text-align:center;
+    background:#fbfdff;transition:.16s}
+  .dropzone.drag{border-color:var(--brand);background:var(--brand-soft)}
+  .dropzone .row{justify-content:center;flex-wrap:wrap}
+  .file-summary{display:flex;gap:10px;align-items:center;margin:16px 0 10px;flex-wrap:wrap}
+  .pill{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600;background:#f1f5f9;color:#475569}
+  .pill.ok{background:var(--green-soft);color:#047857}
+  .pill.warn{background:var(--amber-soft);color:#b45309}
+  .pill.err{background:var(--red-soft);color:#b91c1c}
+  .file-list-wrap{max-height:360px;overflow:auto;border:1px solid var(--line);border-radius:12px}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #f1f5f9;vertical-align:top}
+  th{position:sticky;top:0;background:#f8fafc;color:#475569;font-weight:600;z-index:1}
+  tr:last-child td{border-bottom:none}
+  .file-name{font-weight:500;max-width:520px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .table-empty{padding:28px;text-align:center;color:var(--muted)}
+  .btn-sm{padding:5px 10px;font-size:12px;border-radius:8px}
+  .progress-wrap{max-width:880px;margin:10px auto}
+  .progress-bar{height:12px;background:#e5e7eb;border-radius:999px;overflow:hidden;margin:20px 0 10px}
+  .progress-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--brand),#7c3aed);transition:width .2s}
+  .progress-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+  .stat{background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  .stat .k{font-size:12px;color:var(--muted)}
+  .stat .v{font-size:20px;font-weight:700;margin-top:2px}
+  .phase-steps{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 18px}
+  .phase{padding:6px 12px;border-radius:999px;background:#f1f5f9;color:var(--muted);font-size:12.5px}
+  .phase.active{background:var(--brand);color:#fff}
+  .phase.done{background:var(--green-soft);color:#047857}
+  .current-paper{font-size:13px;color:#334155;background:#f8fafc;border-radius:10px;padding:10px 12px;margin:10px 0}
+  .log{max-height:170px;overflow:auto;background:#0f172a;color:#cbd5e1;border-radius:12px;padding:12px 14px;
+    font-family:Consolas,"Courier New",monospace;font-size:12px;line-height:1.7}
+  .log div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .results-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:14px;flex-wrap:wrap}
+  .banner{padding:12px 16px;border-radius:12px;background:var(--brand-soft);color:#1e40af;font-size:13px;margin-bottom:14px}
+  .banner.warn{background:var(--amber-soft);color:#92400e}
+  .banner.ok{background:var(--green-soft);color:#065f46}
+  .results-grid{display:grid;grid-template-columns:290px minmax(360px,1fr) 430px;gap:16px;align-items:start}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+    padding:18px;min-height:520px;max-height:calc(100vh - 190px);overflow:auto}
+  .gap-item{width:100%;text-align:left;border:1px solid var(--line);border-radius:12px;padding:11px 12px;
+    margin-bottom:8px;background:#fff;white-space:normal}
+  .gap-item:hover{background:#f8fafc}
+  .gap-item.selected{border-color:var(--brand);background:var(--brand-soft);box-shadow:0 0 0 2px rgba(37,99,235,.08)}
+  .gap-top{display:flex;gap:7px;align-items:center;margin-bottom:4px;flex-wrap:wrap}
+  .badge{display:inline-flex;align-items:center;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:700}
+  .badge.A{background:var(--brand-soft);color:#1d4ed8}
+  .badge.B{background:var(--amber-soft);color:#b45309}
+  .badge.C{background:var(--purple-soft);color:#6d28d9}
+  .badge.ok{background:var(--green-soft);color:#047857}
+  .badge.warn{background:var(--amber-soft);color:#b45309}
+  .badge.muted{background:#f1f5f9;color:#475569}
+  .gap-title{font-weight:600;font-size:13px;line-height:1.45}
+  .gap-meta{font-size:11.5px;color:var(--muted);margin-top:4px}
+  .topic-card{border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px;background:#fff;cursor:pointer;transition:.16s}
+  .topic-card:hover{border-color:#bfdbfe;box-shadow:0 6px 18px rgba(37,99,235,.08)}
+  .topic-card.selected{border-color:var(--brand);box-shadow:0 0 0 3px rgba(37,99,235,.1)}
+  .topic-card.insufficient{background:#fffdf5;border-color:#fde68a}
+  .topic-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+  .topic-title{font-size:15px;font-weight:700;line-height:1.45;margin:0}
+  .topic-gap{font-size:12px;color:var(--muted);margin:6px 0 10px}
+  .kv{display:grid;grid-template-columns:76px 1fr;gap:4px 10px;font-size:12.5px;line-height:1.6}
+  .kv .k{color:var(--muted)}
+  .topic-foot{display:flex;justify-content:space-between;align-items:center;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:12px;color:var(--muted)}
+  .evidence-empty{color:var(--muted);padding:20px 4px;font-size:13px}
+  .evidence-topic-title{font-weight:700;font-size:14px;margin-bottom:8px}
+  .evidence-chip{width:100%;text-align:left;border:1px solid var(--line);border-radius:10px;padding:9px 10px;
+    margin-bottom:8px;background:#fff;white-space:normal;font-size:12.5px}
+  .evidence-chip:hover{border-color:var(--brand);background:var(--brand-soft)}
+  .evidence-chip .src{color:var(--muted);font-size:11.5px;display:block;margin-top:3px}
+  .negative-box{background:var(--purple-soft);border:1px solid #ddd6fe;border-radius:12px;padding:12px;margin:10px 0;font-size:12.5px}
+  .negative-box b{color:#6d28d9}
+  .pdf-shell{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:12px}
+  .pdf-toolbar{display:flex;justify-content:space-between;align-items:center;background:#f8fafc;padding:8px 12px;
+    border-bottom:1px solid var(--line);font-size:12px;color:var(--muted);gap:8px}
+  .pdf-page{background:#fff;padding:26px 30px;font-family:Georgia,"Times New Roman","SimSun",serif;
+    font-size:13.5px;line-height:1.95;color:#111827;max-height:520px;overflow:auto}
+  .pdf-page h3{font-size:15px;text-align:center;margin:0 0 4px;font-family:inherit}
+  .pdf-page .authors{text-align:center;color:#4b5563;font-size:12px;margin-bottom:18px}
+  .pdf-page p{margin:0 0 12px;text-indent:2em}
+  .pdf-page mark{background:#fde68a;padding:1px 2px;border-radius:3px}
+  .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);opacity:0;
+    background:#0f172a;color:#fff;padding:10px 16px;border-radius:10px;font-size:13px;z-index:99;
+    transition:.22s;pointer-events:none;max-width:80vw}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  .toast.err{background:#991b1b}
+  .toast.ok{background:#065f46}
+  .footer-note{text-align:center;color:#94a3b8;font-size:12px;margin-top:26px}
+  @media (max-width:1200px){
+    .results-grid{grid-template-columns:260px 1fr}
+    .results-grid .evidence{grid-column:1 / -1;max-height:none;min-height:320px}
+  }
+  @media (max-width:820px){
+    .header-inner{padding:12px 16px;flex-wrap:wrap}
+    .steps{order:3;width:100%;justify-content:flex-start;overflow:auto}
+    .app-main{padding:18px 14px 50px}
+    .results-grid{grid-template-columns:1fr}
+    .grid-2{grid-template-columns:1fr}
+    .progress-stats{grid-template-columns:1fr 1fr}
+    .card{padding:18px}
+  }
+</style>
+</head>
+<body>
+<header class="app-header">
+  <div class="header-inner">
+    <div class="brand"><span class="brand-mark">缺</span>AI 缺口挖掘助手</div>
+    <nav class="steps" aria-label="步骤">
+      <div class="step" data-step="config"><span class="num">1</span>配置</div><span class="sep">›</span>
+      <div class="step" data-step="upload"><span class="num">2</span>文献</div><span class="sep">›</span>
+      <div class="step" data-step="progress"><span class="num">3</span>分析</div><span class="sep">›</span>
+      <div class="step" data-step="results"><span class="num">4</span>结果</div>
+    </nav>
+    <div class="header-actions">
+      <button type="button" id="btnHeaderSettings" class="ghost">设置</button>
+      <button type="button" id="btnHeaderReset" class="ghost">清空</button>
+    </div>
+  </div>
+</header>
+
+<main class="app-main">
+  <!-- 1. 配置 -->
+  <section id="view-config" class="view active">
+    <div class="card narrow">
+      <h1>配置模型 API</h1>
+      <p class="muted">这是交互原型：不会发起真实请求。Key 只保存在当前页面内存，刷新即失效。</p>
+      <label for="provider">服务商</label>
+      <select id="provider">
+        <option value="deepseek">DeepSeek</option>
+        <option value="qwen">通义千问（阿里云）</option>
+        <option value="kimi">Kimi（月之暗面）</option>
+        <option value="custom">自定义（OpenAI 兼容）</option>
+      </select>
+      <label for="baseUrl">Base URL</label>
+      <input id="baseUrl" value="https://api.deepseek.com/v1" autocomplete="off">
+      <label for="model">模型名</label>
+      <input id="model" value="deepseek-chat" autocomplete="off">
+      <label for="apiKey">API Key</label>
+      <input id="apiKey" type="password" placeholder="sk-..." autocomplete="off">
+      <div class="row" style="margin-top:16px;flex-wrap:wrap">
+        <button type="button" id="btnTest">测试连接</button>
+        <button type="button" id="btnSaveConfig" class="primary">保存并下一步</button>
+        <button type="button" id="btnClearKey" class="ghost">清除 Key</button>
+      </div>
+      <div id="configStatus" class="status-line">尚未配置。填写 Key 后点「测试连接」。</div>
+    </div>
+  </section>
+
+  <!-- 2. 文献 -->
+  <section id="view-upload" class="view">
+    <div class="card">
+      <div class="row between" style="align-items:flex-start">
+        <div>
+          <h1>选择文献</h1>
+          <p class="muted">原型只显示文件清单，不解析正文；分析结果使用内置示例数据。</p>
+        </div>
+        <span class="pill">支持 .pdf；.caj 需先转 PDF</span>
+      </div>
+      <div id="dropzone" class="dropzone" style="margin-top:16px">
+        <p style="font-weight:600;margin-bottom:10px">把 PDF 拖到这里，或</p>
+        <div class="row">
+          <button type="button" id="btnChoose" class="primary">选择 PDF</button>
+          <button type="button" id="btnSample" class="ghost">载入示例 30 篇</button>
+        </div>
+        <input id="fileInput" type="file" accept=".pdf,.caj" multiple hidden>
+        <p class="hint" style="margin-top:10px">1–100 篇；单文件 ≤50 MB；示例数据用于演示流程。</p>
+      </div>
+      <div id="fileSummary" class="file-summary"><span class="pill">尚未选择文献</span></div>
+      <div class="file-list-wrap">
+        <table>
+          <thead><tr><th style="width:52%">文件名</th><th>大小</th><th>页数</th><th>状态</th><th style="width:70px">操作</th></tr></thead>
+          <tbody id="fileTableBody"><tr><td colspan="5" class="table-empty">还没有文献。选择 PDF 或载入示例。</td></tr></tbody>
+        </table>
+      </div>
+      <div class="row between" style="margin-top:16px">
+        <button type="button" id="btnBackConfig" class="ghost">上一步</button>
+        <div class="row">
+          <span id="uploadHint" class="hint"></span>
+          <button type="button" id="btnStart" class="primary" disabled>开始分析</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 进度 -->
+  <section id="view-progress" class="view">
+    <div class="card progress-wrap">
+      <div class="row between">
+        <div><h1>正在分析</h1><p class="muted" id="progressSub">准备中…</p></div>
+        <span class="pill warn" id="progressPercent">0%</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="phase-steps" id="phaseSteps">
+        <span class="phase active" data-phase="parse">解析</span>
+        <span class="phase" data-phase="extract">抽取</span>
+        <span class="phase" data-phase="compare">比对</span>
+        <span class="phase" data-phase="generate">生成</span>
+      </div>
+      <div class="progress-stats">
+        <div class="stat"><div class="k">总文献</div><div class="v" id="statTotal">0</div></div>
+        <div class="stat"><div class="k">已解析</div><div class="v" id="statParsed">0</div></div>
+        <div class="stat"><div class="k">解析失败</div><div class="v" id="statFailed">0</div></div>
+        <div class="stat"><div class="k">已抽取</div><div class="v" id="statExtracted">0</div></div>
+      </div>
+      <div class="current-paper" id="currentPaper">等待开始…</div>
+      <div class="log" id="progressLog" aria-live="polite"></div>
+      <div class="row" style="margin-top:14px;justify-content:flex-end">
+        <button type="button" id="btnStop" class="danger">停止分析</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 结果 -->
+  <section id="view-results" class="view">
+    <div class="results-head">
+      <div>
+        <h1>选题初筛结果</h1>
+        <p class="muted" id="resultMeta">—</p>
+      </div>
+      <div class="row">
+        <button type="button" id="btnCopy" class="primary">复制结果</button>
+        <button type="button" id="btnRestart" class="ghost">重新开始</button>
+      </div>
+    </div>
+    <div id="resultBanner" class="banner">分析完成（演示数据）。</div>
+    <div class="results-grid">
+      <aside class="panel gaps">
+        <h2>研究缺口</h2>
+        <div id="gapList"></div>
+      </aside>
+      <section class="panel topics">
+        <h2>候选选题</h2>
+        <p class="hint" style="margin-top:-6px;margin-bottom:10px">点击选题查看证据；证据不足项不计入合格选题。</p>
+        <div id="topicList"></div>
+      </section>
+      <aside class="panel evidence">
+        <h2>证据 / 原文</h2>
+        <div id="evidencePanel"><div class="evidence-empty">从中间选择一个选题，再点证据查看原文。</div></div>
+      </aside>
+    </div>
+  </section>
+
+  <p class="footer-note">交互原型 v0.1 · 示例数据 · 不连接真实模型 · 不解析真实 PDF</p>
+</main>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  "use strict";
+
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+
+  const state = {
+    config: { provider: "deepseek", baseUrl: "https://api.deepseek.com/v1", model: "deepseek-chat", apiKey: "" },
+    configSaved: false,
+    papers: [],
+    analysis: { running: false, stopped: false, progress: 0, phase: "parse", total: 0, parsed: 0, failed: 0, extracted: 0, timer: null, log: [] },
+    selectedGap: "all",
+    selectedTopic: "t1",
+    selectedEvidence: null,
+    started: false
+  };
+
+  function showToast(msg, type = "") {
+    const el = $("#toast");
+    el.textContent = msg;
+    el.className = "toast show " + type;
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(() => { el.className = "toast"; }, 2600);
+  }
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+
+  function fmtSize(bytes) {
+    if (bytes == null) return "—";
+    if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(0) + " KB";
+    return (bytes / 1024 / 1024).toFixed(1) + " MB";
+  }
+
+  function showView(name) {
+    $$(".view").forEach(v => v.classList.remove("active"));
+    const view = $("#view-" + name);
+    if (view) view.classList.add("active");
+    const order = ["config", "upload", "progress", "results"];
+    const idx = order.indexOf(name);
+    $$(".step").forEach(s => {
+      const si = order.indexOf(s.dataset.step);
+      s.classList.toggle("active", s.dataset.step === name);
+      s.classList.toggle("done", si < idx);
+    });
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  // ---------- 配置 ----------
+  const presets = {
+    deepseek: { baseUrl: "https://api.deepseek.com/v1", model: "deepseek-chat" },
+    qwen: { baseUrl: "https://dashscope.aliyuncs.com/compatible-mode/v1", model: "qwen-plus" },
+    kimi: { baseUrl: "https://api.moonshot.cn/v1", model: "moonshot-v1-8k" },
+    custom: { baseUrl: "", model: "" }
+  };
+
+  $("#provider").addEventListener("change", e => {
+    const p = presets[e.target.value] || presets.custom;
+    $("#baseUrl").value = p.baseUrl;
+    $("#model").value = p.model;
+  });
+
+  function setConfigStatus(msg, type = "") {
+    const el = $("#configStatus");
+    el.textContent = msg;
+    el.className = "status-line " + type;
+  }
+
+  function readConfigFromForm() {
+    state.config.provider = $("#provider").value;
+    state.config.baseUrl = $("#baseUrl").value.trim();
+    state.config.model = $("#model").value.trim();
+    const key = $("#apiKey").value.trim();
+    if (key) state.config.apiKey = key;
+  }
+
+  $("#btnTest").addEventListener("click", () => {
+    readConfigFromForm();
+    const key = state.config.apiKey;
+    if (!state.config.baseUrl || !state.config.model) {
+      setConfigStatus("E_CONFIG：请填写 Base URL 与模型名。", "err");
+      return;
+    }
+    if (!key) {
+      setConfigStatus("E_CONFIG：请先填写 API Key。", "err");
+      return;
+    }
+    setConfigStatus("正在测试连接…");
+    setTimeout(() => {
+      if (key.length < 8) {
+        setConfigStatus("E_API_AUTH：401 Unauthorized。请检查 Key 是否正确、是否欠费。", "err");
+      } else {
+        setConfigStatus("连接成功：" + state.config.model + " 可用（原型演示，未发真实请求）。", "ok");
+      }
+    }, 520);
+  });
+
+  $("#btnSaveConfig").addEventListener("click", () => {
+    readConfigFromForm();
+    if (!state.config.apiKey) {
+      setConfigStatus("E_CONFIG：请先填写 API Key，再保存。", "err");
+      return;
+    }
+    if (state.config.apiKey.length < 8) {
+      setConfigStatus("E_API_AUTH：Key 格式可能不正确，请先测试连接。", "err");
+      return;
+    }
+    state.configSaved = true;
+    $("#apiKey").value = "";
+    $("#apiKey").placeholder = "已保存（" + state.config.apiKey.slice(0, 3) + "****" + state.config.apiKey.slice(-4) + "）";
+    setConfigStatus("配置已保存到本机（原型仅保存在内存）。", "ok");
+    showToast("配置已保存", "ok");
+    showView("upload");
+    renderUpload();
+  });
+
+  $("#btnClearKey").addEventListener("click", () => {
+    state.config.apiKey = "";
+    state.configSaved = false;
+    $("#apiKey").value = "";
+    $("#apiKey").placeholder = "sk-...";
+    setConfigStatus("Key 已清除。", "ok");
+    showToast("Key 已清除");
+  });
+
+  // ---------- 文献列表 ----------
+  const SAMPLE_NAMES = [
+    "数字化转型与工程项目韧性——基于长三角中小企业的实证.pdf",
+    "工程企业数字化能力与组织韧性研究.pdf",
+    "区域政策与建筑业数字化转型：东部样本.pdf",
+    "BIM 投入与项目绩效的实证研究.pdf",
+    "工程管理文献_05.pdf",
+    "工程管理文献_06.pdf",
+    "BIM 应用与项目绩效：基于多案例的比较.pdf",
+    "工程管理文献_08.pdf",
+    "既有建筑改造风险预警研究综述.pdf",
+    "工程管理文献_10.pdf",
+    "工程管理文献_11.pdf",
+    "中小施工企业数字化投入的追踪研究.pdf",
+    "工程管理文献_13.pdf",
+    "工程管理文献_14.pdf",
+    "工程管理文献_15.pdf",
+    "工程管理文献_16.pdf",
+    "工程管理文献_17.pdf",
+    "数字孪生与建筑运维：探索性研究.pdf",
+    "工程管理文献_19.pdf",
+    "工程管理文献_20.pdf",
+    "工程管理文献_21.pdf",
+    "工程管理文献_22.pdf",
+    "工程管理文献_23.pdf",
+    "工程管理文献_24.pdf",
+    "工程管理文献_25.pdf",
+    "工程管理文献_26.pdf",
+    "工程管理文献_27.pdf",
+    "工程管理文献_28.pdf",
+    "工程管理文献_29.pdf",
+    "工程管理文献_30.pdf"
+  ];
+
+  function makeSamplePapers() {
+    return SAMPLE_NAMES.map((name, i) => ({
+      id: "p" + (i + 1),
+      name,
+      size: (1.2 + (i % 7) * 0.4).toFixed(1) + " MB",
+      pages: 8 + (i % 15),
+      status: i === 16 ? "failed" : "pending",
+      error: i === 16 ? "E_PDF_NO_TEXT：扫描件，无可提取文本" : null,
+      kind: "pdf"
+    }));
+  }
+
+  function validPdfCount() {
+    return state.papers.filter(p => p.kind === "pdf" && p.status !== "error" && p.status !== "failed").length;
+  }
+
+  function renderUpload() {
+    const body = $("#fileTableBody");
+    const summary = $("#fileSummary");
+    if (!state.papers.length) {
+      body.innerHTML = '<tr><td colspan="5" class="table-empty">还没有文献。选择 PDF 或载入示例。</td></tr>';
+      summary.innerHTML = '<span class="pill">尚未选择文献</span>';
+    } else {
+      const total = state.papers.length;
+      const caj = state.papers.filter(p => p.kind === "caj").length;
+      const failed = state.papers.filter(p => p.status === "failed" || p.status === "error").length;
+      const valid = validPdfCount();
+      body.innerHTML = state.papers.map(p => {
+        const statusClass = p.status === "failed" || p.status === "error" ? "pill err" : "pill";
+        const statusText = p.error || (p.status === "pending" ? "待解析" : p.status === "parsed" ? "已解析" : p.status);
+        return `<tr>
+          <td><div class="file-name" title="${esc(p.name)}">${esc(p.name)}</div></td>
+          <td>${esc(p.size)}</td>
+          <td>${p.pages === "—" ? "—" : esc(p.pages)}</td>
+          <td><span class="${statusClass}">${esc(statusText)}</span></td>
+          <td>${state.analysis.running ? '<span class="hint">分析中</span>' : `<button type="button" class="btn-sm ghost" data-remove="${esc(p.id)}">移除</button>`}</td>
+        </tr>`;
+      }).join("");
+      summary.innerHTML = `<span class="pill ok">共 ${total} 个文件</span>
+        <span class="pill">可分析 ${valid} 篇</span>
+        <span class="pill ${failed ? "warn" : ""}">失败/异常 ${failed}</span>
+        <span class="pill ${caj ? "err" : ""}">CAJ ${caj}</span>`;
+    }
+    const hint = $("#uploadHint");
+    const start = $("#btnStart");
+    if (!state.configSaved) {
+      hint.textContent = "先保存 API 配置";
+      start.disabled = true;
+    } else if (validPdfCount() === 0) {
+      hint.textContent = "至少选择 1 篇 PDF";
+      start.disabled = true;
+    } else {
+      hint.textContent = `将分析 ${validPdfCount()} 篇 PDF（示例数据）`;
+      start.disabled = state.analysis.running;
+    }
+    $$("[data-remove]").forEach(btn => btn.addEventListener("click", () => {
+      state.papers = state.papers.filter(p => p.id !== btn.dataset.remove);
+      renderUpload();
+      showToast("已移除");
+    }));
+  }
+
+  function addFiles(fileList) {
+    const files = Array.from(fileList || []);
+    if (!files.length) return;
+    let added = 0;
+    for (const f of files) {
+      if (state.papers.length >= 100) { showToast("最多 100 个文件", "err"); break; }
+      const lower = f.name.toLowerCase();
+      const isPdf = lower.endsWith(".pdf");
+      const isCaj = lower.endsWith(".caj");
+      if (!isPdf && !isCaj) {
+        state.papers.push({ id: "u" + Date.now() + "_" + added, name: f.name, size: fmtSize(f.size), pages: "—", status: "error", error: "E_FORMAT：仅支持 PDF", kind: "other" });
+      } else if (isCaj) {
+        state.papers.push({ id: "u" + Date.now() + "_" + added, name: f.name, size: fmtSize(f.size), pages: "—", status: "error", error: "E_CAJ：需先转 PDF", kind: "caj" });
+      } else {
+        state.papers.push({ id: "u" + Date.now() + "_" + added, name: f.name, size: fmtSize(f.size), pages: "—", status: "pending", error: null, kind: "pdf" });
+      }
+      added++;
+    }
+    renderUpload();
+    if (added) showToast(`已加入 ${added} 个文件`);
+  }
+
+  $("#btnChoose").addEventListener("click", () => $("#fileInput").click());
+  $("#fileInput").addEventListener("change", e => { addFiles(e.target.files); e.target.value = ""; });
+  $("#btnSample").addEventListener("click", () => {
+    state.papers = makeSamplePapers();
+    renderUpload();
+    showToast("已载入 30 篇示例文献");
+  });
+  $("#btnBackConfig").addEventListener("click", () => showView("config"));
+
+  const dropzone = $("#dropzone");
+  ["dragenter", "dragover"].forEach(ev => dropzone.addEventListener(ev, e => { e.preventDefault(); dropzone.classList.add("drag"); }));
+  ["dragleave", "drop"].forEach(ev => dropzone.addEventListener(ev, e => { e.preventDefault(); dropzone.classList.remove("drag"); }));
+  dropzone.addEventListener("drop", e => addFiles(e.dataTransfer.files));
+
+  // ---------- 分析进度 ----------
+  function resetAnalysis() {
+    if (state.analysis.timer) clearInterval(state.analysis.timer);
+    state.analysis = { running: false, stopped: false, progress: 0, phase: "parse", total: 0, parsed: 0, failed: 0, extracted: 0, timer: null, log: [] };
+  }
+
+  function renderProgress() {
+    const a = state.analysis;
+    $("#progressFill").style.width = a.progress.toFixed(1) + "%";
+    $("#progressPercent").textContent = Math.round(a.progress) + "%";
+    $("#statTotal").textContent = a.total;
+    $("#statParsed").textContent = a.parsed;
+    $("#statFailed").textContent = a.failed;
+    $("#statExtracted").textContent = a.extracted;
+    $$("#phaseSteps .phase").forEach(el => {
+      el.classList.toggle("active", el.dataset.phase === a.phase);
+      const order = ["parse", "extract", "compare", "generate"];
+      el.classList.toggle("done", order.indexOf(el.dataset.phase) < order.indexOf(a.phase));
+    });
+    const sub = { parse: "逐页解析 PDF 文本与页码…", extract: "逐篇抽取研究信息并校验证据…", compare: "跨文献比对，识别 A/B/C 缺口…", generate: "生成 3–5 个候选选题…", done: "完成" }[a.phase] || "";
+    $("#progressSub").textContent = sub;
+    $("#currentPaper").textContent = a.current || "等待开始…";
+    $("#progressLog").innerHTML = a.log.slice(-9).map(l => `<div>${esc(l)}</div>`).join("");
+    $("#btnStop").disabled = !a.running;
+  }
+
+  function startAnalysis() {
+    const valid = validPdfCount();
+    if (!valid) { showToast("至少选择 1 篇 PDF", "err"); return; }
+    if (!state.configSaved) { showToast("先配置 API", "err"); showView("config"); return; }
+    if (valid < 3 && !confirm("当前不足 3 篇，结果可能不足以生成 3 个合格选题。仍要开始吗？")) return;
+    resetAnalysis();
+    state.analysis.running = true;
+    state.analysis.total = state.papers.filter(p => p.kind === "pdf" && p.status !== "error").length;
+    state.analysis.parseFail = state.papers.filter(p => p.kind === "pdf" && p.status === "failed").length;
+    state.analysis.valid = valid;
+    state.analysis.log = ["任务已创建（原型演示）", `共 ${state.analysis.total} 篇 PDF，其中 ${state.analysis.parseFail} 篇预计解析失败`];
+    showView("progress");
+    renderProgress();
+    const a = state.analysis;
+    a.timer = setInterval(() => {
+      if (!a.running) return;
+      a.progress = Math.min(100, a.progress + 1.1);
+      if (a.progress < 24) {
+        a.phase = "parse";
+        a.parsed = Math.min(a.valid, Math.floor(a.valid * a.progress / 24));
+        a.failed = a.progress > 16 ? a.parseFail : 0;
+        a.current = "正在解析：" + (SAMPLE_NAMES[Math.min(29, Math.floor(a.progress / 0.8))] || "paper.pdf");
+        if (a.progress > 8 && !a.log.some(l => l.includes("E_PDF_NO_TEXT"))) a.log.push("E_PDF_NO_TEXT：1 篇扫描件解析失败，已跳过");
+      } else if (a.progress < 64) {
+        a.phase = "extract";
+        a.parsed = a.valid;
+        a.failed = a.parseFail;
+        a.extracted = Math.min(a.valid, Math.floor(a.valid * (a.progress - 24) / 40));
+        a.current = "正在抽取：" + (SAMPLE_NAMES[Math.min(29, Math.floor((a.progress - 24) / 1.3))] || "paper.pdf");
+        if (a.progress > 26 && !a.log.some(l => l.includes("证据校验"))) a.log.push("证据校验：原句 + 页码逐条核对");
+      } else if (a.progress < 78) {
+        a.phase = "compare";
+        a.extracted = a.valid;
+        a.current = "跨文献比对：识别作者明示、矛盾与空白…";
+        if (a.progress > 66 && !a.log.some(l => l.includes("A/B/C"))) a.log.push("缺口分类：A 作者明示 / B 跨文献矛盾 / C 空白与迁移");
+      } else {
+        a.phase = "generate";
+        a.current = "生成选题：按证据充分度排序…";
+        if (a.progress > 80 && !a.log.some(l => l.includes("选题"))) a.log.push("生成选题：4 个合格 + 1 个证据不足（演示）");
+      }
+      renderProgress();
+      if (a.progress >= 100) {
+        clearInterval(a.timer);
+        a.running = false;
+        a.phase = "done";
+        a.log.push("完成：结果已生成（演示数据）");
+        renderProgress();
+        setTimeout(() => showResults(false), 420);
+      }
+    }, 120);
+  }
+
+  $("#btnStart").addEventListener("click", startAnalysis);
+
+  $("#btnStop").addEventListener("click", () => {
+    const a = state.analysis;
+    if (!a.running) return;
+    clearInterval(a.timer);
+    a.running = false;
+    a.stopped = true;
+    a.log.push("用户停止：保留已完成部分，结果标为「未完成」");
+    renderProgress();
+    showToast("已停止，展示部分结果", "ok");
+    setTimeout(() => showResults(true), 300);
+  });
+
+  // ---------- 示例结果数据 ----------
+  const GAPS = [
+    {
+      id: "g1", type: "A", title: "数字化转型对中小工程企业项目韧性的长期影响尚未检验",
+      desc: "多篇文献在结论或局限中提出，需要纵向数据检验长期影响；现有研究多为横截面。",
+      papers: ["p1", "p2"], evidence: ["e1", "e2"], confidence: "高", provenance: "作者明示",
+      reasoning: "作者在结论中明确写出「未来研究可进一步采用纵向数据」，属于作者明示缺口。"
+    },
+    {
+      id: "g2", type: "B", title: "BIM 投入与项目绩效的关系存在相反结论",
+      desc: "文献 4 报告显著正向，文献 7 在控制项目规模后不显著；样本与测量口径不同，边界条件未澄清。",
+      papers: ["p4", "p7"], evidence: ["e3", "e4"], confidence: "中", provenance: "AI 推断",
+      reasoning: "两篇文献结论方向相反，且样本区域、项目类型与 BIM 投入测量不同，构成跨文献矛盾。"
+    },
+    {
+      id: "g3", type: "C", title: "数字孪生用于既有建筑改造风险预警的实证研究缺失",
+      desc: "本批 30 篇中未见将数字孪生用于既有建筑改造项目风险预警的实证研究；最接近的研究仍依赖专家经验。",
+      papers: ["p9"], evidence: ["e5"], confidence: "低", provenance: "AI 推断",
+      negative: { reviewed: 30, scope: "方法/情境：数字孪生 × 既有建筑改造 × 风险预警", noHit: "30 篇中 0 篇命中该组合；9 篇涉及风险预警，但均未使用数字孪生", counterexample: "e5" },
+      reasoning: "批次级负证据：审阅 30 篇、明确比对范围、未命中；附最接近反例 p9 的原句。"
+    },
+    {
+      id: "g4", type: "A", title: "区域差异与政策溢出效应未被检验",
+      desc: "作者指出样本仅覆盖东部地区，区域差异与政策溢出效应有待进一步检验。",
+      papers: ["p3"], evidence: ["e6"], confidence: "中", provenance: "作者明示",
+      reasoning: "作者在局限部分明确写出样本区域限制，属于作者明示缺口。"
+    },
+    {
+      id: "g5", type: "C", title: "中小施工企业的纵向追踪研究缺失",
+      desc: "本批文献中缺少以中小施工企业为样本、跨 3 年以上的纵向追踪；现有研究以大型企业或单期问卷为主。",
+      papers: ["p12"], evidence: ["e7"], confidence: "低", provenance: "AI 推断",
+      negative: { reviewed: 30, scope: "样本/设计：中小施工企业 × 纵向追踪（≥3 年）", noHit: "30 篇中 0 篇同时满足；4 篇使用追踪数据，但样本为大型企业", counterexample: "e7" },
+      reasoning: "批次级负证据：审阅 30 篇、按样本与设计比对、未命中；附最接近反例 p12 的原句。"
+    }
+  ];
+
+  const TOPICS = [
+    {
+      id: "t1", title: "数字化转型对中小型工程企业项目韧性的影响：一项纵向研究",
+      gapIds: ["g1"], rq: "数字化转型深度如何影响中小工程企业的项目韧性？组织冗余是否起调节作用？",
+      variables: "数字化深度（自变量）→ 项目韧性（因变量）；组织冗余（调节）；企业规模（控制）",
+      method: "两阶段面板问卷 + PLS-SEM；辅以 4 个案例访谈",
+      data: "长三角 200 家中小工程企业，2024–2026 两期数据",
+      innovation: "把「长期影响」与「组织冗余」放进同一模型，回应作者明示的未来研究方向",
+      risks: "面板样本流失；韧性测量口径不统一；替代方案：先用 60 家企业做小样本追踪",
+      evidence: ["e1", "e2"], sufficient: true, reason: ""
+    },
+    {
+      id: "t2", title: "BIM 投入与项目绩效的边界条件：基于区域与项目复杂度的再检验",
+      gapIds: ["g2"], rq: "在控制区域与项目复杂度后，BIM 投入对项目绩效的影响是否仍显著？",
+      variables: "BIM 投入强度（自变量）→ 项目绩效（因变量）；项目复杂度、区域（调节/控制）",
+      method: "元分析 + fsQCA 再检验；补充 6 个项目的访谈",
+      data: "本批 30 篇中的 12 篇 BIM 实证 + 6 个项目访谈",
+      innovation: "用边界条件解释相反结论，而不是再做一个单一样本回归",
+      risks: "元分析样本异质性高；fsQCA 校准主观；替代方案：先做分层回归",
+      evidence: ["e3", "e4"], sufficient: true, reason: ""
+    },
+    {
+      id: "t3", title: "数字孪生驱动的既有建筑改造风险预警机制研究",
+      gapIds: ["g3"], rq: "数字孪生如何用于既有建筑改造项目的风险识别与预警？关键机制与边界是什么？",
+      variables: "数字孪生能力（自变量）→ 风险预警绩效（因变量）；数据治理（中介）；项目复杂度（调节）",
+      method: "设计科学研究（DSR）+ 2–3 个改造项目案例",
+      data: "2–3 个既有建筑改造项目的过程数据与访谈",
+      innovation: "把数字孪生从「运维」迁移到「改造风险预警」，填补批次内空白",
+      risks: "案例可得性；数据治理不成熟；替代方案：先做原型系统 + 专家评估",
+      evidence: ["e5", "e8"], sufficient: true, reason: ""
+    },
+    {
+      id: "t4", title: "区域差异视角下工程企业数字化政策的溢出效应",
+      gapIds: ["g4"], rq: "东部与中西部工程企业的数字化政策效应是否存在差异？溢出机制是什么？",
+      variables: "政策强度（自变量）→ 企业数字化投入（因变量）；区域（调节）；企业规模（控制）",
+      method: "准自然实验（政策试点）+ 双重差分",
+      data: "政策试点城市企业面板数据；补充 8 家企业访谈",
+      innovation: "把区域差异从「控制变量」提升为「研究问题」",
+      risks: "政策外生性；数据可得性；替代方案：先用公开统计数据做描述性分析",
+      evidence: ["e6", "e9"], sufficient: true, reason: ""
+    },
+    {
+      id: "t5", title: "中小施工企业数字化投入的纵向追踪：组织学习视角",
+      gapIds: ["g5"], rq: "中小施工企业的数字化投入如何通过组织学习影响长期绩效？",
+      variables: "数字化投入（自变量）→ 长期绩效（因变量）；组织学习（中介）",
+      method: "3 年追踪问卷 + 成长曲线模型",
+      data: "中小施工企业 3 年追踪样本",
+      innovation: "把「纵向追踪」与「组织学习」结合",
+      risks: "追踪周期长、样本流失高",
+      evidence: ["e7"], sufficient: false, reason: "仅 1 条反例证据，未形成批次级负证据闭环，暂不计入合格选题"
+    }
+  ];
+
+  const EVIDENCE = {
+    e1: { paper: "p1", page: 12, quote: "未来研究可进一步采用纵向数据，检验数字化转型对中小工程企业项目韧性的长期影响。", zh: "作者建议未来用纵向数据检验长期影响。" },
+    e2: { paper: "p2", page: 15, quote: "现有研究多为横截面设计，难以识别数字化能力对组织韧性的长期效应。", zh: "现有研究多为横截面，难以识别长期效应。" },
+    e3: { paper: "p4", page: 6, quote: "BIM 投入强度与项目绩效呈显著正相关（β=0.34，p<0.01）。", zh: "BIM 投入与项目绩效显著正相关。" },
+    e4: { paper: "p7", page: 8, quote: "在控制项目规模后，BIM 投入对项目绩效的影响不显著（β=0.06，p=0.21）。", zh: "控制项目规模后，BIM 投入影响不显著。" },
+    e5: { paper: "p9", page: 5, quote: "既有建筑改造项目的风险预警仍主要依赖专家经验，尚未见数字孪生的大规模实证应用。", zh: "风险预警仍依赖专家经验，未见数字孪生大规模实证。" },
+    e6: { paper: "p3", page: 9, quote: "样本仅覆盖东部地区，区域差异与政策溢出效应有待进一步检验。", zh: "样本仅覆盖东部，区域差异待检验。" },
+    e7: { paper: "p12", page: 11, quote: "受数据限制，本研究未能对中小施工企业进行三年以上的纵向追踪。", zh: "受数据限制，未做三年以上纵向追踪。" },
+    e8: { paper: "p18", page: 4, quote: "数字孪生在建筑运维阶段已有探索，但在改造阶段的风险预警应用仍缺乏系统研究。", zh: "数字孪生在改造阶段风险预警仍缺乏系统研究。" },
+    e9: { paper: "p3", page: 14, quote: "政策试点在不同区域的实施强度存在明显差异，可能影响企业数字化投入。", zh: "政策试点区域差异可能影响数字化投入。" }
+  };
+
+  function paperName(id) {
+    const p = state.papers.find(x => x.id === id);
+    if (p) return p.name;
+    const idx = Number(String(id).replace("p", "")) - 1;
+    return SAMPLE_NAMES[idx] || id + ".pdf";
+  }
+
+  // ---------- 结果渲染 ----------
+  function showResults(partial) {
+    state.started = true;
+    const qualified = TOPICS.filter(t => t.sufficient).length;
+    const insufficient = TOPICS.length - qualified;
+    $("#resultMeta").textContent = `示例数据：30 篇文献 · 解析成功 29 · 失败 1 · 合格选题 ${qualified} 个 · 证据不足 ${insufficient} 个（与所选文件数量无关）`;
+    const banner = $("#resultBanner");
+    if (partial) {
+      banner.className = "banner warn";
+      banner.textContent = "已停止：结果基于已完成部分（演示数据）。未完成阶段的结果可能不完整。";
+    } else {
+      banner.className = "banner ok";
+      banner.textContent = "分析完成（演示数据）：4 个合格选题，1 个证据不足；每个合格选题至少 2 条证据。";
+    }
+    state.selectedGap = "all";
+    state.selectedTopic = "t1";
+    renderGaps();
+    renderTopics();
+    renderEvidence();
+    showView("results");
+  }
+
+  function renderGaps() {
+    const list = $("#gapList");
+    const allBtn = `<button type="button" class="gap-item ${state.selectedGap === "all" ? "selected" : ""}" data-gap="all">
+      <div class="gap-top"><span class="badge muted">全部</span><span class="gap-meta">${GAPS.length} 条缺口</span></div>
+      <div class="gap-title">查看全部选题</div>
+    </button>`;
+    list.innerHTML = allBtn + GAPS.map(g => `
+      <button type="button" class="gap-item ${state.selectedGap === g.id ? "selected" : ""}" data-gap="${g.id}">
+        <div class="gap-top">
+          <span class="badge ${g.type}">${g.type} 类</span>
+          <span class="badge muted">${esc(g.provenance)}</span>
+          <span class="gap-meta">置信度 ${esc(g.confidence)}</span>
+        </div>
+        <div class="gap-title">${esc(g.title)}</div>
+        <div class="gap-meta">${g.negative ? `${g.evidence.length} 条反例 + 批次负证据` : `${g.evidence.length} 条证据`} · ${esc(g.papers.map(paperName).join("、"))}</div>
+      </button>`).join("");
+    $$("[data-gap]", list).forEach(btn => btn.addEventListener("click", () => {
+      state.selectedGap = btn.dataset.gap;
+      const list = topicsForGap();
+      const first = list.find(t => t.sufficient) || list[0];
+      state.selectedTopic = first ? first.id : null;
+      renderGaps(); renderTopics(); renderEvidence();
+    }));
+  }
+
+  function topicsForGap() {
+    if (state.selectedGap === "all") return TOPICS;
+    return TOPICS.filter(t => t.gapIds.includes(state.selectedGap));
+  }
+
+  function renderTopics() {
+    const list = $("#topicList");
+    const topics = topicsForGap();
+    if (!topics.length) {
+      list.innerHTML = '<div class="evidence-empty">该缺口暂无候选选题。换一个缺口，或查看全部。</div>';
+      return;
+    }
+    list.innerHTML = topics.map(t => {
+      const gap = GAPS.find(g => g.id === t.gapIds[0]);
+      const status = t.sufficient
+        ? '<span class="badge ok">合格</span>'
+        : '<span class="badge warn">证据不足 · 不计入</span>';
+      return `<article class="topic-card ${t.id === state.selectedTopic ? "selected" : ""} ${t.sufficient ? "" : "insufficient"}" data-topic="${t.id}">
+        <div class="topic-head"><h3 class="topic-title">${esc(t.title)}</h3>${status}</div>
+        <div class="topic-gap">对应缺口：${esc(gap ? gap.title : "—")}</div>
+        <div class="kv">
+          <span class="k">研究问题</span><span>${esc(t.rq)}</span>
+          <span class="k">变量/框架</span><span>${esc(t.variables)}</span>
+          <span class="k">建议方法</span><span>${esc(t.method)}</span>
+          <span class="k">数据可得性</span><span>${esc(t.data)}</span>
+          <span class="k">创新点</span><span>${esc(t.innovation)}</span>
+          <span class="k">风险/替代</span><span>${esc(t.risks)}</span>
+        </div>
+        ${t.sufficient ? "" : `<div class="hint" style="margin-top:8px;color:#b45309">${esc(t.reason)}</div>`}
+        <div class="topic-foot"><span>证据 ${t.evidence.length} 条</span><span>点击查看证据 →</span></div>
+      </article>`;
+    }).join("");
+    $$("[data-topic]", list).forEach(card => card.addEventListener("click", () => {
+      state.selectedTopic = card.dataset.topic;
+      state.selectedEvidence = null;
+      renderTopics(); renderEvidence();
+    }));
+  }
+
+  function renderEvidence() {
+    const panel = $("#evidencePanel");
+    const topic = TOPICS.find(t => t.id === state.selectedTopic);
+    if (!topic) {
+      panel.innerHTML = '<div class="evidence-empty">从中间选择一个选题，再点证据查看原文。</div>';
+      return;
+    }
+    const gap = GAPS.find(g => g.id === topic.gapIds[0]);
+    const chips = topic.evidence.map(id => {
+      const e = EVIDENCE[id];
+      if (!e) return "";
+      return `<button type="button" class="evidence-chip" data-evidence="${id}">
+        <span>${esc(e.quote)}</span>
+        <span class="src">${esc(paperName(e.paper))} · 第 ${e.page} 页</span>
+      </button>`;
+    }).join("");
+    const negative = gap && gap.negative ? `<div class="negative-box">
+      <b>批次级负证据（C 类）</b>
+      <div>审阅 ${gap.negative.reviewed} 篇；范围：${esc(gap.negative.scope)}</div>
+      <div>未命中：${esc(gap.negative.noHit)}</div>
+      <div>最接近反例：${esc(EVIDENCE[gap.negative.counterexample]?.quote || "—")}（${esc(paperName(EVIDENCE[gap.negative.counterexample]?.paper || ""))} 第 ${EVIDENCE[gap.negative.counterexample]?.page || "—"} 页）</div>
+    </div>` : "";
+    panel.innerHTML = `<div class="evidence-topic-title">${esc(topic.title)}</div>
+      <div class="hint" style="margin-bottom:8px">${topic.sufficient ? "合格选题" : "证据不足选题（不计入合格选题）"} · 点击证据查看原文</div>
+      ${chips}
+      ${negative}
+      <div id="pdfView"></div>`;
+    $$("[data-evidence]", panel).forEach(btn => btn.addEventListener("click", () => renderPdf(btn.dataset.evidence)));
+    if (state.selectedEvidence) renderPdf(state.selectedEvidence);
+  }
+
+  function renderPdf(eid) {
+    state.selectedEvidence = eid;
+    const e = EVIDENCE[eid];
+    const box = $("#pdfView");
+    if (!e || !box) return;
+    const name = paperName(e.paper);
+    const titles = {
+      p1: "数字化转型与工程项目韧性：一个调节模型",
+      p2: "工程企业数字化能力与组织韧性研究",
+      p3: "区域政策与建筑业数字化转型：东部样本",
+      p4: "BIM 投入与项目绩效的实证研究",
+      p7: "BIM 应用与项目绩效：基于多案例的比较",
+      p9: "既有建筑改造项目风险预警研究综述",
+      p12: "中小施工企业数字化投入的追踪研究",
+      p18: "数字孪生与建筑运维：探索性研究"
+    };
+    const title = titles[e.paper] || "工程管理研究（示例）";
+    let abstract, method, discussion;
+    if (e.paper === "p9") {
+      abstract = "摘要：既有建筑改造项目风险来源多、信息碎片化，风险预警是改造决策的关键环节。本文系统梳理既有建筑改造风险预警的研究现状、方法与局限。";
+      method = "研究方法：检索并筛选既有建筑改造风险预警相关文献，按风险识别、评估与预警三个阶段归纳方法。";
+      discussion = "讨论：现有研究以专家经验与定性评估为主，数字孪生等新技术的应用仍缺乏系统实证。";
+    } else if (e.paper === "p4" || e.paper === "p7") {
+      abstract = "摘要：建筑信息模型（BIM）投入能否提升项目绩效，现有结论并不一致。本文检验 BIM 投入强度与项目绩效之间的关系。";
+      method = "研究方法：收集工程项目层面样本，使用回归模型检验 BIM 投入对项目绩效的影响，并控制项目规模与类型。";
+      discussion = "讨论：BIM 投入的绩效效应可能受项目规模、区域与测量口径影响，需进一步检验边界条件。";
+    } else if (e.paper === "p12") {
+      abstract = "摘要：中小施工企业的数字化投入具有周期长、见效慢的特点，单期数据难以揭示其长期效应。本文关注中小施工企业的数字化投入与长期绩效。";
+      method = "研究方法：计划采用三年以上追踪数据，结合组织学习视角构建分析框架。";
+      discussion = "讨论：受数据限制，本研究的追踪周期与样本范围仍有局限。";
+    } else if (e.paper === "p18") {
+      abstract = "摘要：数字孪生在建筑运维阶段已有探索，但其在改造阶段的风险预警应用仍缺乏系统研究。本文梳理数字孪生的能力边界与应用场景。";
+      method = "研究方法：采用探索性案例研究与专家访谈，识别数字孪生在改造阶段的应用障碍。";
+      discussion = "讨论：数字孪生的改造阶段应用需要数据治理与组织能力支撑，值得进一步实证。";
+    } else {
+      abstract = "摘要：工程项目的不确定性要求组织具备快速恢复与调整的能力。本文基于动态能力理论，构建数字化转型深度、组织冗余与项目韧性之间的关系模型。";
+      method = "研究方法：采用问卷调查收集长三角地区中小工程企业的项目层面数据，使用偏最小二乘结构方程模型进行假设检验。";
+      discussion = "讨论：研究结果对工程企业的数字化投入与韧性建设具有管理启示，但样本与设计仍存在一定局限。";
+    }
+    const paragraphs = [abstract, method, e.quote, discussion];
+    box.innerHTML = `<div class="pdf-shell">
+      <div class="pdf-toolbar"><span>${esc(name)}</span><span>第 ${e.page} 页 / 共 ${8 + (Number(String(e.paper).replace("p", "")) % 15)} 页</span></div>
+      <div class="pdf-page">
+        <h3>${esc(title)}</h3>
+        <div class="authors">示例作者 · 工程管理研究（演示数据）</div>
+        ${paragraphs.map(p => p === e.quote
+          ? `<p><mark>${esc(p)}</mark></p>`
+          : `<p>${esc(p)}</p>`).join("")}
+      </div>
+    </div>
+    <div class="hint" style="margin-top:6px">中文解释：${esc(e.zh)}</div>`;
+  }
+
+  // ---------- 复制 / 重置 ----------
+  function buildMarkdown() {
+    const lines = ["# AI 缺口挖掘助手 — 选题初筛结果", "", "> 演示数据；原型不解析真实 PDF。", ""];
+    const qualified = TOPICS.filter(t => t.sufficient);
+    lines.push(`## 合格选题（${qualified.length} 个）`, "");
+    qualified.forEach((t, i) => {
+      const gap = GAPS.find(g => g.id === t.gapIds[0]);
+      lines.push(`### ${i + 1}. ${t.title}`);
+      lines.push(`- 对应缺口：${gap ? gap.title : "—"}`);
+      lines.push(`- 研究问题：${t.rq}`);
+      lines.push(`- 变量/框架：${t.variables}`);
+      lines.push(`- 建议方法：${t.method}`);
+      lines.push(`- 数据可得性：${t.data}`);
+      lines.push(`- 创新点：${t.innovation}`);
+      lines.push(`- 风险/替代：${t.risks}`);
+      lines.push(`- 证据：`);
+      t.evidence.forEach(id => {
+        const e = EVIDENCE[id];
+        if (e) lines.push(`  - [${paperName(e.paper)} 第 ${e.page} 页] “${e.quote}”`);
+      });
+      lines.push("");
+    });
+    const ins = TOPICS.filter(t => !t.sufficient);
+    if (ins.length) {
+      lines.push("## 证据不足（不计入合格选题）", "");
+      ins.forEach(t => {
+        lines.push(`- ${t.title}：${t.reason}`);
+      });
+      lines.push("");
+    }
+    lines.push("## 缺口清单", "");
+    GAPS.forEach(g => {
+      lines.push(`- [${g.type} 类 | ${g.provenance} | 置信度 ${g.confidence}] ${g.title}`);
+      if (g.negative) lines.push(`  - 批次负证据：审阅 ${g.negative.reviewed} 篇；${g.negative.noHit}`);
+    });
+    return lines.join("\n");
+  }
+
+  async function copyText(text) {
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast("结果已复制", "ok");
+    } catch (err) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); showToast("结果已复制", "ok"); }
+      catch (e) { showToast("复制失败，请手动全选", "err"); }
+      ta.remove();
+    }
+  }
+
+  $("#btnCopy").addEventListener("click", () => copyText(buildMarkdown()));
+
+  function resetAll() {
+    resetAnalysis();
+    state.papers = [];
+    state.selectedGap = "all";
+    state.selectedTopic = "t1";
+    state.selectedEvidence = null;
+    state.started = false;
+    renderUpload();
+    showView("config");
+  }
+
+  $("#btnRestart").addEventListener("click", () => {
+    resetAnalysis();
+    state.papers = [];
+    state.started = false;
+    renderUpload();
+    showView("upload");
+    showToast("已重置本次任务，可重新选择文献");
+  });
+
+  $("#btnHeaderSettings").addEventListener("click", () => {
+    if (state.analysis.running) { showToast("分析中不能修改配置", "err"); return; }
+    showView("config");
+  });
+
+  $("#btnHeaderReset").addEventListener("click", () => {
+    if (confirm("清空当前任务与配置？")) { resetAll(); showToast("已清空"); }
+  });
+
+  // 步骤可点击返回；分析中禁止跳转
+  $$(".step").forEach(step => step.addEventListener("click", () => {
+    const target = step.dataset.step;
+    if (state.analysis.running) { showToast("分析中，请先停止或等待完成", "err"); return; }
+    if (target === "progress" && !state.analysis.total) { showToast("还没有开始分析", "err"); return; }
+    if (target === "results" && !state.started) { showToast("还没有结果，先完成一次分析", "err"); return; }
+    if (target === "results") { showResults(state.analysis.stopped); return; }
+    showView(target);
+  }));
+
+  // 初始化
+  renderUpload();
+})();
+</script>
+</body>
+</html>

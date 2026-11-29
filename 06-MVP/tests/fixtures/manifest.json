@@ -1,0 +1,81 @@
+{
+  "generated_at": "2026-11-29T08:28:26.993Z",
+  "generator": "pdfkit",
+  "chinese_supported": true,
+  "chinese_note": "中文 fixture 使用本机中文字体嵌入；如换机器无字体，脚本会回退为英文占位。",
+  "files": [
+    {
+      "file": "01-chinese-multipage.pdf",
+      "kind": "text",
+      "language": "zh",
+      "chinese_placeholder": false,
+      "pages": 3,
+      "expect": "parsed"
+    },
+    {
+      "file": "03-chinese-case.pdf",
+      "kind": "text",
+      "language": "zh",
+      "chinese_placeholder": false,
+      "pages": 2,
+      "expect": "parsed"
+    },
+    {
+      "file": "05-chinese-experiment.pdf",
+      "kind": "text",
+      "language": "zh",
+      "chinese_placeholder": false,
+      "pages": 2,
+      "expect": "parsed"
+    },
+    {
+      "file": "02-english-contradiction.pdf",
+      "kind": "text",
+      "language": "en",
+      "pages": 2,
+      "expect": "parsed"
+    },
+    {
+      "file": "04-english-mixed.pdf",
+      "kind": "text",
+      "language": "en",
+      "pages": 2,
+      "expect": "parsed"
+    },
+    {
+      "file": "06-english-multipage.pdf",
+      "kind": "text",
+      "language": "en",
+      "pages": 3,
+      "expect": "parsed"
+    },
+    {
+      "file": "scanned-simulation.pdf",
+      "kind": "scanned",
+      "language": "none",
+      "pages": 1,
+      "expect": "E_PDF_NO_TEXT"
+    },
+    {
+      "file": "corrupt.pdf",
+      "kind": "corrupt",
+      "language": "none",
+      "pages": null,
+      "expect": "E_PDF_CORRUPT"
+    },
+    {
+      "file": "encrypted.pdf",
+      "kind": "encrypted",
+      "language": "en",
+      "pages": null,
+      "expect": "E_PDF_ENCRYPTED"
+    },
+    {
+      "file": "fake-paper.caj",
+      "kind": "caj",
+      "language": "none",
+      "pages": null,
+      "expect": "E_CAJ"
+    }
+  ]
+}
