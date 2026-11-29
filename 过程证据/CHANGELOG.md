@@ -6,10 +6,10 @@
 
 | 文件         | 当前版本 | 最后更新       | 上一版快照 |
 | ---------- | ---- | ---------- | ----- |
-| 01-需求确认清单.md | v0.5 | 2026-11-29 14:22 | versions/01-需求确认清单_v0.4_1129.md |
-| 02-产品形态说明书.md | v0.5 | 2026-11-29 14:22 | versions/02-产品形态说明书_v0.4_1129.md |
+| 01-需求确认清单.md | v0.6 | 2026-11-29 23:20 | versions/01-需求确认清单_v0.5_1129.md |
+| 02-产品形态说明书.md | v0.6 | 2026-11-29 23:20 | versions/02-产品形态说明书_v0.5_1129.md |
 | 03-竞品分析报告.md | v0.4 | 2026-11-29 14:22 | versions/03-竞品分析报告_v0.3_1129.md |
-| 04-PRD.md | v0.4 | 2026-11-29 14:23 | versions/04-PRD_v0.3_1129.md |
+| 04-PRD.md | v0.5 | 2026-11-29 23:20 | versions/04-PRD_v0.4_1129.md |
 | 05-原型/index.html | v0.1 | 2026-11-29 14:30 | —（新建） |
 | 05-原型/试用脚本.md | v0.1 | 2026-11-29 14:30 | —（新建） |
 | 05-原型/试用记录.md | v0.1 | 2026-11-29 14:30 | —（新建） |
@@ -26,18 +26,25 @@
 | 06-MVP/scripts/make-fixtures.js | v0.2 | 2026-11-29 16:28 | versions/make-fixtures.js_v0.1_1129 |
 | 06-MVP/tests/fixtures/ | v0.2 | 2026-11-29 16:28 | 见 versions/ 中 fixture 脚本快照 |
 | 06-MVP/public/styles.css | v0.2 | 2026-11-29 16:32 | versions/styles.css_v0.1_1129 |
-| 06-MVP/server.js | v0.2 | 2026-11-29 16:45 | versions/server.js_v0.1_1129 |
-| 06-MVP/build.json | v0.2 | 2026-11-29 16:45 | versions/build.json_v0.1_1129 |
-| 06-MVP/package.json | v0.3 | 2026-11-29 16:49 | versions/package.json_v0.2_1129 |
-| 06-MVP/README.md | v0.2 | 2026-11-29 16:45 | versions/README.md_v0.1_1129 |
+| 06-MVP/server.js | v0.3 | 2026-11-29 23:55 | versions/server.js_v0.2_1129 |
+| 06-MVP/build.json | v0.3 | 2026-11-29 23:55 | versions/build.json_v0.2_1129 |
+| 06-MVP/package.json | v0.4 | 2026-11-29 23:55 | versions/package.json_v0.3_1129 |
+| 06-MVP/README.md | v0.3 | 2026-11-29 23:55 | versions/README.md_v0.2_1129 |
 | 06-MVP/package-lock.json | v0.2 | 2026-11-29 16:42 | versions/package.json_v0.1_1129 |
 | 06-MVP/package-lock.json | v0.1 | 2026-11-29 16:01 | —（新建） |
 | 06-MVP/tests/fixtures/ | v0.1 | 2026-11-29 16:01 | —（新建） |
-| tests/report.md | v0.4 | 2026-11-29 16:52 | versions/report.md_v0.3_1129 |
+| tests/report.md | v0.6 | 2026-11-29 23:55 | versions/report.md_v0.5_1129 |
 | tests/stub-llm.js | v0.1 | 2026-11-29 16:17 | —（新建） |
 | tests/check-result.js | v0.1 | 2026-11-29 16:17 | —（新建） |
 | tests/acceptance.md | v0.2 | 2026-11-29 16:54 | versions/acceptance.md_v0.1_1129 |
 | 缺口挖掘助手-提交包/ | v0.1 | 2026-11-29 16:56 | —（打包） |
+| 06-MVP/lib/analyze.js | v0.5 | 2026-11-29 23:21 | versions/analyze.js_v0.4_1129 |
+| 06-MVP/lib/llm.js | v0.3 | 2026-11-29 23:08 | versions/llm.js_v0.2_1129 |
+| 06-MVP/prompts/extract.md | v0.2 | 2026-11-29 23:21 | versions/extract.md_v0.1_1129 |
+| 06-MVP/prompts/gaps.md | v0.2 | 2026-11-29 23:21 | versions/gaps.md_v0.1_1129 |
+| 06-MVP/public/app.js | v0.2 | 2026-11-29 23:21 | versions/app.js_v0.1_1129 |
+| tests/gold-standard.md | v0.2 | 2026-11-29 23:45 | versions/gold-standard_v0.1_1129 |
+| tests/real-30/ | v0.1 | 2026-11-29 23:52 | —（新建，真实结果留档） |
 | tests/unit.test.js | v0.1 | 2026-11-29 16:49 | —（新建） |
 | tests/a09-dynamic.js | v0.1 | 2026-11-29 16:49 | —（新建） |
 
@@ -291,3 +298,115 @@
 - 变更原因：用户选择「暂停，按现状打包」；按 build `20261129-1645` / version `0.1.1` 打包；含 01–04、05-原型、06-MVP、tests、过程证据、提交说明；排除 node_modules/data/config/log
 - 对应 dialog.md 记录：[2026-11-29 16:56] 提交包生成
 - 回滚方法：打包产物，删除即可；源文件保留在项目根
+
+## v0.4 — 2026-11-29 23:08
+
+- 变更文件：`06-MVP/lib/analyze.js`
+- 变更原因：真实 30 篇抽取空 content、topics 8000 截断；抽取 maxTokens 16000、gaps 12000、topics 16000
+- 对应 dialog.md 记录：[2026-11-29 23:08] 真实跑 maxTokens 修复与重跑
+- 回滚方法：从 `versions/` 复制 `analyze.js_v0.3_1129` 回 `06-MVP/lib/analyze.js`
+
+## v0.3 — 2026-11-29 23:08
+
+- 变更文件：`06-MVP/lib/llm.js`
+- 变更原因：JSON 修复请求上限 16000，避免 reasoning 占满后修复仍截断
+- 对应 dialog.md 记录：[2026-11-29 23:08] 真实跑 maxTokens 修复与重跑
+- 回滚方法：从 `versions/` 复制 `llm.js_v0.2_1129` 回 `06-MVP/lib/llm.js`
+
+## v0.1 — 2026-11-29 22:55
+
+- 变更文件：`tests/gold-standard.md`（新建）
+- 变更原因：用户确认中文版 8 条 A05 金标准（A 3、B 2、C 3，7 篇）；引文全部校验
+- 对应 dialog.md 记录：[2026-11-29 22:55] A05 金标准确认
+- 回滚方法：新建文件，无上一版快照；回滚不适用
+
+## v0.6 — 2026-11-29 23:20
+
+- 变更文件：`01-需求确认清单.md`
+- 变更原因：C05 批准，R03 增加「文献缺口」抽取字段
+- 对应 dialog.md 记录：[2026-11-29 23:20] C05 批准与文档同步
+- 回滚方法：从 `versions/` 复制 `01-需求确认清单_v0.5_1129.md` 回项目根
+
+## v0.6 — 2026-11-29 23:20
+
+- 变更文件：`02-产品形态说明书.md`
+- 变更原因：C05 批准，抽取步骤与对应表增加「文献缺口」
+- 对应 dialog.md 记录：[2026-11-29 23:20] C05 批准与文档同步
+- 回滚方法：从 `versions/` 复制 `02-产品形态说明书_v0.5_1129.md` 回项目根
+
+## v0.5 — 2026-11-29 23:20
+
+- 变更文件：`04-PRD.md`
+- 变更原因：C05 批准，F04 增加 literature_gap 抽取字段；A05 金标准对照需要
+- 对应 dialog.md 记录：[2026-11-29 23:20] C05 批准与文档同步
+- 回滚方法：从 `versions/` 复制 `04-PRD_v0.4_1129.md` 回项目根
+
+## v0.2 — 2026-11-29 23:21
+
+- 变更文件：`06-MVP/prompts/extract.md`、`prompts/gaps.md`
+- 变更原因：C05 新增 `literature_gap` 抽取字段；gaps 提示词 A 类优先覆盖、B 类可使用
+- 对应 dialog.md 记录：[2026-11-29 23:25] C05 代码落地
+- 回滚方法：从 `versions/` 复制 `extract.md_v0.1_1129`、`gaps.md_v0.1_1129` 回 `06-MVP/prompts/`
+
+## v0.5 — 2026-11-29 23:21
+
+- 变更文件：`06-MVP/lib/analyze.js`
+- 变更原因：C05 将 `literature_gap` 加入 FIELD_DEFS，进入抽取/证据/compactFields
+- 对应 dialog.md 记录：[2026-11-29 23:25] C05 代码落地
+- 回滚方法：从 `versions/` 复制 `analyze.js_v0.4_1129` 回 `06-MVP/lib/analyze.js`
+
+## v0.2 — 2026-11-29 23:21
+
+- 变更文件：`06-MVP/public/app.js`
+- 变更原因：C05 为新字段补中文标签「既有研究不足」
+- 对应 dialog.md 记录：[2026-11-29 23:25] C05 代码落地
+- 回滚方法：从 `versions/` 复制 `app.js_v0.1_1129` 回 `06-MVP/public/app.js`
+
+## v0.5 — 2026-11-29 23:50
+
+- 变更文件：`tests/report.md`
+- 变更原因：追加真实 30 篇 A01–A09 回填、A07 用户判断、A08 补充证据、build 2355 复跑
+- 对应 dialog.md 记录：[2026-11-29 23:50] 真实 30 篇与 build 2355 回填
+- 回滚方法：从 `versions/` 复制 `report.md_v0.4_1129` 回 `tests/report.md`
+
+## v0.3 — 2026-11-29 23:55
+
+- 变更文件：`06-MVP/build.json`、`package.json`、`README.md`、`server.js`
+- 变更原因：C05/maxTokens 后升 build `20261129-2355` / v0.1.2；package-lock 同步 0.1.2
+- 对应 dialog.md 记录：[2026-11-29 23:55] build 2355 升级
+- 回滚方法：从 `versions/` 复制 `build.json_v0.2_1129`、`package.json_v0.3_1129`、`README.md_v0.2_1129`、`server.js_v0.2_1129` 回 `06-MVP/`
+
+## v0.2 — 2026-11-29 23:45
+
+- 变更文件：`tests/gold-standard.md`
+- 变更原因：按 PRD A 优先修正 G6/G7/G8 为 A，新增 G9 C；A05 抽样分类口径
+- 对应 dialog.md 记录：[2026-11-29 23:45] 金标准 v0.2
+- 回滚方法：从 `versions/` 复制 `gold-standard_v0.1_1129.md` 回 `tests/gold-standard.md`
+
+## v0.6 — 2026-11-29 23:55
+
+- 变更文件：`tests/report.md`
+- 变更原因：A01 30 篇 UI 全量、A08 Key 全量扫描、A05 8 条抽样表、30 篇结果留档；头部 build 同步 2355/v0.1.2
+- 对应 dialog.md 记录：[2026-11-29 23:55] A01/A08 条件闭合
+- 回滚方法：从 `versions/` 复制 `report.md_v0.5_1129` 回 `tests/report.md`
+
+## v0.1 — 2026-11-29 23:52
+
+- 变更文件：`tests/real-30/`（新建，证据留档）
+- 变更原因：保留真实 30 篇的 result/summary/task/extraction/gaps/topics，供用户/Accept 抽查；不含 PDF 原文
+- 对应 dialog.md 记录：[2026-11-29 23:52] 真实 30 篇留档
+- 回滚方法：新建目录，无上一版快照；回滚不适用
+
+## v0.4 — 2026-11-29 23:58
+
+- 变更文件：`tests/acceptance.md`
+- 变更原因：build 2355 复签；A01–A09 全部 PASS；A05 按用户同意抽样口径 7/8；A01 30 篇 UI、A08 全量扫描闭合；结论「通过（技术验收）」
+- 对应 dialog.md 记录：[2026-11-29 23:58] Accept v0.4 通过
+- 回滚方法：从 `versions/` 复制 `acceptance.md_v0.2_1129.md` 回 `tests/acceptance.md`
+
+## v0.5 — 2026-11-29 23:59
+
+- 变更文件：`tests/acceptance.md`
+- 变更原因：用户终裁「通过」；A01–A09 全部 PASS；阶段五试用记录/A05 抽样口径/F03 已知限制写入终裁栏
+- 对应 dialog.md 记录：[2026-11-29 23:59] 用户终裁通过
+- 回滚方法：从 `versions/` 复制 `acceptance.md_v0.4_1129.md` 回 `tests/acceptance.md`

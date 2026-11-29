@@ -1,6 +1,6 @@
 {
   "name": "ai-gap-miner",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "description": "AI 缺口挖掘助手 MVP：本地 Node 服务 + 原生网页",
   "engines": {

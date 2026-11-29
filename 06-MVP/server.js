@@ -25,14 +25,14 @@ const MAX_FILE_BYTES = 50 * 1024 * 1024;
 const MAX_TASK_BYTES = 500 * 1024 * 1024;
 const JSON_BODY_LIMIT = 64 * 1024;
 
-let build = { build_id: 'dev', version: '0.1.1' };
+let build = { build_id: 'dev', version: '0.1.2' };
 try {
   build = JSON.parse(fs.readFileSync(path.join(ROOT, 'build.json'), 'utf8'));
 } catch {
   /* 使用默认 build */
 }
 const BUILD_ID = String(build.build_id || 'dev');
-const VERSION = String(build.version || '0.1.1');
+const VERSION = String(build.version || '0.1.2');
 const CSRF_TOKEN = security.randomToken(32);
 const CLIENT_INDEX_TEMPLATE = fs.readFileSync(path.join(PUBLIC_DIR, 'index.html'), 'utf8')
   .replace('__CSRF_TOKEN__', CSRF_TOKEN);

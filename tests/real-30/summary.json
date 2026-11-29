@@ -1,0 +1,83 @@
+{
+  "taskId": "d31f5d8a-3a68-4a3f-b10f-e6d72c92cb08",
+  "build": "20261129-1645",
+  "startedAt": "2026-11-29T15:22:30.163Z",
+  "endedAt": "2026-11-29T15:34:57.357Z",
+  "elapsedSec": 747,
+  "status": "done",
+  "counts": {
+    "total": 30,
+    "parsed": 30,
+    "parse_failed": 0,
+    "extract_failed": 0,
+    "extracted": 30
+  },
+  "error": null,
+  "topics": 4,
+  "qualifiedTopics": 4,
+  "gaps": 29,
+  "gapTypes": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "C"
+  ],
+  "evidence": 333,
+  "evidenceVerified": 333,
+  "negativeEvidence": 1,
+  "sampleEvidence": [
+    {
+      "id": "e288",
+      "paper_id": "p26",
+      "page": 7,
+      "quote": "但不可否认的是，以工业企业数据为基准，部分误差仍难以消除。",
+      "verified": true
+    },
+    {
+      "id": "e309",
+      "paper_id": "p28",
+      "page": 7,
+      "quote": "基于以上分析, 本文选择动态面板数据模型对机器人应用与就业进行因果关系的 识别。",
+      "verified": true
+    },
+    {
+      "id": "e274",
+      "paper_id": "p25",
+      "page": 20,
+      "quote": "由于企业使用机器人存在自选择效应，我们采用PSM-DID方 法进行企业层面机制检验。",
+      "verified": true
+    }
+  ],
+  "warnings": [],
+  "topTitles": [
+    "工业机器人应用、超时工作与劳动者健康：技术冲击下的福利双维度考察",
+    "劳动保护如何调节机器人应用的工资效应：基于微观证据与结论冲突的再检验",
+    "机器人应用、企业规模分化与劳动收入份额：来源识别与加总效应",
+    "生成式人工智能暴露度与企业劳动收入份额：市场势力机制的迁移检验"
+  ]
+}

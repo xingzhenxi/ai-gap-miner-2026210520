@@ -16,6 +16,15 @@ const TOKEN_LIMIT = Number.isFinite(Number(process.env.AGM_TOKEN_LIMIT)) && Numb
   ? Number(process.env.AGM_TOKEN_LIMIT)
   : 500000;
 
+/**
+ * 可选推理强度：只有显式设置 AGM_REASONING_EFFORT=low|medium|high 才发送，
+ * 避免对不支持 reasoning_effort 的 provider/model 硬编码导致 400。
+ */
+function reasoningEffortFromEnv() {
+  const value = String(process.env.AGM_REASONING_EFFORT || '').trim().toLowerCase();
+  return ['low', 'medium', 'high'].includes(value) ? value : '';
+}
+
 class LLMError extends Error {
   constructor(code, message, options = {}) {
     super(message);
@@ -147,6 +156,7 @@ async function rawChat(config, messages, options) {
   } = options;
   checkBudget(budget);
   const baseUrl = await assertSafeBaseUrl(config.baseUrl);
+  const reasoningEffort = reasoningEffortFromEnv();
   const promptText = messages.map((m) => m.content).join('\n');
   const controller = new AbortController();
   let timedOut = false;
@@ -186,6 +196,7 @@ async function rawChat(config, messages, options) {
         temperature,
         max_tokens: maxTokens,
         stream: false,
+        ...(reasoningEffort ? { reasoning_effort: reasoningEffort } : {}),
         ...(jsonMode ? { response_format: { type: 'json_object' } } : {})
       })
     });
@@ -319,7 +330,7 @@ async function chatJson(options) {
       ...options,
       jsonMode: false,
       temperature: 0,
-      maxTokens: Math.min(options.maxTokens || 5000, 5000),
+      maxTokens: Math.min(options.maxTokens || 5000, 16000),
       signal
     });
   } catch (err) {

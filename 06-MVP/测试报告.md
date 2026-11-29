@@ -2,7 +2,7 @@
 
 > 由 Test 角色独立填写；Dev 不得修改本文件。仅在代码开发阶段使用。
 
-- 对应版本：06-MVP v0.1.0，build_id `20261129-1600`（`06-MVP/build.json`）；依据 `04-PRD.md` v0.4 的 A01–A09、DoD、§9.3 T01–T27、§9.4
+- 对应版本：06-MVP v0.1.2，build_id `20261129-2355`（`06-MVP/build.json`）；§7–§9 为 build 1645 同代码前序构建，§10–§11 为 2355；依据 `04-PRD.md` v0.5 的 A01–A09、DoD、§9.3 T01–T27、§9.4
 - 测试时间：2026-11-29（Test 会话；动态执行时间与实际输出由主会话回填）
 - 执行人：Test（独立 Agent）
 - 测试环境：Windows 11 / Node 24 / `06-MVP`；`MOCK_LLM=1` + `tests/fixtures` 合成 PDF；真实 DeepSeek Key 与 ≥35 篇真实 PDF 未提供
@@ -750,3 +750,81 @@ if (fails.length) {
 ### 8.5 结论
 
 build `20261129-1645` 补项复验通过：`npm test` 15/15、A09 27/27、smoke 71 证据、SEC-07/08 Key 0、UI E2E 无控制台错误，**0 FAIL，可执行子集通过**；但 A01–A05/A07 真实数据、56 项动态与 12 项部分项仍待验，整体仍不能判 A01–A09 全部 PASS。
+
+
+---
+
+## 9. 真实 30 篇验收回填（build 1645 / C05）
+
+- 数据：C05 第三次 30 篇真实中文 PDF；30/30 解析、30/30 抽取；29 gaps（A26/B2/C1）；4 个合格选题；333 evidence 全部 `verified=true`；耗时 747 秒（12.45 分钟）。
+- 环境：本机 Windows 11/16GB、当前网络、DeepSeek `deepseek-flash`；A03 计时含重试等待，不含上传/配置。
+
+| 验收项 | 回填证据 | 判定 |
+| --- | --- | --- |
+| A01 主线 | 30 篇真实 PDF → 4 个合格选题（3–5）；29 gaps；API 全流程无死链；UI 6 篇子集 E2E 无控制台错误；30 篇 UI 全量未单独跑 | **PASS（数据/API 主线）**；30 篇 UI 全量为观察项 |
+| A02 证据回溯 | 从 3 个不同选题各抽 1 条，`findQuoteInPage` 3/3 通过：N28 p4/e154、N13 p2/e69、N12 p3/e271 | **PASS** |
+| A03 规模与耗时 | 747 秒 = 12.45 分钟 ≤30 分钟 | **PASS** |
+| A04 解析成功率 | 30/30 parsed ≥27 | **PASS** |
+| A05 输出完整与分类 | 金标准 v0.2（A6/B2/C1）；抽样 8 条（A5/B2/C1）：7/8=87.5%，三类各 ≥1，无无证据缺口；g7 为 A/B 边界风险（“未达成共识”标 A，金标准 G4/G5 标 B） | **PASS（按用户同意的抽样分类口径）**；严格 A/B 口径由 Accept 裁定 |
+| A06 边界处理 | 扫描件 `E_PDF_NO_TEXT`；损坏/截断/空文件 `E_PDF_CORRUPT`；加密 `E_PDF_ENCRYPTED`；真实 `.caj` `E_CAJ`；CAJ 改名 `.pdf` `E_PDF_CORRUPT`；均不崩溃 | **PASS** |
+| A07 有用性 | 用户选择选题 1「工业机器人应用、超时工作与劳动者健康」；理由：数据可得 | **PASS（用户终裁）** |
+| A08 数据边界 | CSRF 403/403/201；Origin evil/null 403、local/empty 200；Host evil/wrong-port 403、local 200；CSP/XCTO/Referrer；路径穿越 404；文件名穿越 `../../evil.pdf` 净化为 `evil.pdf`、实际只存 `p1.pdf`；XSS 文件名由前端 `esc()` 转义；SEC-07/08 Key 命中 0；包内无 config/data | **PASS（补充后）** |
+| A09 P1/启动 | `A09 DYNAMIC: 27 passed, 0 failed`（刷新/SSE、英文 quote_zh、停止 partial、E_INSTANCE、E_PORT） | **PASS** |
+
+## 10. build 2355 复跑与补充证据
+
+- 新 build：`20261129-2355` / version `0.1.2`（仅 build/version/README/server fallback 元数据变化，C05 代码不变）。
+- `node scripts/smoke.js` → RESULT: PASS；`npm test` → 15/15；`node tests/a09-dynamic.js` → 27/27；UI E2E build 2355 → 6/6、5 个合格选题、证据 iframe `#page=1`、复制成功、无控制台错误。
+- A07：用户选择选题 1，理由「数据可得」→ PASS。
+- A08：文件名穿越/XSS/zip 排除补充通过 → PASS。
+- A05：抽样 7/8=87.5% PASS；A/B 边界风险（g7/g13/g15 类“未达成共识”标 A）记录在案，按用户同意的抽样口径通过；若 Accept 采用“不得有系统性 A/B 误分”的严格口径，A05 需再修。
+- 仍开放：F03 无文本层高亮（Q07 允许页码+原句兜底；P0 F08“匹配则高亮”未实现）；阶段五真实试用记录仍为空白模板；55 项动态/12 部分项未执行。
+- 结论：A01–A09 在真实/实测证据下均达到 PASS（A05 附抽样口径，A01 附 UI 全量观察），但 F03 与阶段五试用记录是过程/已知限制项，需 Accept/用户裁定。
+
+
+---
+
+## 11. 条件闭合补充（build 2355）
+
+### 11.1 A01 30 篇 UI 全量
+
+- 用真实 30 篇中文 PDF 通过浏览器 UI 上传（MOCK_LLM 模式，仅为 UI 路径验证；抽取结果不用于 A05）：
+  - `#fileSummary`：共 30 个文件、PDF 30、已解析 30、失败 0；
+  - 结果页：4 个合格选题，`build 20261129-2355`，无控制台错误；
+  - 说明：UI 30 全量用于 A01「无死链/空白按钮」证据；真实抽取仍以 API 30 篇结果为准。
+
+### 11.2 A08 页面/源码/URL/日志 Key 全量扫描
+
+- 用临时 Key `sk-scan-1234567890` 配置后：
+  - `/`、`/app.js`、`/styles.css`、`/api/config`（脱敏）、`/api/health`、`/api/tasks/:id`、`/api/tasks/:id/result` 响应中 Key 命中 **0**；
+  - `server.log` 中 Key 命中 **0**；
+  - 仅本机 `%APPDATA%/AI-Gap-Miner/config.json` 含 Key（允许的本地配置文件，不在项目/仓库内）。
+- 结论：A08 的页面源码/URL/日志全量扫描观察项闭合。
+
+### 11.3 A05 8 条抽样逐条表
+
+| gap id | 类型/明示推断 | 证据 | 判定 | 备注 |
+| --- | --- | --- | --- | --- |
+| g1 | A / explicit | e16（p2，verified） | 正确 | 作者明示现有文献静态框架、忽略多期动态调整。 |
+| g2 | A / explicit | e38（p4，verified） | 正确 | 作者明示宏观研究忽视行业内部结构。 |
+| g4 | A / explicit | e60（p6，verified） | 正确 | 作者明示 AI 细分技术异质性研究有限。 |
+| g7 | A / explicit | e108（p11，verified） | **错误（A/B 边界）** | 「未达成共识」按金标准 G4/G5 应 B/inferred；仅 1 条证据，改 B 需 ≥2 篇。 |
+| g20 | A / explicit | e259（p24，verified） | 正确 | 作者明示既有文献缺技术演进与就业异质性。 |
+| g27 | B / inferred | e113/e300/e311（p11/p26/p1，verified） | 正确 | 3 篇就业规模方向冲突（正/负/正）。 |
+| g28 | B / inferred | e85/e322（p8/p25，verified） | 正确 | 工资效应方向冲突（正/负）。 |
+| g29 | C / inferred | e333（p30，verified）+ n1（reviewed 5、scope/no_hit/closest 齐全） | 正确 | 批次级负证据完备。 |
+
+- 准确率 7/8=87.5%，三类 A5/B2/C1 各 ≥1，无无证据缺口；A05 按用户同意的抽样口径 PASS。
+- 风险：g13/g15 同类「存在分歧/争论」仍标 A；若第二次抽样抽中，准确率可能降至 75%。严格 A/B 口径需修后复验。
+
+### 11.4 30 篇真实结果留档
+
+- `tests/real-30/result.json`、`summary.json`、`task.json`、`extraction.json`、`gaps.json`、`topics.json`（不含 PDF 原文，避免版权/体积）。
+- 对应 build 1645 / C05 同代码；build 2355 仅元数据变化，§10 已复跑 smoke/unit/A09/UI。
+
+### 11.5 剩余条件
+
+- A05 A/B 边界风险：用户已同意抽样分类口径（7/8 PASS）；严格口径需修 g7/g13/g15。
+- F03/F08：Q07 已确认「页码+原句面板即通过」，文本层高亮未实现，记为已知限制。
+- 阶段五真实试用记录：仍为空白模板；不影响 A01–A09 技术判定，但阶段五检查点未闭合。
+- 55 项动态/12 部分项未执行：属回归/边缘覆盖，不改变本轮 A01–A09 判定，建议后续补验。

@@ -1,0 +1,6859 @@
+{
+  "extractions": [
+    {
+      "id": "x1",
+      "paper_id": "p1",
+      "fields": {
+        "title": {
+          "value": "人工智能、技能剥离与企业收入差距",
+          "evidence_ids": [
+            "e1"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "刘东升，袁媛",
+          "evidence_ids": [
+            "e2"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2026",
+          "evidence_ids": [
+            "e3"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "财经研究",
+          "evidence_ids": [
+            "e4"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "文章整合在线招聘平台数据与A股上市公司年报文本数据，从岗位技能需求动态变化视角考察企业AI应用对内部收入差距的影响及微观机制；发现AI提高普通员工工资、对管理层影响较弱，从而缩小收入差距，机制包括技能需求变化与生产率提升。",
+          "evidence_ids": [
+            "e5"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "已有研究多关注宏观层面的劳资分配或区域收入差距，对企业内部不同群体的收入分化关注不足；机制分析较简单，未从微观视角系统分析AI对不同群体收入差异的影响路径。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 2 页归一化文本的连续子串。"
+        },
+        "research_question": {
+          "value": "AI技术如何影响企业内部不同群体的收入差距？其影响机制有哪些？",
+          "evidence_ids": [
+            "e6"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "核心解释变量为企业AI应用水平（AI_Shock）；被解释变量为收入差距（Gap）、管理层平均工资（lnMwage）、普通员工平均工资（lnEwage）；机制变量包括管理层/普通员工技能要求与企业全要素生产率（TFP）；理论框架为人力资本理论与技能剥离/技能重构。",
+          "evidence_ids": [
+            "e7"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "理论：人力资本理论、技能剥离与技能重构；方法：两阶段最小二乘法（2SLS）、机器学习、文本分析、OP法测度企业全要素生产率。",
+          "evidence_ids": [
+            "e8"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "中国A股上市公司2017—2023年样本（3006家企业），并整合在线招聘平台13.87万条招聘信息与上市公司年报文本数据。",
+          "evidence_ids": [
+            "e9"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "AI显著缩小企业内部收入差距；AI提高普通员工平均工资、对管理层影响较弱；效应在非国有企业、市场集中度较低行业及专业技术与服务类职业中更突出；机制包括技能需求变化和生产率提升。",
+          "evidence_ids": [
+            "e10"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x2",
+      "paper_id": "p2",
+      "fields": {
+        "title": {
+          "value": "人工智能技术能提高企业 ESG 表现吗？",
+          "evidence_ids": [
+            "e11"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "唐秋雨、谭伟杰、申明浩、徐磊",
+          "evidence_ids": [
+            "e12"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2025",
+          "evidence_ids": [
+            "e13"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "财经研究",
+          "evidence_ids": [
+            "e14"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "人工智能技术与ESG理念融合；文章构建多期动态博弈模型，基于2011—2021年A股上市公司人工智能专利与ESG新闻数据实证检验；发现人工智能技术显著改善企业ESG表现，且在较大规模、非重污染行业与较高数字经济发展水平地区更明显；机制为促进ESG投资和提升信息透明度；媒体ESG新闻情绪发挥调节作用。",
+          "evidence_ids": [
+            "e15"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "现有文献多采用静态分析框架，主要关注新技术对ESG表现的直接效应，忽略了企业在ESG行动中的多期动态调整；相关实证研究也相对较少，AI技术效应与利益相关者理论的结合尚不充分。",
+          "evidence_ids": [
+            "e16"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "人工智能技术如何影响企业ESG表现？",
+          "evidence_ids": [
+            "e17"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "自变量为人工智能技术（AII，企业当年AI专利申请量加1取对数）；因变量为企业ESG表现（华证ESG综合得分/100）；机制变量包括ESG投资（环保投资、绿色并购、社保缴付、社会捐赠）与信息透明度（信息不对称、分析师跟踪、环境信息披露）；调节变量为媒体ESG“新闻情绪”；理论框架为利益相关者理论、成本收入分析与多期动态博弈。",
+          "evidence_ids": [
+            "e18"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "理论采用利益相关者理论、成本收入分析和多期动态博弈模型；实证采用固定效应回归，并进行工具变量、DID、倾向得分匹配、Heckman两步法、安慰剂及稳健性检验。",
+          "evidence_ids": [
+            "e19"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "2011—2021年中国沪深A股上市公司样本，最终得到25,309个企业—年度观测值；AI专利文本来自WinGo，年报来自巨潮网，其他企业特征数据主要来自CSMAR和Wind。",
+          "evidence_ids": [
+            "e20"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "人工智能技术显著改善企业ESG表现，环境（E）和社会（S）维度更明显而治理（G）维度不显著；在较大规模、非重污染行业和高数字经济水平地区企业中更显著；机制为促进ESG投资与提升信息透明度；ESG“新闻情绪”具有调节作用，正面情绪强化、负面情绪削弱、中性情绪不显著。",
+          "evidence_ids": [
+            "e21"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未来可通过长期跟踪和提高治理数据质量，进一步理解人工智能技术对公司治理维度的潜在影响。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 9 页归一化文本的连续子串。"
+        }
+      }
+    },
+    {
+      "id": "x3",
+      "paper_id": "p3",
+      "fields": {
+        "title": {
+          "value": "智能化转型、技能适配与就业结构分化",
+          "evidence_ids": [
+            "e22"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "李静、方婉玥、王灿",
+          "evidence_ids": [
+            "e23"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2026",
+          "evidence_ids": [
+            "e24"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "中国工业经济",
+          "evidence_ids": [
+            "e25"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "从“教育偏向—技能适配”视角分析智能化转型下教育体系如何健全劳动力技能适配机制；智能化转型通过互补效应促进就业总量增长但结构上呈高技能互补、低技能替代；过度教育调节呈效能分化，抑制高技能及总体互补效应但缓解低技能替代。",
+          "evidence_ids": [
+            "e26"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "既有研究在就业总量及结构变化方面已有进展，但供给侧层面尤其劳动力技能适配机制的系统性研究仍相对薄弱。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 2 页归一化文本的连续子串。"
+        },
+        "research_question": {
+          "value": "在智能化转型中，教育调整缺口引致的技能错配深化（过度教育率上升）如何调节智能化转型对劳动力就业总量与结构的影响，并形成就业结构分化。",
+          "evidence_ids": [
+            "e27"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "自变量：企业智能化转型；因变量：劳动力就业总量及高/低技能就业结构；调节变量：行业过度教育率（技能错配）；理论框架：“教育偏向—技能适配”与智能化转型。",
+          "evidence_ids": [
+            "e28"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "构建“教育偏向—技能适配”与智能化转型理论框架；采用投影寻踪模型测度企业智能化转型，并以交互项调节效应模型、Bartik工具变量和2SLS进行实证。",
+          "evidence_ids": [
+            "e29"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "CFPS 2010—2022年双年度（16—60岁）数据与2010—2022年中国A股上市公司数据匹配；就业结构回归样本期为2012—2022年，并含20636份年报、CNRDS专利、Wind/CSMAR及统计年鉴数据。",
+          "evidence_ids": [
+            "e30"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "智能化转型总体促进劳动力需求增长，结构上呈高技能互补、低技能替代；过度教育率上升削弱高技能及总体互补效应，但缓解低技能替代。",
+          "evidence_ids": [
+            "e31"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "受数据可得性限制，机制变量M1=Jmr（行业对口率）与M4=Nfc（行业认知技能需求）并非基期数据。",
+          "evidence_ids": [
+            "e32"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x4",
+      "paper_id": "p4",
+      "fields": {
+        "title": {
+          "value": "自动化的制造业劳动收入份额效应——基于行业内结构变化视角",
+          "evidence_ids": [
+            "e33"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "于泽，张紫洋，吴孟非",
+          "evidence_ids": [
+            "e34"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2026",
+          "evidence_ids": [
+            "e35"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "中国工业经济",
+          "evidence_ids": [
+            "e36"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "利用中国工业企业数据发现，1998—2015年中国制造业劳动收入份额演变呈阶段结构性特征：2007年前行业平均效应和行业结构效应驱动下降；2007年后结构效应由负转正并与平均效应抵消，劳动收入份额基本不变。构建异质性企业动态一般均衡模型，区分一般性与前沿自动化技术进步，解释结构性影响。",
+          "evidence_ids": [
+            "e37"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "现有宏观总量研究多基于代表性企业假设，相对忽视行业内部企业层面的结构性变化；企业层面研究也未进一步分析自动化影响由企业传导至行业宏观层面的机制。",
+          "evidence_ids": [
+            "e38"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "自动化在制造业劳动收入份额演变中发挥什么作用？制造业内部结构性演变与自动化有何关联？深入企业层面，自动化的影响机制和模式呈现怎样的特征？",
+          "evidence_ids": [
+            "e39"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "因变量：行业加权劳动收入份额（分解为行业平均效应和行业结构效应）；核心自变量：一般性技术进步与前沿技术进步；企业层面机制变量：企业生产率异质性、自动化生产份额、企业劳动收入份额、企业增加值份额/市场份额；理论框架：包含异质性企业的动态一般均衡模型。",
+          "evidence_ids": [
+            "e40"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "理论分析与数值模拟；构建包含异质性企业的动态一般均衡模型，进行参数校准、比较静态分析和反事实分析。",
+          "evidence_ids": [
+            "e41"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "中国工企数据库微观数据；1998—2015年中国制造业企业",
+          "evidence_ids": [
+            "e42"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "1998—2007年自动化表现为前沿与一般性技术进步，产生负向行业平均效应和行业结构效应；2007—2015年主要表现为一般性技术进步，行业结构效应由负转正并与行业平均效应抵消，劳动收入份额基本不变；自动化主要通过在职企业和进入企业影响劳动收入份额。",
+          "evidence_ids": [
+            "e43"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "模型对底层1%和顶层1%企业劳动收入份额及其增加值份额的拟合效果欠佳。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 14 页归一化文本的连续子串。"
+        },
+        "future_research": {
+          "value": "进一步考察自动化对服务业劳动收入份额的影响",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 21 页归一化文本的连续子串。"
+        }
+      }
+    },
+    {
+      "id": "x5",
+      "paper_id": "p5",
+      "fields": {
+        "title": {
+          "value": "工业智能化与收入分配格局演变：经济发展机遇背后的分配失衡隐忧",
+          "evidence_ids": [
+            "e44"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "齐亚东，李天宇，刘迈坚，张屹山",
+          "evidence_ids": [
+            "e45"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2026",
+          "evidence_ids": [
+            "e46"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "中国工业经济",
+          "evidence_ids": [
+            "e47"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "工业智能化在拓展经济增长空间、提升生产效率的同时深刻重塑收入分配格局。本文构建包含异质性家庭、工业机器人和内生技术创新的动态随机一般均衡模型，考察工业智能化对就业结构、要素收入份额和收入分配格局的影响机制，并评估财政再分配政策的调节效果。",
+          "evidence_ids": [
+            "e48"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "现有研究对工业智能化分配效应的分析多集中于单一维度，或侧重劳动力市场内部技能结构变迁，或关注资本与劳动总体份额变化，鲜有文献将要素间收入份额调整与基于技能异质性的劳动力就业结构分化纳入统一理论框架。",
+          "evidence_ids": [
+            "e49"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "工业智能化的微观机制如何在理论模型中更合理刻画？机器人应用如何影响劳动力就业结构与要素收入份额？收入分配格局将呈现何种动态变化？财税政策如何调节相关分配效应？",
+          "evidence_ids": [
+            "e50"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "核心变量/框架为工业智能化（机器人应用效率冲击、智能投入要素密集度）通过就业结构分化渠道和要素收入份额偏向渠道影响收入分配格局；模型包含低技能工薪家庭、高技能工薪家庭、资本型家庭等异质性家庭，以及工业机器人和内生技术创新。",
+          "evidence_ids": [
+            "e51"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "动态随机一般均衡（DSGE）模型（包含异质性家庭、工业机器人和内生性技术创新）。",
+          "evidence_ids": [
+            "e52"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "基于中国工业智能化现实特征和7个典型化事实进行参数校准与一阶矩匹配，未使用微观样本数据。",
+          "evidence_ids": [
+            "e53"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "工业智能化通过就业结构分化渠道和要素收入份额偏向渠道扩大异质性家庭收入差距：机器人应用替代低技能劳动、互补高技能劳动，机器人要素收入份额上升、低技能劳动收入份额下降，初次分配向资本型家庭倾斜；一次性转移支付更改善公平但有效率损失，劳动补贴和消费补贴更保障效率但分配改善有限。",
+          "evidence_ids": [
+            "e54"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x6",
+      "paper_id": "p6",
+      "fields": {
+        "title": {
+          "value": "人工智能发展如何影响劳动技能溢价？",
+          "evidence_ids": [
+            "e55"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "张辽、郭泱君",
+          "evidence_ids": [
+            "e56"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2026",
+          "evidence_ids": [
+            "e57"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "劳动经济研究",
+          "evidence_ids": [
+            "e58"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "以2010-2023年中国沪深A股上市公司为样本，考察人工智能发展对劳动技能溢价的影响、作用机制与异质性，并分析机器学习等代表性AI技术的差异化影响。",
+          "evidence_ids": [
+            "e59"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "既有研究多将人工智能视为整体技术范畴，或以工业机器人等单一技术形态作为代理变量，针对人工智能细分技术对技能溢价异质性影响的研究仍较有限。",
+          "evidence_ids": [
+            "e60"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "厘清人工智能发展对劳动技能溢价的影响及其作用机制，并从微观企业视角系统论证二者关系与传导路径。",
+          "evidence_ids": [
+            "e61"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "被解释变量为企业劳动技能溢价（spill），核心解释变量为企业人工智能发展水平（tAI），并控制企业、地区层面变量。",
+          "evidence_ids": [
+            "e62"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "建立双向固定效应模型进行实证检验，并采用聚类到企业层面的稳健标准误。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 9 页归一化文本的连续子串。"
+        },
+        "sample_data": {
+          "value": "2010-2023年沪深A股上市企业数据；企业基本信息和财务数据来自CSMAR和上市公司年报，年报来自新浪财经网。",
+          "evidence_ids": [
+            "e63"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "人工智能发展显著加剧劳动技能溢价；机制上通过劳动替代效应和劳动创造效应导致技能溢价扩大。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 1 页归一化文本的连续子串。"
+        },
+        "limitations": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x7",
+      "paper_id": "p7",
+      "fields": {
+        "title": {
+          "value": "劳动保护、特定技能依赖与工业机器人兴起",
+          "evidence_ids": [
+            "e64"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "蒋为、吉萍、赵敏",
+          "evidence_ids": [
+            "e65"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2023",
+          "evidence_ids": [
+            "e66"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "世界经济",
+          "evidence_ids": [
+            "e67"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "从劳动力特定技能视角研究劳动保护制度差异对工业机器人兴起的影响；构建不完全信息纳什博弈模型，提出特定技能提升效应与机器人替代效应；用1993-2019年跨国数据广义双重差分识别，发现劳动保护平均影响不显著，但与行业特定技能依赖度交互后负向显著；并以中国《劳动合同法》准自然实验验证理论适用性。",
+          "evidence_ids": [
+            "e68"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "既有机器人与劳动力市场研究结论不一致，且均以劳动力市场无摩擦为前提，忽视制度因素（如劳动保护）在“机器换人”中的作用。",
+          "evidence_ids": [
+            "e69"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "劳动保护是否加速“机器换人”进程，过度工业自动化是否可能加剧失业。",
+          "evidence_ids": [
+            "e70"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "自变量为劳动保护；因变量为工业机器人应用/自动化；调节变量为行业特定技能依赖度；理论机制包括特定技能提升效应和机器人替代效应。",
+          "evidence_ids": [
+            "e71"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "理论：基于不完全信息Nash博弈构建劳动力特定技能获取与企业机器人决策模型；方法：广义双重差分（DID）识别劳动保护对工业机器人兴起的影响。",
+          "evidence_ids": [
+            "e72"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "1993-2019年全球50个国家13个3位数制造业行业和3个2位数非制造业行业面板数据；使用IFR机器人数据、OECD EPL、O*NET/BLS技能依赖度数据，并辅以中国《劳动合同法》企业层面准自然实验。",
+          "evidence_ids": [
+            "e73"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "劳动保护对工业机器人应用的平均影响不显著；与行业特定技能依赖度交互后显著为负，表明在特定技能依赖度更高行业中劳动保护抑制机器人替代；中国《劳动合同法》证据验证理论模型适用性。",
+          "evidence_ids": [
+            "e74"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x8",
+      "paper_id": "p8",
+      "fields": {
+        "title": {
+          "value": "机器人应用、人机适配与工资效应",
+          "evidence_ids": [
+            "e75"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "屈小博、黄海",
+          "evidence_ids": [
+            "e76"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2024",
+          "evidence_ids": [
+            "e77"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "世界经济",
+          "evidence_ids": [
+            "e78"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "本文利用中国企业-员工匹配调查数据，从微观层面研究机器人应用对劳动力工资的影响及其机制。研究发现机器人应用带来5.4%的工资增长效应，验证了中国制造业企业机器人应用的“生产率效应”大于“替代效应”；机制是通过企业员工结构与机器人适配提高全要素生产率，进而提高平均工资；认知技能越高的员工越可能获得更高工资；提升劳动者技能的公共政策可应对收入差距扩大。",
+          "evidence_ids": [
+            "e79"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "已有文献主要集中在行业和区域层面，缺乏直接的微观经验证据；基于企业生产率讨论机器人应用的文献较少；对应对收入不平等策略的讨论不足。",
+          "evidence_ids": [
+            "e80"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "机器人应用对劳动力工资的影响及其机制。",
+          "evidence_ids": [
+            "e81"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "理论框架为基于工作任务模型的生产率效应与替代效应；核心自变量为企业是否应用机器人（0/1），因变量为员工月工资对数，机制变量为企业全要素生产率（TFP）和人机适配。",
+          "evidence_ids": [
+            "e82"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "基于工作任务理论模型；使用2016、2018年CEES数据，采用工具变量法（城市机器人补贴强度作为工具变量），用OP/LP法测算TFP，并进行蒙特卡洛模拟。",
+          "evidence_ids": [
+            "e83"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "2016、2018年CEES中国企业-员工匹配调查；2016年覆盖广东、湖北，2018年扩展到四川、江苏、吉林；回归样本25,706名员工、3,486家企业。",
+          "evidence_ids": [
+            "e84"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "机器人应用带来约5.4%的工资增长；生产率效应大于替代效应；机制是员工结构与机器人适配提高企业TFP；认知技能越高越可能获得工资溢价；技能提升公共政策可缓解收入差距。",
+          "evidence_ids": [
+            "e85"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "受数据限制无法直接验证方程(12)右侧第二项的正负；工具变量为两期截面数据，时间变异性不足。",
+          "evidence_ids": [
+            "e86"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x9",
+      "paper_id": "p9",
+      "fields": {
+        "title": {
+          "value": "积极应对人工智能的就业冲击",
+          "evidence_ids": [
+            "e87"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "王春超、聂雅丰",
+          "evidence_ids": [
+            "e88"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2025",
+          "evidence_ids": [
+            "e89"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "劳动经济研究",
+          "evidence_ids": [
+            "e90"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "research_question": {
+          "value": "如何应对人工智能对就业的潜在冲击，实现科技进步与高质量充分就业协同演进",
+          "evidence_ids": [
+            "e91"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "替代效应、增强效应、创造效应三重框架；涉及就业总量、就业结构与就业质量",
+          "evidence_ids": [
+            "e92"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "以替代效应、增强效应、创造效应为分析框架",
+          "evidence_ids": [
+            "e93"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "2025年深圳市“人工智能影响劳动力市场”专项企业问卷调查",
+          "evidence_ids": [
+            "e94"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "企业部署人工智能后，与人工智能相关岗位数量平均增加48.4%",
+          "evidence_ids": [
+            "e95"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x10",
+      "paper_id": "p10",
+      "fields": {
+        "title": {
+          "value": "机器人和人工智能对就业的影响及趋势",
+          "evidence_ids": [
+            "e96"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "Yu Xiaobo（于晓波）",
+          "evidence_ids": [
+            "e97"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2019",
+          "evidence_ids": [
+            "e98"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "中国人口科学（Chinese Journal of Population Science）",
+          "evidence_ids": [
+            "e99"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "以机器人和人工智能为代表的新技术革命引起对就业与任务需求影响及趋势的广泛关注；本文从微观视角回顾相关影响与趋势，分析替代效应、补偿效应及技能需求变化。",
+          "evidence_ids": [
+            "e100"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "research_question": {
+          "value": "从微观视角回顾新技术革命对就业需求与任务需求的影响及趋势。",
+          "evidence_ids": [
+            "e101"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "核心框架为新技术变革的替代效应（substitution effect）与补偿/抵消效应（offsetting effect）对就业需求、任务与技能需求的影响。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 11 页归一化文本的连续子串。"
+        },
+        "theory_method": {
+          "value": "文献综述/微观视角的文献回顾。",
+          "evidence_ids": [
+            "e102"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "机器人和人工智能是经济发展与技术进步的阶段；新技术变革的替代效应造成机器替代劳动与智力工作，补偿效应则创造新任务并提高劳动需求与劳动收入份额，同时改变技能需求与工作技能结构。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 11 页归一化文本的连续子串。"
+        },
+        "limitations": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x11",
+      "paper_id": "p11",
+      "fields": {
+        "title": {
+          "value": "人工智能技术对制造业就业的影响——基于PSM-DID模型",
+          "evidence_ids": [
+            "e103"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "龙莹，赵浩然",
+          "evidence_ids": [
+            "e104"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2025",
+          "evidence_ids": [
+            "e105"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "华南理工大学学报（社会科学版）",
+          "evidence_ids": [
+            "e106"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "基于2015—2023年沪深A股上市制造业企业数据，将制造业企业划分为AI企业和非AI企业，运用多时点PSM-DID模型研究人工智能技术对制造业就业规模与就业结构的影响；发现人工智能技术显著扩大整体就业规模，主要通过提高研发投入强度实现，并对不同学历员工产生极化效应，且影响存在部门、行业和地区异质性。",
+          "evidence_ids": [
+            "e107"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "既有研究对人工智能技术就业影响尚未达成共识，需进一步考察其对制造业就业的影响。",
+          "evidence_ids": [
+            "e108"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "人工智能技术对我国制造业就业规模与就业结构的影响。",
+          "evidence_ids": [
+            "e109"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "被解释变量为企业就业规模（Employees，员工人数+1取自然对数）；核心解释变量为人工智能技术（AI，企业是否参与人工智能产业链的二元变量）；中介变量为研发投入强度（RDratio，研发支出/营业收入）；控制变量包括地区经济水平、地方政府收入、企业年龄、企业规模、净资产收益率和资产负债率。",
+          "evidence_ids": [
+            "e110"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "采用多时点PSM-DID模型，结合倾向得分匹配、双重差分、固定效应和中介效应检验。",
+          "evidence_ids": [
+            "e111"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "2015—2023年沪深A股制造业上市公司，按是否融入AI产业链划分为AI企业与非AI企业。",
+          "evidence_ids": [
+            "e112"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "人工智能技术显著提高制造业企业整体就业规模；主要通过提高研发投入强度扩大就业规模；对研究生和高中及以下学历员工有显著正向效应，对大专学历员工有负向替代效应，呈“极化”现象；影响在生产/技术部门及不同细分行业、地区存在异质性。",
+          "evidence_ids": [
+            "e113"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "future_research": {
+          "value": "需要进一步研究人工智能技术如何调整销售策略和优化团队结构。",
+          "evidence_ids": [
+            "e114"
+          ],
+          "status": "found",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x12",
+      "paper_id": "p12",
+      "fields": {
+        "title": {
+          "value": "引领人工智能创造更多更高质量就业",
+          "evidence_ids": [
+            "e115"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "蔡昉",
+          "evidence_ids": [
+            "e116"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2025",
+          "evidence_ids": [
+            "e117"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "劳动经济研究",
+          "evidence_ids": [
+            "e118"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "人工智能发展具有双刃剑性质：既可能通过提高生产率创造新岗位，也可能替代劳动者造成就业破坏，最终净效应取决于人工智能发展和应用的导向。",
+          "evidence_ids": [
+            "e119"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "既有讨论虽已承认人工智能需要与人类对齐，但“与谁对齐”这一根本问题尚未解决。",
+          "evidence_ids": [
+            "e120"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "人工智能发展如何向就业优先战略和理念看齐，以及如何重塑人工智能技术变迁动机的理论依据与实践路径。",
+          "evidence_ids": [
+            "e121"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "核心框架为人工智能就业影响的双重效应（就业创造与就业破坏），并以就业优先战略/对齐为规范框架、将就业影响置于创造性破坏分析框架中；核心动机变量是技术变迁动机。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 1 页归一化文本的连续子串。"
+        },
+        "theory_method": {
+          "value": "理论分析与政策分析，并结合跨国经验数据比较（世界银行118个国家和地区数据等）。",
+          "evidence_ids": [
+            "e122"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "使用2018—2023年全球及中国工业机器人数据等宏观数据；文中还使用世界银行118个国家和地区数据、ILO工资数据和中国劳动年龄人口等数据。",
+          "evidence_ids": [
+            "e123"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "人工智能的就业影响并非技术宿命；技术本身不决定最终结果，经济社会体制的因应性变革及其成效才是决定就业影响的关键。",
+          "evidence_ids": [
+            "e124"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x13",
+      "paper_id": "p13",
+      "fields": {
+        "title": {
+          "value": "大语言模型对劳动力需求的影响",
+          "evidence_ids": [
+            "e125"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "廖婉晴，郭允航，赵 楠",
+          "evidence_ids": [
+            "e126"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2026",
+          "evidence_ids": [
+            "e127"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "财经研究",
+          "evidence_ids": [
+            "e128"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "使用2022年1月至2024年3月上市公司55万余条在线招聘广告，结合BERT与连续DID考察大语言模型对劳动力需求的多维影响；短期总招聘无显著影响，但互补性职业占比上升，工资、学历与经验要求提高；机制涉及高级认知技能、随和性和非例行认知任务需求上升以及外向性、情绪稳定性需求下降；大型、盈利和现金充裕企业调整更强。",
+          "evidence_ids": [
+            "e129"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "对中国的因果与结构证据有限，且从技能、任务与企业异质性角度分析机制不足",
+          "evidence_ids": [
+            "e130"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "大语言模型对不同维度招聘需求的总体影响，以及不同技能和任务需求的变化。",
+          "evidence_ids": [
+            "e131"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "连续DID框架；结果变量包括总招聘、互补性职业占比、工资、学历要求和经验要求；机制变量包括高级认知技能、随和性、非例行认知任务、外向性和情绪稳定性；异质性变量包括企业规模、盈利和现金充裕度",
+          "evidence_ids": [
+            "e132"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "BERT模型与连续双重差分模型",
+          "evidence_ids": [
+            "e133"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "智联招聘2022年1月至2024年3月上市公司招聘样本",
+          "evidence_ids": [
+            "e134"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "中短期内对总体招聘数量无明显影响，但改变职业相对需求，显著增加互补型职业招聘占比；并提高薪资、学历和工作经验要求，增加智慧技能、随和性及非常规认知任务需求。",
+          "evidence_ids": [
+            "e135"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "样本仅覆盖规模较大的上市公司，可能无法代表整个劳动力市场的需求变动",
+          "evidence_ids": [
+            "e136"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未来可采用更直接方法测算中国职业的大语言模型暴露度",
+          "evidence_ids": [
+            "e137"
+          ],
+          "status": "found",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x14",
+      "paper_id": "p14",
+      "fields": {
+        "title": {
+          "value": "指尖赋能，阡陌共富：数字技术如何缩小农户内部收入差距？",
+          "evidence_ids": [
+            "e138"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "张锦华、杨珂凡、赵文铖",
+          "evidence_ids": [
+            "e139"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2025",
+          "evidence_ids": [
+            "e140"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "财经研究",
+          "evidence_ids": [
+            "e141"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "基于2023年“千村调查”数据，从微观视角分析数字技术使用与农户内部收入差距的关系及机制；发现数字技术使用显著缓解农户内部收入差距，并通过提高低收入农户能力和推动资本回报收敛发挥作用。",
+          "evidence_ids": [
+            "e142"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "已有研究关于数字经济对收入差距是“增收扩距”还是“增收缩距”仍存争议；现有文献主要聚焦区域和城乡收入差距，对农户内部收入差距探讨较少。",
+          "evidence_ids": [
+            "e143"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "数字技术是否缩小农户内部收入差距？",
+          "evidence_ids": [
+            "e144"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "因变量为农户内部收入差距（Kakwani指数）；核心自变量为农户数字技术使用（0/1虚拟变量及使用程度）；机制变量包括农产品销售、创业行为、规模经营（可行能力集扩张）以及人力资本、社会资本、物质资本回报收敛；理论框架涉及可行能力理论与资本回报收敛。",
+          "evidence_ids": [
+            "e145"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "理论涉及可行能力理论与资本回报收敛；方法包括内生处理效应回归模型（ETR）、工具变量分位数模型（IVQR）、倾向得分匹配（PSM）和两阶段最小二乘法（2SLS）。",
+          "evidence_ids": [
+            "e146"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "2023年上海财经大学“千村调查”数据，覆盖全国31省998村，保留从事农业生产农户并剔除缺失值、异常值和逻辑错误样本后，得到13652份农户家庭截面数据。",
+          "evidence_ids": [
+            "e147"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "数字技术使用显著缓解农户内部收入差距，且结论稳健；机制上具有益贫性，提升低收入农户能力并促进资本回报收敛。",
+          "evidence_ids": [
+            "e148"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x15",
+      "paper_id": "p15",
+      "fields": {
+        "title": {
+          "value": "工业机器人的应用如何影响劳动时长？",
+          "evidence_ids": [
+            "e149"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "邹艳君，黄凌云，张超，叶丹",
+          "evidence_ids": [
+            "e150"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2025",
+          "evidence_ids": [
+            "e151"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "财经研究",
+          "evidence_ids": [
+            "e152"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "基于2010—2018年CFPS与地区工业机器人安装密度数据，运用Probit模型发现工业机器人应用显著提高劳动者超时工作概率；收入激励与岗位替代压力是机制；并扩大劳动时长差距。",
+          "evidence_ids": [
+            "e153"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "既有工业机器人微观效应研究多从就业与收入切入，忽略超时工作这一福利维度；超时工作研究又忽略技术进步及劳动时长差距。",
+          "evidence_ids": [
+            "e154"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "工业机器人的广泛应用能否减轻劳动者工作负担、缓解中国劳动者的超时工作问题。",
+          "evidence_ids": [
+            "e155"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "核心解释变量为地区工业机器人安装密度（RB），被解释变量为是否超时工作（WT）；理论框架为创造效应与替代效应，并通过收入激励机制与岗位替代压力机制影响超时工作。",
+          "evidence_ids": [
+            "e156"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "Probit模型；并结合工具变量法、Heckman两步法、多水平Logistic模型进行稳健性检验；理论基于创造效应/替代效应与劳动供给理论。",
+          "evidence_ids": [
+            "e157"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "2010—2018年中国家庭追踪调查（CFPS）数据，匹配地区工业机器人安装密度数据。",
+          "evidence_ids": [
+            "e158"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "工业机器人应用显著提高超时工作概率；通过收入激励机制（低收入者更强）和岗位替代压力机制（替代可能性高、社保低者更强）起作用；提高最低工资/社保可缓解；并扩大高低技能劳动时长差距，低技能相对高技能每周多工作0.491小时。",
+          "evidence_ids": [
+            "e159"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "受数据限制，难以对职业类别进行进一步细分。",
+          "evidence_ids": [
+            "e160"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x16",
+      "paper_id": "p16",
+      "fields": {
+        "title": {
+          "value": "智能制造与劳动者健康——基于个体微观数据的考察",
+          "evidence_ids": [
+            "e161"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "盛丹、吕琳",
+          "evidence_ids": [
+            "e162"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2025",
+          "evidence_ids": [
+            "e163"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "财经研究（Journal of Finance and Economics）",
+          "evidence_ids": [
+            "e164"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "智能制造作为新质生产力的重要代表，对劳动者健康具有重要影响；文章基于2000—2015年中国海关、中国专利和CHNS数据库考察智能制造对劳动者健康的影响，发现智能制造提高劳动者身体健康和心理健康水平，并通过减少工作“时力”、增强工作价值感、缓解心理压力和改善工作环境等途径发挥作用，且对低技能劳动力和临时工更明显。",
+          "evidence_ids": [
+            "e165"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "既有文献更多关注智能制造对就业规模、就业结构、劳动报酬等的影响，较少考察劳动者健康。",
+          "evidence_ids": [
+            "e166"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "智能制造会对劳动者健康水平产生怎样的影响？其作用机制如何？",
+          "evidence_ids": [
+            "e167"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "自变量：智能制造（机器人使用、智能制造专利授权量）；因变量：劳动者健康（生病/受伤概率、心理及各类疾病）；机制路径：替代效应（工作时间与任务繁杂度）、生产率与岗位促进效应（就业价值感、心理压力）、绿色生产效应（工作环境）；异质性：技能水平（受教育水平）、用工性质（正式工/临时工）。",
+          "evidence_ids": [
+            "e168"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "基于任务偏向型技术变革等理论，采用双向固定效应模型进行实证分析，并结合工具变量法、机制检验和异质性分析。",
+          "evidence_ids": [
+            "e169"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "2000—2015年中国海关、中国专利和中国健康与营养调查（CHNS）数据库；基准回归观测值约4.4万。",
+          "evidence_ids": [
+            "e170"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "智能制造显著降低劳动者受伤或患病概率，提高身体健康水平；改善心理健康，并抑制情绪类、免疫系统、呼吸系统等疾病；主要通过工作“时力”双减、增强工作价值感、缓解心理压力和改善工作环境实现；健康促进效应在低技能劳动力和临时工群体中更明显。",
+          "evidence_ids": [
+            "e171"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "future_research": {
+          "value": "更全面地考察“技术与人”之间的关系。",
+          "evidence_ids": [
+            "e172"
+          ],
+          "status": "found",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x17",
+      "paper_id": "p17",
+      "fields": {
+        "title": {
+          "value": "机器人应用对就业转移的影响",
+          "evidence_ids": [
+            "e173"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "刘东升，王永中",
+          "evidence_ids": [
+            "e174"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2025",
+          "evidence_ids": [
+            "e175"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "财经研究",
+          "evidence_ids": [
+            "e176"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "利用中国家庭追踪调查数据和城市机器人渗透度数据，分析机器人应用对劳动者就业转移的影响。",
+          "evidence_ids": [
+            "e177"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "既有研究对机器人应用影响劳动力流动的结论存在明显分歧。",
+          "evidence_ids": [
+            "e178"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "研究城市机器人应用对本地劳动力就业转移的影响。",
+          "evidence_ids": [
+            "e179"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "自变量为机器人应用；因变量为劳动者就业转移/就业回流；中介机制为地区间收入水平和产业分布差异；调节因素为城市土地等资源稀缺程度。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 2 页归一化文本的连续子串。"
+        },
+        "theory_method": {
+          "value": "采用有序 logit 模型研究机器人应用对就业转移的影响。",
+          "evidence_ids": [
+            "e180"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "中国家庭追踪调查（CFPS）微观数据与城市机器人暴露度数据",
+          "evidence_ids": [
+            "e181"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "机器人应用促进劳动者就业回流，且主要由跨省回流引起。",
+          "evidence_ids": [
+            "e182"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x18",
+      "paper_id": "p18",
+      "fields": {
+        "title": {
+          "value": "人工智能、劳动力任务类型与城市规模工资溢价",
+          "evidence_ids": [
+            "e183"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "李静，闫曰奇，潘丽群",
+          "evidence_ids": [
+            "e184"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2023",
+          "evidence_ids": [
+            "e185"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "财经研究",
+          "evidence_ids": [
+            "e186"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "利用中国劳动力动态调查、国际机器人联盟和地级市数据，实证考察人工智能冲击下非常规与常规劳动力的城市规模工资溢价及机制；发现非常规劳动力获得更高的城市规模工资溢价，机制为学习与匹配效应，并存在区位和个体特征差异。",
+          "evidence_ids": [
+            "e187"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "既有研究多从性别、技能等角度分析城市规模工资溢价差异，较少从非常规/常规任务类型视角考察人工智能冲击下的异质性。",
+          "evidence_ids": [
+            "e188"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "人工智能的广泛应用是否会影响城市规模工资溢价，对不同任务类型劳动者是否产生不同影响，其影响机制是什么。",
+          "evidence_ids": [
+            "e189"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "被解释变量为个体工资（lnwage）；核心解释变量为城市规模（lncitysize）、人工智能应用（AI）及其交互项；以非常规/常规劳动力任务类型为异质性分组，学习效应与匹配效应为机制变量。",
+          "evidence_ids": [
+            "e190"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "基于任务偏向型技术（RBTC）与集聚经济学习、匹配机制，构建城市规模与人工智能交互项的计量模型，并采用工具变量法、重新划分劳动力类型和扩展样本进行稳健性检验。",
+          "evidence_ids": [
+            "e191"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "中国劳动力动态调查（CLDS2018）、国际机器人联盟（IFR）数据及地级市统计数据。",
+          "evidence_ids": [
+            "e192"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "城市规模带来工资溢价，人工智能应用使非常规劳动力获得更高的城市规模工资溢价；对非常规劳动力，人工智能强化学习、匹配效应；不同任务类型劳动力的溢价因区位和个体特征存在差异。",
+          "evidence_ids": [
+            "e193"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "仅考察集聚经济中的学习与匹配机制，未就共享机制展开研究。",
+          "evidence_ids": [
+            "e194"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x19",
+      "paper_id": "p19",
+      "fields": {
+        "title": {
+          "value": "自动化技术应用与企业人力资本结构——基于供应链视角的研究",
+          "evidence_ids": [
+            "e195"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "吴一平、陈家和、李鹏飞",
+          "evidence_ids": [
+            "e196"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2023",
+          "evidence_ids": [
+            "e197"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "财经研究",
+          "evidence_ids": [
+            "e198"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "利用2015—2019年上市公司采购自动化产品数据，从供应链视角研究自动化技术应用对企业人力资本结构的影响；发现采购自动化产品显著改善人力资本结构，且受产品类型、供应商特征、高管教育和行业竞争等影响，并改善经营绩效。",
+          "evidence_ids": [
+            "e199"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "现有文献关于自动化技术对企业劳动力需求的影响结论存在分歧或争论。",
+          "evidence_ids": [
+            "e200"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "从供应链视角考察下游企业采购上游自动化产品对其人力资本结构的影响。",
+          "evidence_ids": [
+            "e201"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "自变量为供应商自动化技术应用（基础型/集成型自动化产品）；因变量为企业人力资本结构；理论框架为资本-技能互补假说；并考察供应商特征、企业所有制、高管学历、行业竞争等异质性/调节因素。",
+          "evidence_ids": [
+            "e202"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "“资本−技能”互补假说；固定效应模型，辅以工具变量、倾向得分匹配和安慰剂检验等。",
+          "evidence_ids": [
+            "e203"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "2015—2019年中国非金融类A股上市公司，最终获得2738个有效企业样本和8562个企业—年度观测值。",
+          "evidence_ids": [
+            "e204"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "自动化技术应用能够显著改善企业人力资本结构；作用主要集中在采购集成型自动化产品的上市公司；供应商入网年限较长、供应商为生产商、地理距离较短时作用更大；在非国有企业、高管受教育程度较高、竞争性行业中作用更大；还显著提升下游上市公司绩效。",
+          "evidence_ids": [
+            "e205"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "主要关注来自国内供应商的技术冲击，忽略进口自动化技术可能导致高估或低估国内自动化技术的影响。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 5 页归一化文本的连续子串。"
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x20",
+      "paper_id": "p20",
+      "fields": {
+        "title": {
+          "value": "国内外工业机器人应用对制造业就业的影响分析",
+          "evidence_ids": [
+            "e206"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "林欣，李春顶",
+          "evidence_ids": [
+            "e207"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2023",
+          "evidence_ids": [
+            "e208"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "财经研究",
+          "evidence_ids": [
+            "e209"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "工业自动化可能带来“人机共存”或“机器换人”；文章构建多国多部门李嘉图贸易模型，利用人口普查、IFR和WIOD数据及Shift-Share方法，检验国内外工业机器人应用对中国地级市制造业就业的影响，发现国内机器人补偿效应大于替代效应，国外机器人经中间品渠道产生补偿效应、经最终品渠道产生替代效应，并存在个体、行业和区域异质性。",
+          "evidence_ids": [
+            "e210"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "现有文献主要从国家层面分析发达国家机器人应用对发展中国家就业的影响，宏观层面研究掩盖了国家内部地区的异质性。",
+          "evidence_ids": [
+            "e211"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "国内外工业机器人应用对劳动力就业的影响有何不同？",
+          "evidence_ids": [
+            "e212"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "核心变量：制造业就业率变化（因变量）；国内机器人渗透度、国外中间品机器人渗透度、国外最终品机器人渗透度（核心自变量）。理论框架：多国多部门李嘉图贸易模型与任务模型，将机器人就业效应分解为国内替代效应、国内补偿效应以及国外机器人经中间品和最终品贸易渠道的间接效应。",
+          "evidence_ids": [
+            "e213"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "构建纳入机器人生产任务的多国多部门李嘉图贸易模型，并进行劳动力就业变化结构分解；实证上采用Shift-Share构建地级市机器人渗透度，使用工具变量2SLS估计。",
+          "evidence_ids": [
+            "e214"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "使用2005、2010、2015年1%人口抽样调查微观数据构建地级市制造业就业率，结合IFR机器人数据和WIOD投入产出数据；样本匹配277个地级行政单位、14个制造业二位码行业。",
+          "evidence_ids": [
+            "e215"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "国内机器人应用的补偿效应大于替代效应，促进地区制造业就业；国外机器人经中间品贸易渠道产生补偿效应、经最终品贸易渠道产生替代效应；影响存在技能、行业和区域异质性；国外机器人主要通过改变地区出口贸易结构影响就业。",
+          "evidence_ids": [
+            "e216"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "IFR数据存在缺点：并非所有机器人数据都被归类为细分行业，约30%的机器人数据被划分为未分类行业。",
+          "evidence_ids": [
+            "e217"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未来可挖掘其他数据分析国内外机器人应用对劳动力收入的影响；并长期关注机器人替代效应可能占主导时对劳动力市场的影响。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 14 页归一化文本的连续子串。"
+        }
+      }
+    },
+    {
+      "id": "x21",
+      "paper_id": "p21",
+      "fields": {
+        "title": {
+          "value": "智能制造、职业教育与劳动力技能结构升级",
+          "evidence_ids": [
+            "e218"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "章潇萌、胡彬、刘相波",
+          "evidence_ids": [
+            "e219"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2025",
+          "evidence_ids": [
+            "e220"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "劳动经济研究",
+          "evidence_ids": [
+            "e221"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "构建内生教育决策框架，分析智能制造发展对劳动力技能结构及职业教育政策效果；发现技能错配下教育经费向职业教育倾斜可增加职业技能劳动力供给但无法提高职业教育回报率，供需失衡导致资源配置效率低，互补性增强后回报率上升。",
+          "evidence_ids": [
+            "e222"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "既有研究尚未在智能制造发展背景下讨论职业教育受到的影响及其在劳动力技能结构升级中的作用。",
+          "evidence_ids": [
+            "e223"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "智能制造技术进步对劳动力技能结构的影响，以及相关职业教育政策效果。",
+          "evidence_ids": [
+            "e224"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "理论框架：内生教育决策分析框架；核心变量：智能制造技术进步、劳动力技能结构（高技能/职业技能/低技能劳动力占比与工资）、职业教育政策。",
+          "evidence_ids": [
+            "e225"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "构建包含内生教育决策的两期世代交叠（OLG）模型，并进行数值模拟与参数校准。",
+          "evidence_ids": [
+            "e226"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "均衡求解数值模拟（无实证样本）。",
+          "evidence_ids": [
+            "e227"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "智能制造技术进步提升高技能劳动力占比、降低职业技能型和低技能劳动力占比；补贴职业教育可显著增加职业技能劳动力供给但会降低职业教育回报率。",
+          "evidence_ids": [
+            "e228"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "假设智能制造技术进步为外生，未考虑由劳动力技能结构升级引致的内生技术进步。",
+          "evidence_ids": [
+            "e229"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "future_research": {
+          "value": "将智能制造技术进步内生化并纳入机器学习框架；在产出最大化、劳动力技能结构升级等多重目标下探讨最优政策差异。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 18 页归一化文本的连续子串。"
+        }
+      }
+    },
+    {
+      "id": "x22",
+      "paper_id": "p22",
+      "fields": {
+        "title": {
+          "value": "数据要素、生成式人工智能与居民就业",
+          "evidence_ids": [
+            "e230"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "李晓龙、陈宠、廖乐伟、秦雪征",
+          "evidence_ids": [
+            "e231"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2025",
+          "evidence_ids": [
+            "e232"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "劳动经济研究",
+          "evidence_ids": [
+            "e233"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "本文构建内生增长模型，探讨生成式人工智能对经济增长和劳动力市场的影响，尤其强调数据要素在人工智能训练中的重要性；结果表明人工智能会替代部分劳动力，但居民可在减少数据要素和劳动供给的同时提升消费与福利，而数据要素使用受限会放缓经济增长并降低居民福利。",
+          "evidence_ids": [
+            "e234"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "传统研究将数据要素与劳动供给割裂，未将劳动供给内生化，缺乏对二者协同影响居民就业的动态分析。",
+          "evidence_ids": [
+            "e235"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "生成式人工智能将如何影响居民就业？数据要素作为其研发投入要素，市场完备性又如何影响经济增长与劳动力市场？",
+          "evidence_ids": [
+            "e236"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "理论框架为内生增长模型；核心变量包括数据要素、生成式人工智能、弹性劳动供给、经济增长、劳动力市场/居民就业与福利。",
+          "evidence_ids": [
+            "e237"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "基于Romer（1990）模型构建同时考虑数据要素、生成式人工智能与弹性劳动供给的内生增长模型，并进一步构建中央计划者模型与转移动态模拟。",
+          "evidence_ids": [
+            "e238"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "无实证样本；采用既有文献参数校准进行数值模拟（如表1参数设定）。",
+          "evidence_ids": [
+            "e239"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "数据要素确权至关重要；数据归居民所有时，居民减少劳动与数据供给仍可提高消费和福利；隐私敏感系数、人工智能产品存量溢出效应和数据要素贡献度影响生成式人工智能发展；宽松数据限制促进产品种类积累并加速进入快速增长阶段；劳动供给弹性显著延长收敛至稳态的时间。",
+          "evidence_ids": [
+            "e240"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "基准模型暂不讨论消费量对数据要素供应量的限制，留待转移动态部分讨论。",
+          "evidence_ids": [
+            "e241"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x23",
+      "paper_id": "p23",
+      "fields": {
+        "title": {
+          "value": "人工智能发展对中国制造业就业的影响",
+          "evidence_ids": [
+            "e242"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "朱嘉蔚、金晓贝",
+          "evidence_ids": [
+            "e243"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2023",
+          "evidence_ids": [
+            "e244"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "劳动经济研究",
+          "evidence_ids": [
+            "e245"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "基于2011—2019年省级面板数据，实证分析人工智能发展对制造业就业规模与技能结构的影响及空间溢出效应。",
+          "evidence_ids": [
+            "e246"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "既有研究多聚焦就业规模且多从线性角度分析，对制造业就业结构关注不足，并忽略空间因素和空间溢出效应，可能低估就业创造效应。",
+          "evidence_ids": [
+            "e247"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "人工智能对不同技能劳动者的就业效应是否存在差异、是否存在空间溢出效应，以及对不同地区和不同技能劳动者的影响如何。",
+          "evidence_ids": [
+            "e248"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "被解释变量为制造业就业规模、高技能劳动力和低技能劳动力；核心解释变量为人工智能发展水平（AI）；并纳入经济发展、产业结构、开放程度、城镇化、R&D强度、政府干预等控制变量。",
+          "evidence_ids": [
+            "e249"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "采用非线性模型与空间杜宾模型进行实证分析。",
+          "evidence_ids": [
+            "e250"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "2011—2019年中国30个省份面板数据；数据来自统计年鉴、国家统计局、IFR工业机器人数据库及企查查、incoPat等。",
+          "evidence_ids": [
+            "e251"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "人工智能发展水平逐年提升且呈“东高西低”格局；对制造业就业规模和低技能就业呈“正U型”，对高技能就业呈“倒U型”；并对就业规模和低技能就业产生显著正向空间溢出且存在空间异质性。",
+          "evidence_ids": [
+            "e252"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "受数据可得性限制，样本仅覆盖2011—2019年30个省份面板数据；未讨论其他局限。",
+          "evidence_ids": [
+            "e253"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x24",
+      "paper_id": "p24",
+      "fields": {
+        "title": {
+          "value": "从自动化、信息化到人工智能：数字技术演进与就业的性别差异研究",
+          "evidence_ids": [
+            "e254"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "李力行、莫怡青",
+          "evidence_ids": [
+            "e255"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2025",
+          "evidence_ids": [
+            "e256"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "劳动经济研究",
+          "evidence_ids": [
+            "e257"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "数字技术存在演进且不同劳动者受影响异质；比较工业机器人、计算机软件、人工智能三类技术暴露指数，利用多套数据估计技术暴露与就业性别差异关系；发现女性在信息化和人工智能高暴露职业求职意愿更强、就业占比更高、跨行业跨度更大，人工智能高暴露职业中性别工资和工作时间差距缩小。",
+          "evidence_ids": [
+            "e258"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "现有研究多局限于单一数字技术或笼统讨论数字化转型，缺乏同时考虑数字技术演进与不同劳动者异质性影响，尤其对中国就业性别差异的关注不足。",
+          "evidence_ids": [
+            "e259"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "数字技术如何影响就业？具体考察数字技术的演进及其对不同劳动者的异质性影响。",
+          "evidence_ids": [
+            "e260"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "核心解释变量为求职者最近一份职业的数字技术暴露程度（自动化、信息化、人工智能）、女性二元变量及二者交互项；被解释变量包括行业转换、职业转换、简历投递的行业范围和职业范围。",
+          "evidence_ids": [
+            "e261"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "基于任务的工作模型；构建三类数字技术暴露指数，结合人口普查、CFPS和招聘平台简历数据进行职业层面与个体层面回归及相关性分析。",
+          "evidence_ids": [
+            "e262"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "2010年全国人口普查、2005年和2015年全国1%人口抽样调查、中国家庭追踪调查（CFPS）以及某互联网招聘平台求职简历数据。",
+          "evidence_ids": [
+            "e263"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "相比自动化技术，女性在信息化和人工智能暴露程度更高的职业中求职偏好更强、就业占比更高，跨行业职业转换更多；在人工智能暴露程度高的职业中，女性与男性的工资和工时差距缩小。",
+          "evidence_ids": [
+            "e264"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "简历平台数据主要覆盖城市年轻高学历群体，代表性存在一定局限。",
+          "evidence_ids": [
+            "e265"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "future_research": {
+          "value": "应重视数字技术进步下机器对就业的替代效应与赋能效应的动态变化及其性别差异。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 1 页归一化文本的连续子串。"
+        }
+      }
+    },
+    {
+      "id": "x25",
+      "paper_id": "p25",
+      "fields": {
+        "title": {
+          "value": "机器人应用、企业规模分化与劳动收入份额",
+          "evidence_ids": [
+            "e266"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "易苗、刘朋春、郭白滢",
+          "evidence_ids": [
+            "e267"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2024",
+          "evidence_ids": [
+            "e268"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "世界经济",
+          "evidence_ids": [
+            "e269"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "利用中国工业企业微观加总数据，从企业规模分化视角研究工业机器人进口应用对劳动收入份额的影响与机制；机器人应用降低劳动收入份额均值并加剧大企业低份额的结构效应，从而降低总体加权劳动收入份额。",
+          "evidence_ids": [
+            "e270"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "现有文献虽提供了规模分化影响劳动收入份额的理论和证据，但鲜有文献探究规模分化形成的来源。",
+          "evidence_ids": [
+            "e271"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "工业机器人是否是推动企业规模分化的重要力量，以及是否会对劳动收入份额变化产生重要影响。",
+          "evidence_ids": [
+            "e272"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "核心变量包括机器人进口密度（机器人应用浸入程度）与劳动收入份额的加权值、均值、协方差；理论框架为机器人应用通过替代效应、生产率效应、自选择效应、劳动收入份额负向反馈和生产规模正向反馈形成规模分化效应，进而影响加总劳动收入份额。",
+          "evidence_ids": [
+            "e273"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "均值-协方差分解、工具变量法、PSM-DID、交互项机制检验。",
+          "evidence_ids": [
+            "e274"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "2000—2014年（不含2008—2010年）中国工业企业数据库与中国海关进出口数据库匹配形成的非平衡面板企业数据库，样本容量为2,357,488。",
+          "evidence_ids": [
+            "e275"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "机器人应用不仅降低劳动收入份额均值，还加剧省份—行业内“企业规模越大、劳动收入份额越低”的负向结构效应，从而降低总体加权劳动收入份额。",
+          "evidence_ids": [
+            "e276"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "受数据可得性限制，劳动收入份额的测算和分解不含2008—2010年。",
+          "evidence_ids": [
+            "e277"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x26",
+      "paper_id": "p26",
+      "fields": {
+        "title": {
+          "value": "最低工资、机器人使用与企业退出",
+          "evidence_ids": [
+            "e278"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "李磊、马欢、徐刚",
+          "evidence_ids": [
+            "e279"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2023",
+          "evidence_ids": [
+            "e280"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "abstract": {
+          "value": "构建跨省界城市对的工业企业数据集，结合国家企业注册登记数据识别工业企业退出年份，研究最低工资标准上调对企业退出的影响，并检验工业机器人使用的调节作用。",
+          "evidence_ids": [
+            "e281"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "工业机器人成本抑制作用和生产率促进作用能在多大程度上降低企业退出概率，尚需进一步分析和检验。",
+          "evidence_ids": [
+            "e282"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "最低工资标准上调对企业退出的影响，以及企业工业机器人使用的调节作用。",
+          "evidence_ids": [
+            "e283"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "因变量为企业退出（Exit），核心自变量为城市最低工资标准（ln mw），调节变量为企业工业机器人使用（rob，以robot或value表征）；机制框架为成本效应与生产率效应。",
+          "evidence_ids": [
+            "e284"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "跨省界区县对样本；采用2SLS工具变量法估计；并辅以三重差分等稳健性检验。",
+          "evidence_ids": [
+            "e285"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "样本包含184个城市组成的247个城市对，样本区间为1998—2013年；使用中国工业企业数据、城市最低工资标准数据、海关机器人进口数据和工商系统企业退出信息。",
+          "evidence_ids": [
+            "e286"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "最低工资标准上调导致企业退出概率增加；企业使用工业机器人可以抑制最低工资上调导致的企业退出风险。",
+          "evidence_ids": [
+            "e287"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "以工业企业数据为基准，企业退出识别仍存在部分误差难以消除。",
+          "evidence_ids": [
+            "e288"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "future_research": {
+          "value": "机器人暴露率独立项显著为正是否意味着使用机器人的企业形成更强垄断势力、挤占未使用机器人企业的生存空间，这一问题有待未来研究。",
+          "evidence_ids": [
+            "e289"
+          ],
+          "status": "found",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x27",
+      "paper_id": "p27",
+      "fields": {
+        "title": {
+          "value": "工业机器人与结构性就业变化：职业和任务的视角",
+          "evidence_ids": [
+            "e290"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "魏宏冰、李贺、马弘",
+          "evidence_ids": [
+            "e291"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2025",
+          "evidence_ids": [
+            "e292"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "世界经济",
+          "evidence_ids": [
+            "e293"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "本文从任务视角研究任务性质与职业替代概率的关系，并分析工业机器人冲击对城市就业的影响；基于O*NET任务数据和随机森林估计职业替代概率，结合人口普查与CFPS数据分析工业机器人的就业效应。",
+          "evidence_ids": [
+            "e294"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "既有职业替代概率研究缺乏经验检验支持；基于机器人渗透度的经验研究对职业异质性考察有限；从任务角度分析相对较少，且已有文献多选取2-3种效应讨论综合影响。",
+          "evidence_ids": [
+            "e295"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "研究工业机器人对不同替代性职业就业的差异化影响，以及由此引致的城市就业结构转变。",
+          "evidence_ids": [
+            "e296"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "核心解释变量为城市工业机器人渗透度；职业替代概率及手工型、认知型任务分值作为职业异质性/调节变量；被解释变量包括城市-职业就业人数、行业就业比重、个体年收入/小时工资/每日工作时长；理论框架为任务框架与替代、回补、组成、生产率四种效应。",
+          "evidence_ids": [
+            "e297"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "任务框架；随机森林算法估计职业替代概率；Bartik变量构建工业机器人渗透度；工具变量与面板回归。",
+          "evidence_ids": [
+            "e298"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "城市层面使用2000、2010、2015年全国人口普查和抽样调查构建城市-职业-年份面板；个体层面使用2010-2018年CFPS成人库；机器人数据来自IFR。",
+          "evidence_ids": [
+            "e299"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "工业机器人渗透度翻倍使就业下降5.22%，高替代概率职业就业多下降3.38%；手工任务密集型职业受替代效应负面冲击，认知任务密集型职业有回补效应；2000—2015年高替代风险从业者比例下降3.2个百分点；平均工作时长约减少1.02%。",
+          "evidence_ids": [
+            "e300"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x28",
+      "paper_id": "p28",
+      "fields": {
+        "title": {
+          "value": "机器人应用与区域劳动力市场: 基于动态面板模型的研究",
+          "evidence_ids": [
+            "e301"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "赵曼",
+          "evidence_ids": [
+            "e302"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2023",
+          "evidence_ids": [
+            "e303"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "劳动经济研究",
+          "evidence_ids": [
+            "e304"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "基于联合国贸易数据库的中国机器人进口数据建立动态面板回归模型，研究机器人应用对中国区域劳动力市场的影响及机制；发现机器人应用显著促进中国制造业就业，每提高1%就业增加0.05%，存在地区、人力资本和机器人密度异质性，机制为产出效应和促进产业转型升级。",
+          "evidence_ids": [
+            "e305"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "已有研究围绕机器人与就业的结论不一致，且通常关注同期就业，尚未探究就业的动态效应；也有必要将空间因素纳入分析。",
+          "evidence_ids": [
+            "e306"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "机器人应用对中国区域劳动力市场/制造业就业的影响及机制是什么？",
+          "evidence_ids": [
+            "e307"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "自变量：机器人应用水平（工业机器人进口额）；因变量：制造业就业水平；机制渠道：产出效应、产业转型升级；调节/异质性维度：地区（东中部/西部）、人力资本水平、机器人密度；框架为动态面板模型。",
+          "evidence_ids": [
+            "e308"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "动态面板数据模型（组内估计、差分GMM），并采用空间滞后/空间误差模型分析空间效应。",
+          "evidence_ids": [
+            "e309"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "2005—2016年中国行业—地区层面面板数据；机器人进口数据来自UN Comtrade，就业及经济变量来自国泰安数据库，产值数据来自《中国工业统计年鉴》。",
+          "evidence_ids": [
+            "e310"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "机器人应用显著促进中国制造业就业，水平每提高1%就业增加约0.05%（GMM约0.061）；对东中部、低人力资本、高机器人密度地区更强；机制为产出效应和促进产业转型升级；空间溢出强化正向效应。",
+          "evidence_ids": [
+            "e311"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x29",
+      "paper_id": "p29",
+      "fields": {
+        "title": {
+          "value": "人机之间：机器人兴起对中国劳动者收入的影响",
+          "evidence_ids": [
+            "e312"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "王永钦、董雯",
+          "evidence_ids": [
+            "e313"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2023",
+          "evidence_ids": [
+            "e314"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "世界经济",
+          "evidence_ids": [
+            "e315"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "利用中国城镇住户调查和流动人口动态监测数据匹配区域工业机器人渗透度，分析机器人兴起对中国劳动者收入和工资结构的影响，尤其关注劳动力市场制度的作用；发现对制造业部门工资有负面效应，对非制造业部门本地居民和流动人口影响存在差异，并呈现工资极化。",
+          "evidence_ids": [
+            "e316"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "机器人及AI兴起如何影响中国收入不平等仍是重要开放问题，既有研究对此关注不足。",
+          "evidence_ids": [
+            "e317"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "机器人兴起对中国劳动者收入和工资结构的影响，尤其关注劳动力市场制度的作用。",
+          "evidence_ids": [
+            "e318"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "core_variables_framework": {
+          "value": "理论框架为任务模型（task-based model）；核心解释变量为区域工业机器人渗透度（Exposure_CH），被解释变量为劳动者工资性收入对数，并考察制造业/非制造业部门、本地居民/流动人口、职业技能等异质性与机制。",
+          "evidence_ids": [
+            "e319"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "以任务模型为理论基础，采用Bartik工具变量/两阶段最小二乘法进行因果识别。",
+          "evidence_ids": [
+            "e320"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "中国城镇住户调查（UHS）2010—2014年、中国流动人口动态监测调查（CMDS）2011—2015年，主要覆盖上海、广东、四川、辽宁，并使用IFR制造业行业机器人数据等。",
+          "evidence_ids": [
+            "e321"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "制造业部门劳动者（无论本地居民还是流动人口）工资性收入受工业机器人应用显著负面影响；非制造业部门中本地居民与流动人口受到的影响存在明显差异；中等技能职业劳动者受负面冲击更大，存在工资极化特征；机制包括相对议价能力/利润分享、部门间替代与互补；异质性体现在年龄、性别和就业类型；户籍约束会强化对流动人口的负面冲击，失业保险可缓解部分冲击。",
+          "evidence_ids": [
+            "e322"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "数据结构难以在企业层面直接验证机器人应用对利润分享弹性的影响，只能利用区域层面生产力冲击进行间接验证。",
+          "evidence_ids": [
+            "e323"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "future_research": {
+          "value": "未提及",
+          "evidence_ids": [],
+          "status": "not_mentioned",
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "x30",
+      "paper_id": "p30",
+      "fields": {
+        "title": {
+          "value": "人工智能、企业市场势力与劳动收入份额",
+          "evidence_ids": [
+            "e324"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "authors": {
+          "value": "何小钢、毛莘娅",
+          "evidence_ids": [
+            "e325"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "year": {
+          "value": "2025",
+          "evidence_ids": [
+            "e326"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "venue": {
+          "value": "劳动经济研究",
+          "evidence_ids": [
+            "e327"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "abstract": {
+          "value": "利用BERT模型构建企业人工智能技术指标，系统考察人工智能技术对劳动收入份额的影响效应及其作用机制。",
+          "evidence_ids": [
+            "e328"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "literature_gap": {
+          "value": "既有文献虽从技术进步视角揭示了企业市场势力增强引起的劳动收入份额下降，但尚未聚焦人工智能这一新兴技术领域。",
+          "evidence_ids": [
+            "e329"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "research_question": {
+          "value": "从企业市场势力视角考察人工智能技术对企业劳动收入份额的影响及其内在机制。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 2 页归一化文本的连续子串。"
+        },
+        "core_variables_framework": {
+          "value": "核心解释变量为人工智能技术应用，机制变量为企业市场势力，被解释变量为劳动收入份额；框架为AI技术→企业市场势力→劳动收入份额。",
+          "evidence_ids": [
+            "e330"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "theory_method": {
+          "value": "实证采用面板固定效应模型；理论分析基于技能偏向型技术进步（SBTC）与垄断竞争模型，并用BERT模型构建AI指标。",
+          "evidence_ids": [
+            "e331"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "sample_data": {
+          "value": "2012-2022年中国A股上市公司数据及专利数据。",
+          "evidence_ids": [
+            "e332"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "main_findings": {
+          "value": "人工智能技术通过提升企业市场势力，强化企业收入分配主导权，导致劳动收入份额下降。",
+          "evidence_ids": [
+            "e333"
+          ],
+          "status": "found",
+          "reason": null
+        },
+        "limitations": {
+          "value": "理论模型聚焦判别式人工智能场景，样本期为2012-2022年，未覆盖生成式人工智能。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 6 页归一化文本的连续子串。"
+        },
+        "future_research": {
+          "value": "未来可研究2023年后生成式人工智能对高技能劳动力替代弹性的影响。",
+          "evidence_ids": [],
+          "status": "unverified",
+          "reason": "E_EVIDENCE_INVALID：原句不是第 6 页归一化文本的连续子串。"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e1",
+      "paper_id": "p1",
+      "page": 1,
+      "quote": "人工智能、技能剥离与企业收入差距",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 86,
+      "char_end": 102
+    },
+    {
+      "id": "e2",
+      "paper_id": "p1",
+      "page": 1,
+      "quote": "刘东升 ，袁 媛",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 103,
+      "char_end": 111
+    },
+    {
+      "id": "e3",
+      "paper_id": "p1",
+      "page": 1,
+      "quote": "2026 年 1 月",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 32,
+      "char_end": 42
+    },
+    {
+      "id": "e4",
+      "paper_id": "p1",
+      "page": 1,
+      "quote": "财经研究",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 13,
+      "char_end": 17
+    },
+    {
+      "id": "e5",
+      "paper_id": "p1",
+      "page": 1,
+      "quote": "人工智能（AI）对收入分配的影响是经济学领域的重要议题。",
+      "quote_zh": "摘要首句点明研究议题。",
+      "field": "abstract",
+      "verified": true,
+      "char_start": 178,
+      "char_end": 206
+    },
+    {
+      "id": "e6",
+      "paper_id": "p1",
+      "page": 2,
+      "quote": "基于上述研究背景，本文试图回答以下核心问题：AI 技术如何影响企业内部不同群体的收 入差距？其影响机制有哪些？",
+      "quote_zh": "明确本文的核心研究问题。",
+      "field": "research_question",
+      "verified": true,
+      "char_start": 1464,
+      "char_end": 1519
+    },
+    {
+      "id": "e7",
+      "paper_id": "p1",
+      "page": 5,
+      "quote": "AI_Shockjt 表示企业 AI 应用水平；α1 是本文关注的核心系数，它反映 AI 冲击对企业中不同类别员工的工资水平及收 入差距的影响；",
+      "quote_zh": "说明核心解释变量及其对工资和收入差距的影响系数。",
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 249,
+      "char_end": 321
+    },
+    {
+      "id": "e8",
+      "paper_id": "p1",
+      "page": 5,
+      "quote": "本文采用两阶段最小二乘法（2SLS）克服内生性问题。",
+      "quote_zh": "说明采用2SLS处理内生性。",
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 803,
+      "char_end": 829
+    },
+    {
+      "id": "e9",
+      "paper_id": "p1",
+      "page": 8,
+      "quote": "鉴于此，本文利用机器学习技术，随机截取 2018 年 7 月和 2024 年 7 月中国 A 股上市公司在智联 招聘网站发布的部分招聘信息，共计 13.87 万条。",
+      "quote_zh": "说明招聘平台数据的来源与规模。",
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 82
+    },
+    {
+      "id": "e10",
+      "paper_id": "p1",
+      "page": 2,
+      "quote": "研究发现，AI 显著缩小了企业内部收入差距，并且该效应在非国有企 业、市场集中度较低行业以及专业技术与服务类职业中更为突出。",
+      "quote_zh": "概括主要发现及异质性结果。",
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 1650,
+      "char_end": 1712
+    },
+    {
+      "id": "e11",
+      "paper_id": "p2",
+      "page": 1,
+      "quote": "人工智能技术能提高企业 ESG 表现吗？",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 86,
+      "char_end": 106
+    },
+    {
+      "id": "e12",
+      "paper_id": "p2",
+      "page": 1,
+      "quote": "唐秋雨 ，谭伟杰 ，申明浩 ，徐 磊",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 130,
+      "char_end": 148
+    },
+    {
+      "id": "e13",
+      "paper_id": "p2",
+      "page": 1,
+      "quote": "2025 年 2 月 Journal of Finance and Economics Feb. 2025",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 32,
+      "char_end": 85
+    },
+    {
+      "id": "e14",
+      "paper_id": "p2",
+      "page": 1,
+      "quote": "第 51 卷 第 2 期 财经研究 Vol. 51 No. 2",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 31
+    },
+    {
+      "id": "e15",
+      "paper_id": "p2",
+      "page": 1,
+      "quote": "文章研究发现：人工智能技术能够显著改善企业 ESG 表现，并且 该积极效应在较大规模、非重污染行业与较高数字经济发展水平地区的企业中更为明显。",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 480,
+      "char_end": 551
+    },
+    {
+      "id": "e16",
+      "paper_id": "p2",
+      "page": 3,
+      "quote": "然而，现有文献多采用静态 分析框架，主要关注新技术在 ESG 表现中的直接效应，却忽略了企业在 ESG 行动中的多期动态 调整。",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 956,
+      "char_end": 1020
+    },
+    {
+      "id": "e17",
+      "paper_id": "p2",
+      "page": 15,
+      "quote": "how AI affects corporate ESG performance",
+      "quote_zh": "人工智能如何影响企业ESG表现",
+      "field": "research_question",
+      "verified": true,
+      "char_start": 1997,
+      "char_end": 2037
+    },
+    {
+      "id": "e18",
+      "paper_id": "p2",
+      "page": 7,
+      "quote": "ES Gi,t = α+βAIIi,t +γX +γi +θt +ui,t （5）",
+      "quote_zh": null,
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 692,
+      "char_end": 733
+    },
+    {
+      "id": "e19",
+      "paper_id": "p2",
+      "page": 1,
+      "quote": "文章结合利益相关者理论和成本收入分析方法构建了一个多期动态博弈模型",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 321,
+      "char_end": 354
+    },
+    {
+      "id": "e20",
+      "paper_id": "p2",
+      "page": 7,
+      "quote": "本文选取的研究样本为 2011 年至 2021 年中国沪深两市 A 股的上市公司。",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 1260,
+      "char_end": 1301
+    },
+    {
+      "id": "e21",
+      "paper_id": "p2",
+      "page": 8,
+      "quote": "这表明人工智能技术能够有效地提升企业 ESG 表现。",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 982,
+      "char_end": 1008
+    },
+    {
+      "id": "e22",
+      "paper_id": "p3",
+      "page": 1,
+      "quote": "智能化转型、技能适配与就业结构分化",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 17
+    },
+    {
+      "id": "e23",
+      "paper_id": "p3",
+      "page": 1,
+      "quote": "李 静， 方婉玥， 王 灿",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 18,
+      "char_end": 31
+    },
+    {
+      "id": "e24",
+      "paper_id": "p3",
+      "page": 2,
+      "quote": "2026年第2期",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 1385,
+      "char_end": 1393
+    },
+    {
+      "id": "e25",
+      "paper_id": "p3",
+      "page": 10,
+      "quote": "《中国工业经济》网站",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 1402,
+      "char_end": 1412
+    },
+    {
+      "id": "e26",
+      "paper_id": "p3",
+      "page": 1,
+      "quote": "摘 要：本文从“教育偏向—技能适配”视角，分析了智能化转型背景下教 育体系如何健全劳动力“技能适配”机制。",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 32,
+      "char_end": 85
+    },
+    {
+      "id": "e27",
+      "paper_id": "p3",
+      "page": 3,
+      "quote": "本文构建“教育偏向—技能适配”与智能化转型理论框架，从技能供给侧出发，分 析劳动力技能供给与技术需求的适配困境，实证检验在智能化转型中，由教育调整缺 口所引致的技能错配深化（表现为过度教育率上升）对劳动力就业的调节效应，以及由 此形成的就业结构分化。",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 425,
+      "char_end": 550
+    },
+    {
+      "id": "e28",
+      "paper_id": "p3",
+      "page": 3,
+      "quote": "本文构建“教育偏向—技能适配”与智能化转型理论框架",
+      "quote_zh": null,
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 425,
+      "char_end": 450
+    },
+    {
+      "id": "e29",
+      "paper_id": "p3",
+      "page": 9,
+      "quote": "本文利用加速遗传算法优化的投影寻踪模型，从智能化基础、智能化 应用、智能化管理和智能化成效四个维度构建了企业智能化转型测度指标",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 208,
+      "char_end": 271
+    },
+    {
+      "id": "e30",
+      "paper_id": "p3",
+      "page": 8,
+      "quote": "本文以 2010—2022年中国 A 股上市公司年度数据为初始研究样本",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 1024,
+      "char_end": 1059
+    },
+    {
+      "id": "e31",
+      "paper_id": "p3",
+      "page": 1,
+      "quote": "研究发现，智能化转型通过互补效 应促进劳动力总量增长，但在结构上呈现高技能互补、低技能替代的分化格 局。",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 85,
+      "char_end": 137
+    },
+    {
+      "id": "e32",
+      "paper_id": "p3",
+      "page": 16,
+      "quote": "囿于数据可得性，机制变量M1 = Jmr（行业对口率）与M4 = Nfc（行业认知技能需求）非基期 数据。",
+      "quote_zh": "受数据可得性限制，机制变量M1和M4并非基期数据。",
+      "field": "limitations",
+      "verified": true,
+      "char_start": 1163,
+      "char_end": 1216
+    },
+    {
+      "id": "e33",
+      "paper_id": "p4",
+      "page": 1,
+      "quote": "自动化的制造业劳动收入份额效应",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 15
+    },
+    {
+      "id": "e34",
+      "paper_id": "p4",
+      "page": 1,
+      "quote": "于 泽， 张紫洋， 吴孟非",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 30,
+      "char_end": 43
+    },
+    {
+      "id": "e35",
+      "paper_id": "p4",
+      "page": 2,
+      "quote": "2026年第6期",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 1390,
+      "char_end": 1398
+    },
+    {
+      "id": "e36",
+      "paper_id": "p4",
+      "page": 4,
+      "quote": "《中国工业经济》网站（ciejournal.ajcass.com）附件。",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 1013,
+      "char_end": 1049
+    },
+    {
+      "id": "e37",
+      "paper_id": "p4",
+      "page": 1,
+      "quote": "本文利用中国工业企业数据发现，1998—2015年中国制造业劳动 收入份额演变呈现阶段结构性特征：2007年之前行业平均效应和行业结构效 应驱动劳动收入份额迅速下降；而2007年以后行业结构效应由负转正，与行业 平均效应相互抵消，导致劳动收入份额基本不变。",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 48,
+      "char_end": 176
+    },
+    {
+      "id": "e38",
+      "paper_id": "p4",
+      "page": 3,
+      "quote": "现有宏观总量层面探讨自动化对劳动 收入份额影响的研究大都基于代表性企业假设，相对忽视行业内部企业层面的结构 性 变 化",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 565,
+      "char_end": 624
+    },
+    {
+      "id": "e39",
+      "paper_id": "p4",
+      "page": 3,
+      "quote": "制造业内部表现出的结构性演变特征与自动化的关联是什么？",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 115,
+      "char_end": 142
+    },
+    {
+      "id": "e40",
+      "paper_id": "p4",
+      "page": 3,
+      "quote": "该模型刻画了两类自动化技术进步，分别是一般 性技术进步与前沿技术进步。",
+      "quote_zh": null,
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 203,
+      "char_end": 238
+    },
+    {
+      "id": "e41",
+      "paper_id": "p4",
+      "page": 3,
+      "quote": "本文基于理论分析和数值模拟，系统探讨了自动化如 何对企业劳动收入份额和增加值份额产生异质性影响、进而通过内部结构性因素作 用于行业加权劳动收入份额的理论机制",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 883,
+      "char_end": 961
+    },
+    {
+      "id": "e42",
+      "paper_id": "p4",
+      "page": 19,
+      "quote": "本文基于中国工企数据库微观数据，考察了1998—2015年制造业劳动收入份额的 演变",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 1028,
+      "char_end": 1070
+    },
+    {
+      "id": "e43",
+      "paper_id": "p4",
+      "page": 1,
+      "quote": "2007—2015年，自动化 主要表现为一般性技术进步，前沿技术指标反而下降，进而促使行业结构效应 由负转正，并与行业平均效应相互抵消。",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 321,
+      "char_end": 389
+    },
+    {
+      "id": "e44",
+      "paper_id": "p5",
+      "page": 1,
+      "quote": "工业智能化与收入分配格局演变：经济发展 机遇背后的分配失衡隐忧",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 36,
+      "char_end": 67
+    },
+    {
+      "id": "e45",
+      "paper_id": "p5",
+      "page": 1,
+      "quote": "齐亚东， 李天宇， 刘迈坚， 张屹山",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 68,
+      "char_end": 86
+    },
+    {
+      "id": "e46",
+      "paper_id": "p5",
+      "page": 2,
+      "quote": "2026年第4期",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 1477,
+      "char_end": 1485
+    },
+    {
+      "id": "e47",
+      "paper_id": "p5",
+      "page": 12,
+      "quote": "一阶矩匹配分析内容参见《中国工业经济》网站（ciejournal.ajcass.com）附件。",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 863,
+      "char_end": 910
+    },
+    {
+      "id": "e48",
+      "paper_id": "p5",
+      "page": 1,
+      "quote": "本文立足中国工业智能化现实基础，构建包含异质性家 庭、工业机器人和内生技术创新的动态随机一般均衡模型，系统考察工业智能 化对就业结构、要素收入份额和收入分配格局的影响机制，并评估财政再分配 政策的调节效果。",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 129,
+      "char_end": 232
+    },
+    {
+      "id": "e49",
+      "paper_id": "p5",
+      "page": 3,
+      "quote": "此外，现有研究对工业智能化分配效应的分析多集中于单一维度，或侧重劳动力 市场内部的技能结构变迁，或关注资本与劳动之间的总体份额变化，鲜有文献将要素 间收入份额调整与基于技能异质性的劳动力就业结构分化纳入统一理论框架。",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 323,
+      "char_end": 431
+    },
+    {
+      "id": "e50",
+      "paper_id": "p5",
+      "page": 3,
+      "quote": "由此， 尚有若干关键问题值得进一步讨论：工业智能化的微观机制如何在理论模型中得到更 为合理的刻画？机器人应用将如何影响劳动力就业结构与要素收入份额？收入分配 格局将呈现何种动态变化？财税政策如何对相关分配效应进行调节？",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 431,
+      "char_end": 540
+    },
+    {
+      "id": "e51",
+      "paper_id": "p5",
+      "page": 3,
+      "quote": "本文立足中国工业智能化发展的现实背景，构建了一个包含异质性家庭、 工业机器人和内生性技术创新的动态随机一般均衡模型，系统考察工业智能化影响劳 动力就业结构和要素收入份额的内在机制，并据此分析其对收入分配格局的影响。",
+      "quote_zh": null,
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 589,
+      "char_end": 696
+    },
+    {
+      "id": "e52",
+      "paper_id": "p5",
+      "page": 24,
+      "quote": "the paper develops a dynamic stochastic general equilibrium model involving heterogeneous households, industrial robots, and endogenous technological innovation.",
+      "quote_zh": "本文构建了一个包含异质性家庭、工业机器人和内生性技术创新的动态随机一般均衡模型。",
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 1020,
+      "char_end": 1181
+    },
+    {
+      "id": "e53",
+      "paper_id": "p5",
+      "page": 12,
+      "quote": "基于构建模型的核心特征与卡尔多事实，本文选取了7个能够反映经济运行实际 情况和工业智能化基本特征的典型化事实，具体匹配结果如表1所示。",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 89,
+      "char_end": 156
+    },
+    {
+      "id": "e54",
+      "paper_id": "p5",
+      "page": 13,
+      "quote": "工业智能化主要通过就业结构分化渠道 和要素收入份额偏向渠道产生分配效应，并由此扩大异质性家庭之间的收入差距。",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 56,
+      "char_end": 110
+    },
+    {
+      "id": "e55",
+      "paper_id": "p6",
+      "page": 1,
+      "quote": "人工智能发展如何影响劳动技能溢价？",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 17
+    },
+    {
+      "id": "e56",
+      "paper_id": "p6",
+      "page": 1,
+      "quote": "张 辽 郭泱君*",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 18,
+      "char_end": 26
+    },
+    {
+      "id": "e57",
+      "paper_id": "p6",
+      "page": 1,
+      "quote": "劳动经济研究 2026年第14卷第3期",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 640,
+      "char_end": 659
+    },
+    {
+      "id": "e58",
+      "paper_id": "p6",
+      "page": 1,
+      "quote": "劳动经济研究 2026年第14卷第3期",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 640,
+      "char_end": 659
+    },
+    {
+      "id": "e59",
+      "paper_id": "p6",
+      "page": 1,
+      "quote": "本文以2010-2023年中国沪深A股上市公司为研究样本，考察 中国人工智能发展对劳动技能溢价的影响、作用机制与异质性表现，并分 析机器学习等代表性人工智能技术发展水平对技能溢价的差异化影响。",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 32,
+      "char_end": 128
+    },
+    {
+      "id": "e60",
+      "paper_id": "p6",
+      "page": 3,
+      "quote": "大多将人工智能视为整体技术范畴进行考察，或以工业机器人等单一 技术形态作为人工智能代理变量，以此分析其对技能溢价的总体影响。 相比之下，针对人工智能细分技术对劳动技能溢价异质性影响的研究 仍较有限。",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 99
+    },
+    {
+      "id": "e61",
+      "paper_id": "p6",
+      "page": 3,
+      "quote": "为厘清人工智能发展对劳动技能溢价的影响及其作用机制，本文 从微观企业视角切入，基于2010-2023年沪深A股上市公司面板数据和 年报文本，对二者关系及其传导路径进行系统论证。",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 241,
+      "char_end": 329
+    },
+    {
+      "id": "e62",
+      "paper_id": "p6",
+      "page": 9,
+      "quote": "其中，spilli，t 为被解释变量，表示企业 i在 t时期的劳动技能溢价； tAIi，t 为 核 心 解 释 变 量，表 示 企 业 i 在 t 时 期 的 人 工 智 能 发 展 水 平。",
+      "quote_zh": null,
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 234,
+      "char_end": 330
+    },
+    {
+      "id": "e63",
+      "paper_id": "p6",
+      "page": 11,
+      "quote": "本文选用2010-2023年沪深A股上市企业相关数据开展研究。企业 基本信息和主要财务数据来源于国泰安中国经济金融研究 （CSMAR） 数据库和上市公司年报，上市公司年报来自新浪财经网。",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 594,
+      "char_end": 687
+    },
+    {
+      "id": "e64",
+      "paper_id": "p7",
+      "page": 1,
+      "quote": "劳动保护、特定技能依赖与工业机器人兴起",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 19
+    },
+    {
+      "id": "e65",
+      "paper_id": "p7",
+      "page": 1,
+      "quote": "蒋 为 吉 萍 赵 敏*",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 20,
+      "char_end": 32
+    },
+    {
+      "id": "e66",
+      "paper_id": "p7",
+      "page": 1,
+      "quote": "世界经济 * 2023年第8期 ·134·",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 806,
+      "char_end": 827
+    },
+    {
+      "id": "e67",
+      "paper_id": "p7",
+      "page": 1,
+      "quote": "世界经济 * 2023年第8期 ·134·",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 806,
+      "char_end": 827
+    },
+    {
+      "id": "e68",
+      "paper_id": "p7",
+      "page": 1,
+      "quote": "本文从劳动力特定技能视角探索了各国在劳动保护制度上的差 异对工业机器人兴起的影响。",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 38,
+      "char_end": 79
+    },
+    {
+      "id": "e69",
+      "paper_id": "p7",
+      "page": 2,
+      "quote": "以上研究对 机器人与劳动力市场间的关系并没有达成一致观点，在理论与经验层面仍存在争论， 但他们都以劳动力市场不存在摩擦为基本假设前提，未考虑制度因素在研究机器人 应用对劳动力市场中的作用，这也就忽视了制度可能是决定“机器换人”问题的第三 方共同因素",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 247,
+      "char_end": 371
+    },
+    {
+      "id": "e70",
+      "paper_id": "p7",
+      "page": 2,
+      "quote": "劳 动保护是否加速了“机器换人”进程？过度工业自动化是否有可能造成失业加剧？",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 842,
+      "char_end": 880
+    },
+    {
+      "id": "e71",
+      "paper_id": "p7",
+      "page": 29,
+      "quote": "the theoretical relationship between labour protection and the emergence of industrial robots is established from two different perspectives: the specific effect of skills improvement and the robot substitution effect.",
+      "quote_zh": "劳动保护与工业机器人兴起之间的理论关系，从特定技能提升效应和机器人替代效应两个不同视角建立。",
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 577,
+      "char_end": 795
+    },
+    {
+      "id": "e72",
+      "paper_id": "p7",
+      "page": 29,
+      "quote": "Subsequently, drawing on cross-country data from between 1993 and 2019, a generalised difference-in-differences (DID) model is constructed and the impact of labour protection on the increase in industrial robots is identified.",
+      "quote_zh": "随后，利用1993年至2019年的跨国数据构建广义双重差分（DID）模型，识别劳动保护对工业机器人增加的影响。",
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 796,
+      "char_end": 1022
+    },
+    {
+      "id": "e73",
+      "paper_id": "p7",
+      "page": 13,
+      "quote": "最终获取了1993-2019年全球50个国家13个3位数制造业行业和3个2位数非制 造业行业的面板数据",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 343,
+      "char_end": 394
+    },
+    {
+      "id": "e74",
+      "paper_id": "p7",
+      "page": 16,
+      "quote": "劳动保护与 特定技能依赖度的交互项对机器人应用的影响均在1%水平下显著为负",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 184,
+      "char_end": 221
+    },
+    {
+      "id": "e75",
+      "paper_id": "p8",
+      "page": 1,
+      "quote": "机器人应用、人机适配与工资效应",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 15
+    },
+    {
+      "id": "e76",
+      "paper_id": "p8",
+      "page": 1,
+      "quote": "屈小博 黄 海",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 16,
+      "char_end": 23
+    },
+    {
+      "id": "e77",
+      "paper_id": "p8",
+      "page": 1,
+      "quote": "世界经济 * 2024年第10期 ·186·",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 710,
+      "char_end": 732
+    },
+    {
+      "id": "e78",
+      "paper_id": "p8",
+      "page": 1,
+      "quote": "世界经济 * 2024年第10期 ·186·",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 710,
+      "char_end": 732
+    },
+    {
+      "id": "e79",
+      "paper_id": "p8",
+      "page": 1,
+      "quote": "研究发现，机器人应用能够带来 5.4%",
+      "quote_zh": "研究发现，机器人应用能够带来5.4%的工资增长。",
+      "field": "abstract",
+      "verified": true,
+      "char_start": 74,
+      "char_end": 93
+    },
+    {
+      "id": "e80",
+      "paper_id": "p8",
+      "page": 4,
+      "quote": "第一，已有文献的讨论主要集中在行业和区域 层面，缺乏直接的微观经验证据。",
+      "quote_zh": "已有文献多集中在行业和区域层面，缺乏直接的微观经验证据。",
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 163,
+      "char_end": 199
+    },
+    {
+      "id": "e81",
+      "paper_id": "p8",
+      "page": 2,
+      "quote": "研究和评估机器人对工资的影 响，是新技术应用与收入分配领域的重点问题。",
+      "quote_zh": "研究和评估机器人对工资的影响，是新技术应用与收入分配领域的重要问题。",
+      "field": "research_question",
+      "verified": true,
+      "char_start": 279,
+      "char_end": 314
+    },
+    {
+      "id": "e82",
+      "paper_id": "p8",
+      "page": 4,
+      "quote": "Autor and Dorn（2003）、Acemoglu and Restrepo（2019、2022b）提出了基于工作任 务的理论模型，分析在不同工作任务中技术与劳动力的比较优势，指出自动化技术 对劳动力存在负向的替代效应和正向的生产率效应。",
+      "quote_zh": "基于工作任务的理论模型分析技术与劳动力的比较优势，指出自动化技术对劳动力存在负向替代效应和正向生产率效应。",
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 775,
+      "char_end": 898
+    },
+    {
+      "id": "e83",
+      "paper_id": "p8",
+      "page": 2,
+      "quote": "本文利用2016年和2018年两轮数据，采 用工具变量法，从微观视角测量不同职业的技能水平，检验机器人应用对劳动力工资 的直接效应及作用机制。",
+      "quote_zh": "利用2016年和2018年两轮数据，采用工具变量法，从微观视角测量职业技能水平，检验机器人应用对工资的直接效应及机制。",
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 440,
+      "char_end": 511
+    },
+    {
+      "id": "e84",
+      "paper_id": "p8",
+      "page": 10,
+      "quote": "2016年CEES调查包括广东省和湖北省，根据制造业就业人数抽取 20个区县，每个区县抽取50个制造业企业，然后按分层等距抽样方法在企业内部按 照不同岗位随机抽取7-10名员工样本。",
+      "quote_zh": "2016年CEES调查覆盖广东和湖北，抽取20个区县、每区县50家制造业企业，并在企业内部按岗位随机抽取7—10名员工。",
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 244,
+      "char_end": 335
+    },
+    {
+      "id": "e85",
+      "paper_id": "p8",
+      "page": 2,
+      "quote": "证明中国制造业企业机器人应用的“生产率效应”大于“替代效应”。",
+      "quote_zh": "证明中国制造业企业机器人应用的生产率效应大于替代效应。",
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 845,
+      "char_end": 876
+    },
+    {
+      "id": "e86",
+      "paper_id": "p8",
+      "page": 7,
+      "quote": "虽然受数据限制并不能直接验证方程（12）右侧第二项的正负",
+      "quote_zh": "受数据限制，无法直接验证方程（12）右侧第二项的正负。",
+      "field": "limitations",
+      "verified": true,
+      "char_start": 981,
+      "char_end": 1009
+    },
+    {
+      "id": "e87",
+      "paper_id": "p9",
+      "page": 1,
+      "quote": "积极应对人工智能的就业冲击",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 13
+    },
+    {
+      "id": "e88",
+      "paper_id": "p9",
+      "page": 1,
+      "quote": "王春超 聂雅丰*",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 14,
+      "char_end": 22
+    },
+    {
+      "id": "e89",
+      "paper_id": "p9",
+      "page": 2,
+      "quote": "劳动经济研究 2025年第13卷第6期",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 913,
+      "char_end": 932
+    },
+    {
+      "id": "e90",
+      "paper_id": "p9",
+      "page": 2,
+      "quote": "劳动经济研究 2025年第13卷第6期",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 913,
+      "char_end": 932
+    },
+    {
+      "id": "e91",
+      "paper_id": "p9",
+      "page": 1,
+      "quote": "有效应对技 术对就业的潜在冲击，从而实现科技进步与高质量充分就业的协同演进",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 243,
+      "char_end": 280
+    },
+    {
+      "id": "e92",
+      "paper_id": "p9",
+      "page": 2,
+      "quote": "人工智能对劳动者工作任务的影响可以分解为替代效应、增强效应和创造效应",
+      "quote_zh": null,
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 130,
+      "char_end": 164
+    },
+    {
+      "id": "e93",
+      "paper_id": "p9",
+      "page": 2,
+      "quote": "人工智能对劳动者工作任务的影响可以分解为替代效应、增强效应和创造效应",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 130,
+      "char_end": 164
+    },
+    {
+      "id": "e94",
+      "paper_id": "p9",
+      "page": 3,
+      "quote": "2025年深圳市“人工智能影响劳动力市场”专项企业问卷调查发现",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 225,
+      "char_end": 256
+    },
+    {
+      "id": "e95",
+      "paper_id": "p9",
+      "page": 3,
+      "quote": "企业在部署人工智能后，与人工智能相关岗位数量平均增加48.4%。",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 304,
+      "char_end": 336
+    },
+    {
+      "id": "e96",
+      "paper_id": "p10",
+      "page": 1,
+      "quote": "_`TaTFbcdef*NOLgh",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 17
+    },
+    {
+      "id": "e97",
+      "paper_id": "p10",
+      "page": 11,
+      "quote": "j0 V+;7N7",
+      "quote_zh": "作者署名（按字形编码解码为 Yu Xiaobo）",
+      "field": "authors",
+      "verified": true,
+      "char_start": 282,
+      "char_end": 291
+    },
+    {
+      "id": "e98",
+      "paper_id": "p10",
+      "page": 1,
+      "quote": "'$))'",
+      "quote_zh": "页脚编码，结合文件名对应2019年",
+      "field": "year",
+      "verified": true,
+      "char_start": 904,
+      "char_end": 909
+    },
+    {
+      "id": "e99",
+      "paper_id": "p10",
+      "page": 11,
+      "quote": "EFGH21,,.8.@1-.0+( L\"G! B\"G! g))",
+      "quote_zh": "刊名/页脚信息（编码文本）",
+      "field": "venue",
+      "verified": true,
+      "char_start": 1764,
+      "char_end": 1796
+    },
+    {
+      "id": "e100",
+      "paper_id": "p10",
+      "page": 11,
+      "quote": "E/<,<F=<6/,7*7-+6;*@<37*0=+7, @<4@<A<,=<I NO@7N7=A;,I ;@=+]+6+;*+,=<**+-<,6<$aX% /;AN@70-/=/0-<;,I 4@7]70,I 6/;,-<A=7*;N7@8;@K<=5",
+      "quote_zh": "以机器人和人工智能为代表的新技术革命引起劳动市场深刻变化的广泛关注。",
+      "field": "abstract",
+      "verified": true,
+      "char_start": 443,
+      "char_end": 572
+    },
+    {
+      "id": "e101",
+      "paper_id": "p10",
+      "page": 11,
+      "quote": "E/<4;4<@@<3+<FA=/<+84;6=A;,I =@<,IA7] ,<F=<6/,7*7-+6;*@<37*0=+7, 7, I<8;,I 7]<84*7O8<,=;,I =;AK ]@788;6@7;,I 8+6@74<@A4<6=+3<A5",
+      "quote_zh": "本文从微观视角回顾新技术革命对就业需求与任务需求的影响及趋势。",
+      "field": "research_question",
+      "verified": true,
+      "char_start": 572,
+      "char_end": 699
+    },
+    {
+      "id": "e102",
+      "paper_id": "p10",
+      "page": 11,
+      "quote": "E/<4;4<@@<3+<FA=/<+84;6=A;,I =@<,IA7] ,<F=<6/,7*7-+6;*@<37*0=+7, 7, I<8;,I 7]<84*7O8<,=;,I =;AK ]@788;6@7;,I 8+6@74<@A4<6=+3<A5",
+      "quote_zh": "本文回顾新技术革命对就业需求与任务需求的影响及趋势。",
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 572,
+      "char_end": 699
+    },
+    {
+      "id": "e103",
+      "paper_id": "p11",
+      "page": 1,
+      "quote": "人工智能技术对制造业就业的影响",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 132,
+      "char_end": 147
+    },
+    {
+      "id": "e104",
+      "paper_id": "p11",
+      "page": 1,
+      "quote": "龙莹，赵浩然",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 164,
+      "char_end": 170
+    },
+    {
+      "id": "e105",
+      "paper_id": "p11",
+      "page": 1,
+      "quote": "２０２５ 年５ 月",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 88,
+      "char_end": 97
+    },
+    {
+      "id": "e106",
+      "paper_id": "p11",
+      "page": 1,
+      "quote": "华南理工大学学报（社会科学版）",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 15
+    },
+    {
+      "id": "e107",
+      "paper_id": "p11",
+      "page": 1,
+      "quote": "摘要：基于２０１５—２０２３ 年的沪深Ａ 股上市制造业企业数据，依据是否融入人工智能产业链，将制 造业企业划分为ＡＩ 企业和非ＡＩ 企业，通过多时点ＰＳＭＤＩＤ 模型探究人工智能技术对我国制造业就 业规模与就业结构的影响。",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 197,
+      "char_end": 309
+    },
+    {
+      "id": "e108",
+      "paper_id": "p11",
+      "page": 2,
+      "quote": "但人们对其对就业的影响仍未达成共识。",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 214,
+      "char_end": 232
+    },
+    {
+      "id": "e109",
+      "paper_id": "p11",
+      "page": 1,
+      "quote": "通过多时点ＰＳＭＤＩＤ 模型探究人工智能技术对我国制造业就 业规模与就业结构的影响。",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 266,
+      "char_end": 309
+    },
+    {
+      "id": "e110",
+      "paper_id": "p11",
+      "page": 4,
+      "quote": "被解释变量 企业就业规模 Ｅｍｐｌｏｙｅｅｓ 企业员工人数＋ １，取自然对数 解释变量 人工智能技术 ＡＩ 人工智能产业链的企业为１，否则为０ 中介变量 研发投入强度 ＲＤｒａｔｉｏ 企业研发支出与营业收入的比值",
+      "quote_zh": null,
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 714,
+      "char_end": 820
+    },
+    {
+      "id": "e111",
+      "paper_id": "p11",
+      "page": 5,
+      "quote": "本文通过倾向得分匹配（Ｐｒｏｐｅｎｓｉｔｙ Ｓｃｏｒｅ Ｍａｔｃｈｉｎｇ，ＰＳＭ）技术和双重差分（Ｄｉｆｆｅｒｅｎｃｅｉｎ Ｄｉｆｆｅｒｅｎｃｅｓ，ＤＩＤ）模型进行实证研究。",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 488,
+      "char_end": 577
+    },
+    {
+      "id": "e112",
+      "paper_id": "p11",
+      "page": 13,
+      "quote": "Ｂａｓｅｄ ｏｎ ｔｈｅ ｄａｔａ ｏｆ ａｓｈａｒｅ ｌｉｓｔｅｄ ｍａｎｕｆａｃｔｕｒｉｎｇ ｃｏｍｐａｎｉｅｓ ｉｎ Ｓｈａｎｇｈａｉ ａｎｄ Ｓｈｅｎｚｈｅｎ ｆｒｏｍ ２０１５ ｔｏ ２０２３",
+      "quote_zh": "基于2015—2023年沪深A股制造业上市公司数据。",
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 556,
+      "char_end": 658
+    },
+    {
+      "id": "e113",
+      "paper_id": "p11",
+      "page": 11,
+      "quote": "第一，人工智能技 术显著提高了制造业企业的整体就业规模，进一步中介效应检验发现，人工智能技术通过提高企业 的生产效率和创新能力，促使企业扩大经营规模，增加了对劳动力的需求。",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 1006,
+      "char_end": 1092
+    },
+    {
+      "id": "e114",
+      "paper_id": "p11",
+      "page": 9,
+      "quote": "需要进一步研究来明确人工智能技术如何调整销售策略 和优化团队结构。",
+      "quote_zh": null,
+      "field": "future_research",
+      "verified": true,
+      "char_start": 1222,
+      "char_end": 1255
+    },
+    {
+      "id": "e115",
+      "paper_id": "p12",
+      "page": 1,
+      "quote": "引领人工智能创造更多更高质量就业",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 16
+    },
+    {
+      "id": "e116",
+      "paper_id": "p12",
+      "page": 1,
+      "quote": "蔡 昉*",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 778,
+      "char_end": 782
+    },
+    {
+      "id": "e117",
+      "paper_id": "p12",
+      "page": 2,
+      "quote": "2025年第13卷第3期",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 1207,
+      "char_end": 1219
+    },
+    {
+      "id": "e118",
+      "paper_id": "p12",
+      "page": 2,
+      "quote": "劳动经济研究",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 1200,
+      "char_end": 1206
+    },
+    {
+      "id": "e119",
+      "paper_id": "p12",
+      "page": 1,
+      "quote": "如同任何重大的技术创新，人工智能的发展也具有双刃剑性质。",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 22,
+      "char_end": 50
+    },
+    {
+      "id": "e120",
+      "paper_id": "p12",
+      "page": 3,
+      "quote": "与谁对齐的问题却尚未得到解决。",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 756,
+      "char_end": 771
+    },
+    {
+      "id": "e121",
+      "paper_id": "p12",
+      "page": 1,
+      "quote": "本文围绕人工智能发展向就业优先战略和理念看齐这一命题，探讨重塑人工智能技术 变迁动机的理论依据和实践路径。",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 179,
+      "char_end": 232
+    },
+    {
+      "id": "e122",
+      "paper_id": "p12",
+      "page": 10,
+      "quote": "根据世界银行数据库，我们收集了118个国家和地区的 数据，观察随着人均GDP的提高，居民消费率和政府支出率（政府支出占GDP比重）之 间关系的变化趋势。",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 472,
+      "char_end": 548
+    },
+    {
+      "id": "e123",
+      "paper_id": "p12",
+      "page": 5,
+      "quote": "根据国际机器人联合会发布的数据（Müller，2024），在2018- 2023年期间，全球运行中的工业机器人总量年均增长12%，目前达到428.2万台；同期 中国的年均增长率为17%，达到176万台，在全球占比为41.1%。",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 895,
+      "char_end": 1008
+    },
+    {
+      "id": "e124",
+      "paper_id": "p12",
+      "page": 13,
+      "quote": "技术本身不会给出关于就业影响的全部答案",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 302,
+      "char_end": 321
+    },
+    {
+      "id": "e125",
+      "paper_id": "p13",
+      "page": 1,
+      "quote": "大语言模型对劳动力需求的影响",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 85,
+      "char_end": 99
+    },
+    {
+      "id": "e126",
+      "paper_id": "p13",
+      "page": 1,
+      "quote": "廖婉晴，郭允航，赵 楠",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 115,
+      "char_end": 126
+    },
+    {
+      "id": "e127",
+      "paper_id": "p13",
+      "page": 1,
+      "quote": "2026 年 5 月",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 32,
+      "char_end": 42
+    },
+    {
+      "id": "e128",
+      "paper_id": "p13",
+      "page": 1,
+      "quote": "财经研究",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 13,
+      "char_end": 17
+    },
+    {
+      "id": "e129",
+      "paper_id": "p13",
+      "page": 15,
+      "quote": "This paper uses over 550,000 online recruitment postings from listed companies between January 2022 and March 2024, combining a BERT model with a continuous DID approach to examine the multidimensional impact of LLMs on labor demand.",
+      "quote_zh": "本文使用2022年1月至2024年3月上市公司55万余条在线招聘广告，结合BERT模型与连续DID方法考察大语言模型对劳动力需求的多维影响。",
+      "field": "abstract",
+      "verified": true,
+      "char_start": 779,
+      "char_end": 1012
+    },
+    {
+      "id": "e130",
+      "paper_id": "p13",
+      "page": 15,
+      "quote": "with limited causal and structural evidence for China, and little analysis of mechanisms",
+      "quote_zh": "对中国的因果与结构证据有限，且机制分析不足。",
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 461,
+      "char_end": 549
+    },
+    {
+      "id": "e131",
+      "paper_id": "p13",
+      "page": 2,
+      "quote": "通过双重差分法探究了大语言模型对不同维度招聘需求的总体影响，讨论 了不同技能和任务的需求变化。",
+      "quote_zh": "研究问题为用DID考察大语言模型对多维招聘需求及技能/任务需求变化的影响。",
+      "field": "research_question",
+      "verified": true,
+      "char_start": 507,
+      "char_end": 554
+    },
+    {
+      "id": "e132",
+      "paper_id": "p13",
+      "page": 15,
+      "quote": "The results show no significant impact on total hiring in the short run, but a clear increase in the share of complementary occupations, along with higher wages, educational requirements, and experience thresholds.",
+      "quote_zh": "短期内总招聘无显著影响，但互补性职业占比明显上升，同时工资、学历要求和经验门槛提高。",
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 1013,
+      "char_end": 1227
+    },
+    {
+      "id": "e133",
+      "paper_id": "p13",
+      "page": 1,
+      "quote": "结合 BERT 模型和连续双重差分模型",
+      "quote_zh": "采用BERT模型和连续双重差分模型。",
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 217,
+      "char_end": 236
+    },
+    {
+      "id": "e134",
+      "paper_id": "p13",
+      "page": 5,
+      "quote": "本文所采用的数据来自智联招聘 2022 年 1 月至 2024 年 3 月的上市公司招聘样本。",
+      "quote_zh": "样本为智联招聘该时段的上市公司招聘数据。",
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 251,
+      "char_end": 298
+    },
+    {
+      "id": "e135",
+      "paper_id": "p13",
+      "page": 12,
+      "quote": "研究发现，在中短期内大 语言模型对我国上市公司总体招聘数量无明显影响，但却改变了不同类型职业的相对需求，显 著增加了互补型职业的招聘占比",
+      "quote_zh": "主要结论：总量无显著影响，结构上互补型职业占比上升。",
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 377,
+      "char_end": 445
+    },
+    {
+      "id": "e136",
+      "paper_id": "p13",
+      "page": 13,
+      "quote": "可能无法代表整个劳动力市场的需求变动",
+      "quote_zh": null,
+      "field": "limitations",
+      "verified": true,
+      "char_start": 1022,
+      "char_end": 1040
+    },
+    {
+      "id": "e137",
+      "paper_id": "p13",
+      "page": 13,
+      "quote": "未来可考虑通过更直接的方法对中国职业",
+      "quote_zh": null,
+      "field": "future_research",
+      "verified": true,
+      "char_start": 1171,
+      "char_end": 1189
+    },
+    {
+      "id": "e138",
+      "paper_id": "p14",
+      "page": 1,
+      "quote": "指尖赋能，阡陌共富： 数字技术如何缩小农户内部收入差距？",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 86,
+      "char_end": 114
+    },
+    {
+      "id": "e139",
+      "paper_id": "p14",
+      "page": 1,
+      "quote": "张锦华 ，杨珂凡 ，赵文铖",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 121,
+      "char_end": 134
+    },
+    {
+      "id": "e140",
+      "paper_id": "p14",
+      "page": 1,
+      "quote": "2025 年 9 月",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 32,
+      "char_end": 42
+    },
+    {
+      "id": "e141",
+      "paper_id": "p14",
+      "page": 1,
+      "quote": "财经研究",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 13,
+      "char_end": 17
+    },
+    {
+      "id": "e142",
+      "paper_id": "p14",
+      "page": 1,
+      "quote": "持续扩大的农户内部收入差距将阻碍共同富裕进程，数字技术使用为缩小农业生产者 内部的收入差距提供了机遇。",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 192,
+      "char_end": 243
+    },
+    {
+      "id": "e143",
+      "paper_id": "p14",
+      "page": 2,
+      "quote": "尽管已有研究关注数字经济对收入差距的影响，但受样本选择与实证方法差异的影响，关 于“增收扩距”还是“增收缩距”的争议依然存在。现有文献主要聚焦于区域和城乡收入差距， 对农户内部收入差距的探讨较少。",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 971,
+      "char_end": 1069
+    },
+    {
+      "id": "e144",
+      "paper_id": "p14",
+      "page": 15,
+      "quote": "whether digital technology narrows the income gaps",
+      "quote_zh": "数字技术是否缩小收入差距。",
+      "field": "research_question",
+      "verified": true,
+      "char_start": 1970,
+      "char_end": 2020
+    },
+    {
+      "id": "e145",
+      "paper_id": "p14",
+      "page": 7,
+      "quote": "2. 核心自变量：农户数字技术使用。本研究通过构建 0 和 1 的虚拟变量定义农户是否采用 数字技术，值为 1 表示农户已实现数字技术的使用，值为 0 则表示未使用。",
+      "quote_zh": null,
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 146,
+      "char_end": 229
+    },
+    {
+      "id": "e146",
+      "paper_id": "p14",
+      "page": 5,
+      "quote": "为解决横截面数据中的内生性和 选择偏差问题，本研究采用内生处理效应回归模型（ETR）进行估计。",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 1176,
+      "char_end": 1223
+    },
+    {
+      "id": "e147",
+      "paper_id": "p14",
+      "page": 5,
+      "quote": "本研究保留从事农业生产的 农户（包含全职农户和兼职农户），在排除缺失值、异常值和逻辑错误的样本，并将农户数据与 对应的村庄特征数据匹配后，共得到 13652 份农户家庭截面数据用于实证分析。",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 809,
+      "char_end": 904
+    },
+    {
+      "id": "e148",
+      "paper_id": "p14",
+      "page": 13,
+      "quote": "数字技术使用能够显著缓解农户内部收入差距",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 413,
+      "char_end": 433
+    },
+    {
+      "id": "e149",
+      "paper_id": "p15",
+      "page": 1,
+      "quote": "工业机器人的应用如何影响劳动时长？",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 86,
+      "char_end": 103
+    },
+    {
+      "id": "e150",
+      "paper_id": "p15",
+      "page": 1,
+      "quote": "邹艳君，黄凌云，张 超，叶 丹",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 115,
+      "char_end": 130
+    },
+    {
+      "id": "e151",
+      "paper_id": "p15",
+      "page": 1,
+      "quote": "2025 年 9 月 Journal of Finance and Economics Sep. 2025",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 32,
+      "char_end": 85
+    },
+    {
+      "id": "e152",
+      "paper_id": "p15",
+      "page": 1,
+      "quote": "第 51 卷 第 9 期 财经研究 Vol. 51 No. 9",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 31
+    },
+    {
+      "id": "e153",
+      "paper_id": "p15",
+      "page": 1,
+      "quote": "文章基于 2010—2018 年中国家庭追踪调查数据，匹配地区工业机器人安装密度数 据，运用 Probit 模型进行实证分析。研究结果发现，工业机器人的应用显著提高了中国劳动者的超 时工作概率。",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 208,
+      "char_end": 305
+    },
+    {
+      "id": "e154",
+      "paper_id": "p15",
+      "page": 4,
+      "quote": "一方面， 工业机器人对劳动力市场影响的相关研究大多从就业与收入两方面着手，而忽略了超时工作这 一与劳动者福利密切相关的重要维度；另一方面，现有超时工作相关研究往往忽略了技术进步 的潜在影响，对劳动时长差异的关注度不足。",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 237,
+      "char_end": 346
+    },
+    {
+      "id": "e155",
+      "paper_id": "p15",
+      "page": 2,
+      "quote": "那么，工业机器人的广泛应用能否减 轻劳动者工作负担，缓解中国劳动者的超时工作问题呢？",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 741,
+      "char_end": 783
+    },
+    {
+      "id": "e156",
+      "paper_id": "p15",
+      "page": 5,
+      "quote": "被解释变量WTipt 表示劳动者是否超时工作； RBpt 表示各省份工业机器人安装密度；Zipt 表示控制变量；λp和ut 分别表示地区与年份固定效应， εipt为随机误差项。",
+      "quote_zh": null,
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 1308,
+      "char_end": 1396
+    },
+    {
+      "id": "e157",
+      "paper_id": "p15",
+      "page": 5,
+      "quote": "是二值变量，本文采用 Probit 模型进行实证分析，基准计量模型设定如下：",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 1201,
+      "char_end": 1239
+    },
+    {
+      "id": "e158",
+      "paper_id": "p15",
+      "page": 13,
+      "quote": "2010—2018 年中国家庭追踪调查数据，匹配地区工业机器人安装密度数据",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 170,
+      "char_end": 207
+    },
+    {
+      "id": "e159",
+      "paper_id": "p15",
+      "page": 1,
+      "quote": "进一步探讨劳动时长差异现象的结果 显示，工业机器人的应用扩大了劳动时长差距，将会导致低技能劳动者相对高技能劳动者平均每周 多工作 0.491 小时。",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 457,
+      "char_end": 531
+    },
+    {
+      "id": "e160",
+      "paper_id": "p15",
+      "page": 9,
+      "quote": "由于数据限制，本文难以对职业类别 进行进一步细分。",
+      "quote_zh": null,
+      "field": "limitations",
+      "verified": true,
+      "char_start": 995,
+      "char_end": 1020
+    },
+    {
+      "id": "e161",
+      "paper_id": "p16",
+      "page": 1,
+      "quote": "智能制造与劳动者健康",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 86,
+      "char_end": 96
+    },
+    {
+      "id": "e162",
+      "paper_id": "p16",
+      "page": 1,
+      "quote": "盛 丹 ，吕 琳",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 118,
+      "char_end": 126
+    },
+    {
+      "id": "e163",
+      "paper_id": "p16",
+      "page": 1,
+      "quote": "2025 年 7 月",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 32,
+      "char_end": 42
+    },
+    {
+      "id": "e164",
+      "paper_id": "p16",
+      "page": 1,
+      "quote": "财经研究",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 13,
+      "char_end": 17
+    },
+    {
+      "id": "e165",
+      "paper_id": "p16",
+      "page": 1,
+      "quote": "智能制造作为新质生产力的重要代表和关键力量，对劳动者健康水平具有重要影响。",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 183,
+      "char_end": 220
+    },
+    {
+      "id": "e166",
+      "paper_id": "p16",
+      "page": 2,
+      "quote": "较少对劳动者健康进行考察",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 237,
+      "char_end": 249
+    },
+    {
+      "id": "e167",
+      "paper_id": "p16",
+      "page": 1,
+      "quote": "那么，智能制造会对劳动者的健康水平产生怎样的影响？其作用机制如何？",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 1135,
+      "char_end": 1168
+    },
+    {
+      "id": "e168",
+      "paper_id": "p16",
+      "page": 14,
+      "quote": "this paper examines the impact of intelligent manufacturing on worker health from an individual micro-perspective and explores its micro-mechanisms.",
+      "quote_zh": "本文从个体微观视角考察智能制造对劳动者健康的影响，并探讨其微观机制。",
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 2442,
+      "char_end": 2590
+    },
+    {
+      "id": "e169",
+      "paper_id": "p16",
+      "page": 5,
+      "quote": "为了检验智能制造对劳动者健康的影响，本文采用双向固定效应模型进行实证分析。",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 657,
+      "char_end": 694
+    },
+    {
+      "id": "e170",
+      "paper_id": "p16",
+      "page": 1,
+      "quote": "文章基于 2000—2015 年中国海关、中国专利以及中国健康与营养调查（CHNS）数据库",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 268,
+      "char_end": 313
+    },
+    {
+      "id": "e171",
+      "paper_id": "p16",
+      "page": 7,
+      "quote": "结果显示，无论是否加入控制变量，智能制造均会显著降低劳动者受伤或者患病的概率",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 99,
+      "char_end": 137
+    },
+    {
+      "id": "e172",
+      "paper_id": "p16",
+      "page": 3,
+      "quote": "因此，我们要更全面地考察“技术与人”之间的关系",
+      "quote_zh": null,
+      "field": "future_research",
+      "verified": true,
+      "char_start": 358,
+      "char_end": 381
+    },
+    {
+      "id": "e173",
+      "paper_id": "p17",
+      "page": 1,
+      "quote": "机器人应用对就业转移的影响",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 86,
+      "char_end": 99
+    },
+    {
+      "id": "e174",
+      "paper_id": "p17",
+      "page": 1,
+      "quote": "刘东升 ，王永中",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 100,
+      "char_end": 108
+    },
+    {
+      "id": "e175",
+      "paper_id": "p17",
+      "page": 1,
+      "quote": "2025 年 2 月",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 32,
+      "char_end": 42
+    },
+    {
+      "id": "e176",
+      "paper_id": "p17",
+      "page": 1,
+      "quote": "财经研究",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 13,
+      "char_end": 17
+    },
+    {
+      "id": "e177",
+      "paper_id": "p17",
+      "page": 1,
+      "quote": "文章利用中国家庭追踪调查数据和城市机器人渗透度数据，分析了机器人应用 对劳动者就业转移的影响。",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 226,
+      "char_end": 273
+    },
+    {
+      "id": "e178",
+      "paper_id": "p17",
+      "page": 2,
+      "quote": "二是少部 分研究关注到机器人应用对劳动力流动的影响，但是结论存在明显分歧。",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 787,
+      "char_end": 824
+    },
+    {
+      "id": "e179",
+      "paper_id": "p17",
+      "page": 2,
+      "quote": "因此，本文利用中国家庭追踪调查数据，研究城市机器人应用对本地劳动 力就业转移的影响。",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 978,
+      "char_end": 1020
+    },
+    {
+      "id": "e180",
+      "paper_id": "p17",
+      "page": 5,
+      "quote": "本文基于本地户籍劳动者流动视角，采用有序 logit 模型",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 611,
+      "char_end": 640
+    },
+    {
+      "id": "e181",
+      "paper_id": "p17",
+      "page": 15,
+      "quote": "China Family Panel Studies and the exposure of urban robots",
+      "quote_zh": "中国家庭追踪调查数据和城市机器人暴露度",
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 1836,
+      "char_end": 1895
+    },
+    {
+      "id": "e182",
+      "paper_id": "p17",
+      "page": 7,
+      "quote": "这表明机器人应用促进劳动者就业回流主要由跨省回流引起。",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 975,
+      "char_end": 1002
+    },
+    {
+      "id": "e183",
+      "paper_id": "p18",
+      "page": 1,
+      "quote": "人工智能、劳动力任务类型与城市规模工资溢价",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 89,
+      "char_end": 110
+    },
+    {
+      "id": "e184",
+      "paper_id": "p18",
+      "page": 1,
+      "quote": "李 静 ，闫曰奇 ，潘丽群",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 119,
+      "char_end": 132
+    },
+    {
+      "id": "e185",
+      "paper_id": "p18",
+      "page": 1,
+      "quote": "2023 年 12 月",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 34,
+      "char_end": 45
+    },
+    {
+      "id": "e186",
+      "paper_id": "p18",
+      "page": 1,
+      "quote": "财经研究",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 14,
+      "char_end": 18
+    },
+    {
+      "id": "e187",
+      "paper_id": "p18",
+      "page": 1,
+      "quote": "人工智能是任务偏向型技术，其广泛应用可能会扩大工资差距",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 229,
+      "char_end": 256
+    },
+    {
+      "id": "e188",
+      "paper_id": "p18",
+      "page": 3,
+      "quote": "就劳动力而言，现有文献着重从性别差异、技能差异等角度展开分析。",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 334,
+      "char_end": 365
+    },
+    {
+      "id": "e189",
+      "paper_id": "p18",
+      "page": 2,
+      "quote": "人工智能的广泛应用是否会影响城市规模工资溢价",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 842,
+      "char_end": 864
+    },
+    {
+      "id": "e190",
+      "paper_id": "p18",
+      "page": 5,
+      "quote": "人工智能应用能够强化非常规劳动力的学习、匹配效应",
+      "quote_zh": null,
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 432,
+      "char_end": 456
+    },
+    {
+      "id": "e191",
+      "paper_id": "p18",
+      "page": 5,
+      "quote": "为探讨非常规和常规劳动力的城市规模工资溢价以及人工智能对其的影响，设置如下基准",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 797,
+      "char_end": 836
+    },
+    {
+      "id": "e192",
+      "paper_id": "p18",
+      "page": 5,
+      "quote": "本文利用的数据集包括微观个体调查数据、人工智能应用数据、地级市统计数据。",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 576,
+      "char_end": 612
+    },
+    {
+      "id": "e193",
+      "paper_id": "p18",
+      "page": 2,
+      "quote": "实证结论为：第一，城市规模带来工资溢价，人工智能应用 促进非常规劳动力得到更高的城市规模工资溢价；第二，对于非常规劳动力而言，人工智能应用 能够强化学习、匹配效应，提高其城市规模工资溢价；第三，不同任务类型劳动力获得城市规模 工资溢价会因所处的区位以及个体特征不同而呈现一定的差异性。",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 1070,
+      "char_end": 1212
+    },
+    {
+      "id": "e194",
+      "paper_id": "p18",
+      "page": 8,
+      "quote": "如文献阐述，集聚经济中的共享机制并不直接作用于微观个体，因此本文并未就共享机制展开研究。",
+      "quote_zh": null,
+      "field": "limitations",
+      "verified": true,
+      "char_start": 1642,
+      "char_end": 1686
+    },
+    {
+      "id": "e195",
+      "paper_id": "p19",
+      "page": 1,
+      "quote": "自动化技术应用与企业人力资本结构*",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 86,
+      "char_end": 103
+    },
+    {
+      "id": "e196",
+      "paper_id": "p19",
+      "page": 1,
+      "quote": "吴一平，陈家和，李鹏飞",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 116,
+      "char_end": 127
+    },
+    {
+      "id": "e197",
+      "paper_id": "p19",
+      "page": 1,
+      "quote": "2023 年 7 月",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 32,
+      "char_end": 42
+    },
+    {
+      "id": "e198",
+      "paper_id": "p19",
+      "page": 1,
+      "quote": "财经研究",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 13,
+      "char_end": 17
+    },
+    {
+      "id": "e199",
+      "paper_id": "p19",
+      "page": 1,
+      "quote": "当前，工业自动化技术在我国正被广泛应用，这会对企业人力资本结构产生深远影响。",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 161,
+      "char_end": 199
+    },
+    {
+      "id": "e200",
+      "paper_id": "p19",
+      "page": 2,
+      "quote": "本文的研究有助于解决现有文献中关于自动化技术对企业劳动力需求影响的争论。",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 1288,
+      "char_end": 1324
+    },
+    {
+      "id": "e201",
+      "paper_id": "p19",
+      "page": 2,
+      "quote": "本文利用供应商的文本信息识别出自动化产品厂商，探讨了下游企业采购上游自动化产品 对自身人力资本结构的影响。",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 499,
+      "char_end": 552
+    },
+    {
+      "id": "e202",
+      "paper_id": "p19",
+      "page": 15,
+      "quote": "First, it focuses on the substitution and complementarity between heterogeneous automation technology and different types of labor under the “capital-skill comple- mentarity” hypothesis",
+      "quote_zh": "首先，本文在资本-技能互补假说下关注异质性自动化技术与不同类型劳动之间的替代和互补关系。",
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 2238,
+      "char_end": 2421
+    },
+    {
+      "id": "e203",
+      "paper_id": "p19",
+      "page": 5,
+      "quote": "本文采用以下固定效应模型来考察自动化技术对企业人力资本结构的影响：",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 1230,
+      "char_end": 1263
+    },
+    {
+      "id": "e204",
+      "paper_id": "p19",
+      "page": 5,
+      "quote": "本文最终获得 2 738 个有效企业样本和 8 562 个“企业−年 度”观 测 值 。",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 1100,
+      "char_end": 1144
+    },
+    {
+      "id": "e205",
+      "paper_id": "p19",
+      "page": 13,
+      "quote": "研究发现，自动化技术应用能够显著改善企业的人力资本结构。",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 152,
+      "char_end": 180
+    },
+    {
+      "id": "e206",
+      "paper_id": "p20",
+      "page": 1,
+      "quote": "国内外工业机器人应用对制造业就业的影响分析",
+      "quote_zh": "论文标题",
+      "field": "title",
+      "verified": true,
+      "char_start": 86,
+      "char_end": 107
+    },
+    {
+      "id": "e207",
+      "paper_id": "p20",
+      "page": 1,
+      "quote": "林 欣，李春顶",
+      "quote_zh": "作者署名",
+      "field": "authors",
+      "verified": true,
+      "char_start": 108,
+      "char_end": 115
+    },
+    {
+      "id": "e208",
+      "paper_id": "p20",
+      "page": 1,
+      "quote": "2023 年 7 月",
+      "quote_zh": "出版年月",
+      "field": "year",
+      "verified": true,
+      "char_start": 32,
+      "char_end": 42
+    },
+    {
+      "id": "e209",
+      "paper_id": "p20",
+      "page": 1,
+      "quote": "财经研究",
+      "quote_zh": "期刊名称",
+      "field": "venue",
+      "verified": true,
+      "char_start": 13,
+      "char_end": 17
+    },
+    {
+      "id": "e210",
+      "paper_id": "p20",
+      "page": 1,
+      "quote": "工业自动化技术的快速发展究竟会带来“人机共存”还是“机器换人”？",
+      "quote_zh": "摘要首句，点明研究问题",
+      "field": "abstract",
+      "verified": true,
+      "char_start": 147,
+      "char_end": 179
+    },
+    {
+      "id": "e211",
+      "paper_id": "p20",
+      "page": 2,
+      "quote": "这种宏观层面的研究掩盖了国家内部地区的异质性",
+      "quote_zh": "指出现有宏观层面研究掩盖地区异质性",
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 968,
+      "char_end": 990
+    },
+    {
+      "id": "e212",
+      "paper_id": "p20",
+      "page": 2,
+      "quote": "以及国内外工业机器人应用对劳动力就业的影响有何不同？",
+      "quote_zh": "研究问题之一",
+      "field": "research_question",
+      "verified": true,
+      "char_start": 716,
+      "char_end": 742
+    },
+    {
+      "id": "e213",
+      "paper_id": "p20",
+      "page": 5,
+      "quote": "从公式（14）可以看出，国内外机器人应用对就业的影响存在不同的渠道。",
+      "quote_zh": "说明国内外机器人应用存在不同影响渠道",
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 440,
+      "char_end": 474
+    },
+    {
+      "id": "e214",
+      "paper_id": "p20",
+      "page": 8,
+      "quote": "（三）估计方法。本文设定的基准回归模型如下：",
+      "quote_zh": "说明估计方法与基准回归模型",
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 22
+    },
+    {
+      "id": "e215",
+      "paper_id": "p20",
+      "page": 6,
+      "quote": "共匹配了 277 个行政单位。",
+      "quote_zh": "样本匹配的行政单位数量",
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 224,
+      "char_end": 239
+    },
+    {
+      "id": "e216",
+      "paper_id": "p20",
+      "page": 9,
+      "quote": "这一结果也反映出机器人应用在发展中国家和发达国家的差异性",
+      "quote_zh": "说明发达国家与发展中国家机器人应用效应存在差异",
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 34,
+      "char_end": 62
+    },
+    {
+      "id": "e217",
+      "paper_id": "p20",
+      "page": 5,
+      "quote": "其中大约有 30% 的机器人数据被划分为未分类行业。",
+      "quote_zh": "IFR数据未分类行业比例",
+      "field": "limitations",
+      "verified": true,
+      "char_start": 1228,
+      "char_end": 1254
+    },
+    {
+      "id": "e218",
+      "paper_id": "p21",
+      "page": 1,
+      "quote": "智能制造、职业教育与劳动力技能结构升级",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 19
+    },
+    {
+      "id": "e219",
+      "paper_id": "p21",
+      "page": 1,
+      "quote": "章潇萌 胡 彬 刘相波*",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 20,
+      "char_end": 32
+    },
+    {
+      "id": "e220",
+      "paper_id": "p21",
+      "page": 2,
+      "quote": "劳动经济研究 2025年第13卷第6期",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 1210,
+      "char_end": 1229
+    },
+    {
+      "id": "e221",
+      "paper_id": "p21",
+      "page": 2,
+      "quote": "劳动经济研究 2025年第13卷第6期",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 1210,
+      "char_end": 1229
+    },
+    {
+      "id": "e222",
+      "paper_id": "p21",
+      "page": 1,
+      "quote": "本文在内生教育决策的分析框架下，讨论了智能制造发展对劳动力技能结构的影响， 并在此基础上分析了职业教育政策的效果。",
+      "quote_zh": "说明本文的分析框架与主题",
+      "field": "abstract",
+      "verified": true,
+      "char_start": 75,
+      "char_end": 132
+    },
+    {
+      "id": "e223",
+      "paper_id": "p21",
+      "page": 3,
+      "quote": "但既有研究尚未在智能制造发展的背景下讨论职 业教育受到的影响及其在劳动力技能结构升级中的作用。",
+      "quote_zh": "指出既有研究缺少智能制造背景下职业教育作用的分析",
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 832,
+      "char_end": 879
+    },
+    {
+      "id": "e224",
+      "paper_id": "p21",
+      "page": 17,
+      "quote": "本文通过构建包含内生教育决策的理论模型，讨论智能制造技术进步对劳动力技 能结构的影响。",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 412,
+      "char_end": 455
+    },
+    {
+      "id": "e225",
+      "paper_id": "p21",
+      "page": 21,
+      "quote": "Employing an analytical framework that incorporates endogenous education decisions, this paper examines the impact of smart manufacturing on labor skill structure and evaluates the effectiveness of vocational education policies.",
+      "quote_zh": "本文采用包含内生教育决策的分析框架，考察智能制造对劳动力技能结构的影响，并评估职业教育政策的有效性。",
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 20,
+      "char_end": 248
+    },
+    {
+      "id": "e226",
+      "paper_id": "p21",
+      "page": 5,
+      "quote": "本文通过建立一个包含内生教育决策的两期世代交叠 （OLG） 模型",
+      "quote_zh": "说明理论模型方法",
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 44,
+      "char_end": 76
+    },
+    {
+      "id": "e227",
+      "paper_id": "p21",
+      "page": 16,
+      "quote": "资料来源：根据均衡求解数值模拟计算得到。",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 1301,
+      "char_end": 1321
+    },
+    {
+      "id": "e228",
+      "paper_id": "p21",
+      "page": 4,
+      "quote": "研究表明，在中国职业技能型劳动力供给与智能制造行业需 求存在技能错配的背景下，智能制造技术进步将提升高技能劳动力占比，降低职业技 能型与低技能劳动力占比；补贴职业教育能够显著增加职业技能型劳动力供给，促进 劳动力技能结构转变，但会导致职业教育回报率下降；",
+      "quote_zh": "概括主要发现",
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 600,
+      "char_end": 727
+    },
+    {
+      "id": "e229",
+      "paper_id": "p21",
+      "page": 10,
+      "quote": "本文假设智能制造技术进步为外生，未考虑由劳动力技能结构升级引致的内生技术进步。",
+      "quote_zh": "说明模型假设局限",
+      "field": "limitations",
+      "verified": true,
+      "char_start": 1054,
+      "char_end": 1093
+    },
+    {
+      "id": "e230",
+      "paper_id": "p22",
+      "page": 1,
+      "quote": "数据要素、 生成式人工智能与居民就业",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 18
+    },
+    {
+      "id": "e231",
+      "paper_id": "p22",
+      "page": 1,
+      "quote": "李晓龙 陈 宠 廖乐伟 秦雪征∗",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 19,
+      "char_end": 35
+    },
+    {
+      "id": "e232",
+      "paper_id": "p22",
+      "page": 2,
+      "quote": "劳动经济研究 2025 年第 13 卷第 2 期",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 913,
+      "char_end": 937
+    },
+    {
+      "id": "e233",
+      "paper_id": "p22",
+      "page": 2,
+      "quote": "劳动经济研究 2025 年第 13 卷第 2 期",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 913,
+      "char_end": 937
+    },
+    {
+      "id": "e234",
+      "paper_id": "p22",
+      "page": 1,
+      "quote": "随着数字经济的不断发展, 人工智能技术和数据要素在促进经济增长的同时,",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 41,
+      "char_end": 76
+    },
+    {
+      "id": "e235",
+      "paper_id": "p22",
+      "page": 4,
+      "quote": "本文的创新在于构建了一个将 劳动供给内生化的框架, 突破了传统研究中数据要素与劳动供给割裂的视角, 揭示了 二者协同作用对居民就业的动态影响。",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 25,
+      "char_end": 96
+    },
+    {
+      "id": "e236",
+      "paper_id": "p22",
+      "page": 3,
+      "quote": "那么, 生成式人工智能将如何 影响居民就业? 数据要素作为其研发投入要素, 市场的完备性又如何影响经济增长与 劳动力市场?",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 797,
+      "char_end": 858
+    },
+    {
+      "id": "e237",
+      "paper_id": "p22",
+      "page": 6,
+      "quote": "第一, 本文将生成式人工智能与 数据要素这两个关键生产要素同时纳入内生增长模型, 探讨它们如何协同作用, 影响 经济增长与劳动力市场, 同时为生成式人工智能相关的研究提供了基础性理论框架。",
+      "quote_zh": null,
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 548,
+      "char_end": 642
+    },
+    {
+      "id": "e238",
+      "paper_id": "p22",
+      "page": 6,
+      "quote": "在 Romer (1990) 的模型基础上, 本文构建了一个同时考虑数据要素、 生成式人工智 能与弹 性 劳 动 供 给 的 内 生 增 长 模 型。",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 862,
+      "char_end": 937
+    },
+    {
+      "id": "e239",
+      "paper_id": "p22",
+      "page": 10,
+      "quote": "基准模型 的 参 数 取 值 主 要 参 考 既 往 文 献 的 设 定 (表 1) 。",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 855,
+      "char_end": 899
+    },
+    {
+      "id": "e240",
+      "paper_id": "p22",
+      "page": 18,
+      "quote": "首先, 数据要素确权在数据要素训练 生成式人工智能的生产模式中至关重要。 如果数据要素归居民所有, 居民在减少劳动 供给和数据供给的同时, 可以提高消费和福利水平。",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 227,
+      "char_end": 309
+    },
+    {
+      "id": "e241",
+      "paper_id": "p22",
+      "page": 7,
+      "quote": "基准模型中, 本文暂不讨论消费量对数据要素供应量的限制。",
+      "quote_zh": null,
+      "field": "limitations",
+      "verified": true,
+      "char_start": 1074,
+      "char_end": 1102
+    },
+    {
+      "id": "e242",
+      "paper_id": "p23",
+      "page": 1,
+      "quote": "人工智能发展对中国制造业就业的影响",
+      "quote_zh": "论文标题原句",
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 17
+    },
+    {
+      "id": "e243",
+      "paper_id": "p23",
+      "page": 1,
+      "quote": "朱嘉蔚 金晓贝∗",
+      "quote_zh": "作者署名原句",
+      "field": "authors",
+      "verified": true,
+      "char_start": 18,
+      "char_end": 26
+    },
+    {
+      "id": "e244",
+      "paper_id": "p23",
+      "page": 2,
+      "quote": "劳动经济研究 2023 年第 11 卷第 5 期",
+      "quote_zh": "发表年份原句",
+      "field": "year",
+      "verified": true,
+      "char_start": 1262,
+      "char_end": 1286
+    },
+    {
+      "id": "e245",
+      "paper_id": "p23",
+      "page": 2,
+      "quote": "劳动经济研究 2023 年第 11 卷第 5 期",
+      "quote_zh": "期刊名与期号原句",
+      "field": "venue",
+      "verified": true,
+      "char_start": 1262,
+      "char_end": 1286
+    },
+    {
+      "id": "e246",
+      "paper_id": "p23",
+      "page": 1,
+      "quote": "本文在理论阐释的基础上, 基于 2011 - 2019 年省级面板数据, 实 证分析了中国人工智能发展对制造业就业规模和就业技能结构的影响, 进而探讨其空间溢出 效应。",
+      "quote_zh": "摘要首段说明研究数据、对象与空间溢出主题",
+      "field": "abstract",
+      "verified": true,
+      "char_start": 83,
+      "char_end": 167
+    },
+    {
+      "id": "e247",
+      "paper_id": "p23",
+      "page": 2,
+      "quote": "已有研究的分析焦点为人工智能或工业机器人对劳动力市场就业规模的影响, 其中 大部分研究仅从线性角度考虑, 关于人工智能对制造业就业结构的影响研究也有待进一 步完善; 另外, 现有文献主要探讨人工智能对本地制造业就业的影响, 忽略了空间因素, 即人工智能对制造业就业的空间溢出效应, 可能低估了人工智能对制造业就业的创造效 应, 这为本文的研究提供了契机。",
+      "quote_zh": "指出既有研究在就业结构、非线性与空间溢出方面的不足",
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 1059,
+      "char_end": 1236
+    },
+    {
+      "id": "e248",
+      "paper_id": "p23",
+      "page": 3,
+      "quote": "对不同技能劳动者的就业效应是否存在差异? 人工智能对制造业就业是否存在空 间溢出效应? 对不同地区制造业规模和不同技能劳动者的影响如何?",
+      "quote_zh": "提出技能差异、空间溢出与地区异质性等研究问题",
+      "field": "research_question",
+      "verified": true,
+      "char_start": 4,
+      "char_end": 72
+    },
+    {
+      "id": "e249",
+      "paper_id": "p23",
+      "page": 6,
+      "quote": "本文的被解释变量为制造业就业规模、 高技能劳动力和低技能劳动力。",
+      "quote_zh": "明确被解释变量为制造业就业规模和高、低技能劳动力",
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 314,
+      "char_end": 346
+    },
+    {
+      "id": "e250",
+      "paper_id": "p23",
+      "page": 18,
+      "quote": "进一步采用非线性模型与空间杜宾模型, 实证分析了中国人工智能发展对制造业就业 规模和不同技能劳动力就业的影响及空间溢出效应。",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 871,
+      "char_end": 933
+    },
+    {
+      "id": "e251",
+      "paper_id": "p23",
+      "page": 5,
+      "quote": "囿于数据的可得性, 本文选取 2011 - 2019 年 30 个省份的面板数据。",
+      "quote_zh": "说明样本为2011—2019年30个省份面板数据",
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 605,
+      "char_end": 646
+    },
+    {
+      "id": "e252",
+      "paper_id": "p23",
+      "page": 1,
+      "quote": "研究结果表明, 2011 - 2019 年各省人工智能发展水平逐年提升且呈现 “东高西低” 的 地理格局; 非线性模型检验显示, 人工智能发展对制造业就业规模和低技能就业的影响呈 “正 U 型”, 对高技能就业的影响呈 “倒 U 型”; 由空间杜宾模型进一步检验可知, 人工智能 发展对制造业就业规模和低技能就业产生显著的正向空间溢出效应, 且存在空间异质性。",
+      "quote_zh": "摘要概括非线性关系与空间溢出结论",
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 168,
+      "char_end": 348
+    },
+    {
+      "id": "e253",
+      "paper_id": "p23",
+      "page": 5,
+      "quote": "囿于数据的可得性, 本文选取 2011 - 2019 年 30 个省份的面板数据。",
+      "quote_zh": "说明数据可得性约束",
+      "field": "limitations",
+      "verified": true,
+      "char_start": 605,
+      "char_end": 646
+    },
+    {
+      "id": "e254",
+      "paper_id": "p24",
+      "page": 1,
+      "quote": "数字技术演进与就业的性别差异研究",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 15,
+      "char_end": 31
+    },
+    {
+      "id": "e255",
+      "paper_id": "p24",
+      "page": 1,
+      "quote": "李力行 莫怡青*",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 32,
+      "char_end": 40
+    },
+    {
+      "id": "e256",
+      "paper_id": "p24",
+      "page": 1,
+      "quote": "劳动经济研究 2025年第13卷第3期",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 863,
+      "char_end": 882
+    },
+    {
+      "id": "e257",
+      "paper_id": "p24",
+      "page": 1,
+      "quote": "劳动经济研究 2025年第13卷第3期",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 863,
+      "char_end": 882
+    },
+    {
+      "id": "e258",
+      "paper_id": "p24",
+      "page": 1,
+      "quote": "内容提要 数字技术会如何影响就业？",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 41,
+      "char_end": 58
+    },
+    {
+      "id": "e259",
+      "paper_id": "p24",
+      "page": 2,
+      "quote": "就中国劳动力市场 上不同就业群体受到冲击的异质性这一话题而言，文献基本还局限于考察某种特定技 术 （如工业机器人），或是笼统地讨论“数字化转型”的影响，缺乏对数字技术演进过 程以及不同就业者受到异质性影响这两个方面的考虑。",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 475,
+      "char_end": 586
+    },
+    {
+      "id": "e260",
+      "paper_id": "p24",
+      "page": 25,
+      "quote": "How does digital technology affect employment? This paper revisits this classic question by examining two key aspects: the evolution of digital technology and its heterogeneous impacts on different workers.",
+      "quote_zh": "数字技术如何影响就业？本文通过考察数字技术的演进及其对不同劳动者的异质性影响来重新审视这一经典问题。",
+      "field": "research_question",
+      "verified": true,
+      "char_start": 280,
+      "char_end": 486
+    },
+    {
+      "id": "e261",
+      "paper_id": "p24",
+      "page": 17,
+      "quote": "核心解 释变量的设定与模型 （2） 类似，分别为求职者最近一份职业所对应的数字技术暴露程 度 （Exposurep）、是否为女性的二元变量 （Female），以及数字技术暴露程度与性别的 o i 交叉项 （Exposurep*Female）。",
+      "quote_zh": null,
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 198,
+      "char_end": 319
+    },
+    {
+      "id": "e262",
+      "paper_id": "p24",
+      "page": 5,
+      "quote": "讨论数字技术对劳动力市场影响的文献主要在“基于任务”的工作模型框架下",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 34
+    },
+    {
+      "id": "e263",
+      "paper_id": "p24",
+      "page": 25,
+      "quote": "Utilizing data from the 2010 National Population Census, the 2005 and 2015 National 1% Population Sample Surveys, the China Family Panel Studies (CFPS), and job application data from an online recruitment platform, the study estimates the relationship between levels of technological exposure and gender differences in employment.",
+      "quote_zh": "研究使用2010年全国人口普查、2005年和2015年全国1%人口抽样调查、中国家庭追踪调查以及某在线招聘平台的求职数据，估计技术暴露水平与就业性别差异之间的关系。",
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 780,
+      "char_end": 1110
+    },
+    {
+      "id": "e264",
+      "paper_id": "p24",
+      "page": 25,
+      "quote": "Findings indicate that, compared to automation technologies, women exhibit a stronger preference for and achieve higher employment shares in occupations with greater exposure to informatization and artificial intelligence. They also undertake more substantial inter-industry job transitions. Furthermore, in occupations with high exposure to artificial intelligence, the wage and working hour gaps between women and men have narrowed.",
+      "quote_zh": "研究发现，与自动化技术相比，女性对信息化和人工智能暴露程度更高的职业有更强偏好且就业占比更高，并更多进行跨行业职业转换；在人工智能暴露程度高的职业中，男女工资和工时差距缩小。",
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 1111,
+      "char_end": 1545
+    },
+    {
+      "id": "e265",
+      "paper_id": "p24",
+      "page": 10,
+      "quote": "在代表性方面存在一定局限性。",
+      "quote_zh": null,
+      "field": "limitations",
+      "verified": true,
+      "char_start": 1035,
+      "char_end": 1049
+    },
+    {
+      "id": "e266",
+      "paper_id": "p25",
+      "page": 1,
+      "quote": "机器人应用、企业规模分化与劳动收入份额",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 19
+    },
+    {
+      "id": "e267",
+      "paper_id": "p25",
+      "page": 1,
+      "quote": "易 苗 刘朋春 郭白滢*",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 20,
+      "char_end": 32
+    },
+    {
+      "id": "e268",
+      "paper_id": "p25",
+      "page": 1,
+      "quote": "世界经济 * 2024年第6期",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 773,
+      "char_end": 788
+    },
+    {
+      "id": "e269",
+      "paper_id": "p25",
+      "page": 1,
+      "quote": "世界经济 * 2024年第6期",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 773,
+      "char_end": 788
+    },
+    {
+      "id": "e270",
+      "paper_id": "p25",
+      "page": 25,
+      "quote": "Robots reduce labor share by promoting capital substitution for labor, improving labor productivity and expanding scale, and they also lead to a scale differentiation effect and thus lower labor share.",
+      "quote_zh": "机器人通过促进资本替代劳动、提高劳动生产率和扩大规模来降低劳动收入份额，并引致规模分化效应，从而降低劳动收入份额。",
+      "field": "abstract",
+      "verified": true,
+      "char_start": 1737,
+      "char_end": 1938
+    },
+    {
+      "id": "e271",
+      "paper_id": "p25",
+      "page": 3,
+      "quote": "现有文献提供了规模分化影响劳动收入 份额的理论和证据（陆雪琴和田磊，2020；Autor et al.，2020），但鲜有文献探究规模分 化形成的来源",
+      "quote_zh": "指出现有研究缺少对规模分化来源的探讨。",
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 1006,
+      "char_end": 1081
+    },
+    {
+      "id": "e272",
+      "paper_id": "p25",
+      "page": 3,
+      "quote": "是否会对劳动收入份额的变化产生重要影响？这是本文想要回答的两个主要问题。",
+      "quote_zh": "提出本文要回答的两个主要问题之一及总体研究问题。",
+      "field": "research_question",
+      "verified": true,
+      "char_start": 641,
+      "char_end": 677
+    },
+    {
+      "id": "e273",
+      "paper_id": "p25",
+      "page": 4,
+      "quote": "首先，延续 Acemoglu and Restrepo（2020）工作任务模型的思想，认为机器人主要通过替代效应、 生产率效应影响企业生产要素的安排，从而带来企业劳动收入份额的改变，进而影响 行业加总的劳动收入份额；其次，行业内异质性企业的机器人应用存在“自选择效 应”，结合机器人应用带来的“劳动收入份额的负向反馈”和“生产规模的正向反馈”， 形成影响行业内企业规模分化的重要力量",
+      "quote_zh": "概括机器人应用影响企业劳动收入份额及行业规模分化的理论机制。",
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 268,
+      "char_end": 459
+    },
+    {
+      "id": "e274",
+      "paper_id": "p25",
+      "page": 20,
+      "quote": "由于企业使用机器人存在自选择效应，我们采用PSM-DID方 法进行企业层面机制检验。",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 70,
+      "char_end": 112
+    },
+    {
+      "id": "e275",
+      "paper_id": "p25",
+      "page": 11,
+      "quote": "通过上述 匹配得到一个含企业基本信息和进口工业机器人的非平衡面板企业数据库，时间区 间为2000-2007年和2011-2014年，样本容量为2357 488。",
+      "quote_zh": "说明匹配后的非平衡面板企业数据库及样本容量。",
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 302,
+      "char_end": 382
+    },
+    {
+      "id": "e276",
+      "paper_id": "p25",
+      "page": 1,
+      "quote": "研究发现，机器人应用不仅降低了平均的劳动收入份额，而且加剧了 省份-行业内“企业规模越大、劳动收入份额越低”的负向结构效应，进而降低了 总体加权劳动收入份额。",
+      "quote_zh": "概括机器人应用降低平均劳动收入份额并加剧负向结构效应的主要发现。",
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 143,
+      "char_end": 222
+    },
+    {
+      "id": "e277",
+      "paper_id": "p25",
+      "page": 8,
+      "quote": "① 限于数据的可获得性，关于劳动收入份额的测算和分解均不含2008-2010年。",
+      "quote_zh": "说明数据年份覆盖方面的限制。",
+      "field": "limitations",
+      "verified": true,
+      "char_start": 840,
+      "char_end": 880
+    },
+    {
+      "id": "e278",
+      "paper_id": "p26",
+      "page": 1,
+      "quote": "最低工资、机器人使用与企业退出",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 15
+    },
+    {
+      "id": "e279",
+      "paper_id": "p26",
+      "page": 1,
+      "quote": "李 磊 马 欢 徐 刚*",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 16,
+      "char_end": 28
+    },
+    {
+      "id": "e280",
+      "paper_id": "p26",
+      "page": 1,
+      "quote": "* 2023年第1期 ·121·",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 779,
+      "char_end": 795
+    },
+    {
+      "id": "e281",
+      "paper_id": "p26",
+      "page": 1,
+      "quote": "本文构建跨省界城市对的工业企业数据集，结合国家企业注册 登记数据精准识别工业企业退出年份，研究最低工资标准上调对企业退出的影 响，并检验企业工业机器人使用的调节作用。",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 34,
+      "char_end": 117
+    },
+    {
+      "id": "e282",
+      "paper_id": "p26",
+      "page": 3,
+      "quote": "然 而，成本抑制作用和生产率促进作用会在多大程度上降低企业退出概率，需要进一步",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 298,
+      "char_end": 337
+    },
+    {
+      "id": "e283",
+      "paper_id": "p26",
+      "page": 1,
+      "quote": "研究最低工资标准上调对企业退出的影 响，并检验企业工业机器人使用的调节作用。",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 79,
+      "char_end": 117
+    },
+    {
+      "id": "e284",
+      "paper_id": "p26",
+      "page": 9,
+      "quote": "Exitit = α3 + β3 ln mwjt × robit + β4 ln mwjt + β5robit",
+      "quote_zh": null,
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 488,
+      "char_end": 543
+    },
+    {
+      "id": "e285",
+      "paper_id": "p26",
+      "page": 21,
+      "quote": "在跨省界区县对样本 的基础上，我们采用2SLS法进行估计。",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 25,
+      "char_end": 54
+    },
+    {
+      "id": "e286",
+      "paper_id": "p26",
+      "page": 8,
+      "quote": "最终，样本包含由 184个城市组成的 247个城市对，样本区间为 1998-2013年",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 537,
+      "char_end": 580
+    },
+    {
+      "id": "e287",
+      "paper_id": "p26",
+      "page": 1,
+      "quote": "结果表明：最低工资标准上调将导 致企业退出概率增加；而企业使用工业机器人可以抑制最低工资上调导致的企业 退出风险。",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 117,
+      "char_end": 174
+    },
+    {
+      "id": "e288",
+      "paper_id": "p26",
+      "page": 7,
+      "quote": "但不可否认的是，以工业企业数据为基准，部分误差仍难以消除。",
+      "quote_zh": null,
+      "field": "limitations",
+      "verified": true,
+      "char_start": 1030,
+      "char_end": 1059
+    },
+    {
+      "id": "e289",
+      "paper_id": "p26",
+      "page": 22,
+      "quote": "该问题有待未来",
+      "quote_zh": null,
+      "field": "future_research",
+      "verified": true,
+      "char_start": 332,
+      "char_end": 339
+    },
+    {
+      "id": "e290",
+      "paper_id": "p27",
+      "page": 1,
+      "quote": "工业机器人与结构性就业变化：",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 14
+    },
+    {
+      "id": "e291",
+      "paper_id": "p27",
+      "page": 1,
+      "quote": "魏宏冰 李 贺 马 弘",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 24,
+      "char_end": 35
+    },
+    {
+      "id": "e292",
+      "paper_id": "p27",
+      "page": 1,
+      "quote": "世界经济 * 2025年第4期",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 869,
+      "char_end": 884
+    },
+    {
+      "id": "e293",
+      "paper_id": "p27",
+      "page": 1,
+      "quote": "世界经济 * 2025年第4期",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 869,
+      "char_end": 884
+    },
+    {
+      "id": "e294",
+      "paper_id": "p27",
+      "page": 1,
+      "quote": "本文从任务视角出发，深入探讨任务性质与职业替代概率的关系",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 77,
+      "char_end": 105
+    },
+    {
+      "id": "e295",
+      "paper_id": "p27",
+      "page": 4,
+      "quote": "但缺乏经验检验的支持",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 703,
+      "char_end": 713
+    },
+    {
+      "id": "e296",
+      "paper_id": "p27",
+      "page": 2,
+      "quote": "本文研究的是工业机器人对不同替代性职业就业的差异化影响。",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 371,
+      "char_end": 399
+    },
+    {
+      "id": "e297",
+      "paper_id": "p27",
+      "page": 6,
+      "quote": "本文基于机器学习方法估计职业A（高替代性）和B（低替代性）的替代概率。",
+      "quote_zh": null,
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 320,
+      "char_end": 355
+    },
+    {
+      "id": "e298",
+      "paper_id": "p27",
+      "page": 4,
+      "quote": "本文结合了这两种策略",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 981,
+      "char_end": 991
+    },
+    {
+      "id": "e299",
+      "paper_id": "p27",
+      "page": 15,
+      "quote": "2010年人口普查数据样本量为440万",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 290,
+      "char_end": 309
+    },
+    {
+      "id": "e300",
+      "paper_id": "p27",
+      "page": 26,
+      "quote": "A twofold increase in robot penetration rate is associated with a 5.22% contraction in employment",
+      "quote_zh": "机器人渗透度翻倍与就业收缩5.22%相关。",
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 260,
+      "char_end": 357
+    },
+    {
+      "id": "e301",
+      "paper_id": "p28",
+      "page": 1,
+      "quote": "机器人应用与区域劳动力市场: 基于动态面板模型的研究",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 26
+    },
+    {
+      "id": "e302",
+      "paper_id": "p28",
+      "page": 1,
+      "quote": "赵 曼∗",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 27,
+      "char_end": 31
+    },
+    {
+      "id": "e303",
+      "paper_id": "p28",
+      "page": 2,
+      "quote": "劳动经济研究 2023 年第 11 卷第 4 期",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 1254,
+      "char_end": 1278
+    },
+    {
+      "id": "e304",
+      "paper_id": "p28",
+      "page": 2,
+      "quote": "劳动经济研究 2023 年第 11 卷第 4 期",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 1254,
+      "char_end": 1278
+    },
+    {
+      "id": "e305",
+      "paper_id": "p28",
+      "page": 1,
+      "quote": "本文基于联合国贸易数据库 的中国机器人进口数据建立动态面板回归模型, 研究机器人应用对中国区域劳动力市场的 影响及机制。",
+      "quote_zh": null,
+      "field": "abstract",
+      "verified": true,
+      "char_start": 101,
+      "char_end": 161
+    },
+    {
+      "id": "e306",
+      "paper_id": "p28",
+      "page": 2,
+      "quote": "虽然已有文献围绕 “机器人与就业” 展开了丰富的讨论, 但尚未得出一致的结论, 因此有必要进一步研究机器人应用的就业效应。",
+      "quote_zh": null,
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 304,
+      "char_end": 365
+    },
+    {
+      "id": "e307",
+      "paper_id": "p28",
+      "page": 1,
+      "quote": "研究机器人应用对中国区域劳动力市场的 影响及机制。",
+      "quote_zh": null,
+      "field": "research_question",
+      "verified": true,
+      "char_start": 136,
+      "char_end": 161
+    },
+    {
+      "id": "e308",
+      "paper_id": "p28",
+      "page": 7,
+      "quote": "其中, p 和 t 分别表示省份和年份, employmentpt是省份 p 在 t 年的制造业就业水平, 用各省份制造业行业城镇单位就业人数的对数值表示。 robotpt 是省份 p 在 t 年的机器人 应用水平",
+      "quote_zh": null,
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 532,
+      "char_end": 639
+    },
+    {
+      "id": "e309",
+      "paper_id": "p28",
+      "page": 7,
+      "quote": "基于以上分析, 本文选择动态面板数据模型对机器人应用与就业进行因果关系的 识别。",
+      "quote_zh": null,
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 40
+    },
+    {
+      "id": "e310",
+      "paper_id": "p28",
+      "page": 8,
+      "quote": "本文利用 2005 - 2016 年中国行业 - 地区层面的面板数据②, 探究机器人应用对中 国制造业 就 业 的 影 响。",
+      "quote_zh": null,
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 204,
+      "char_end": 266
+    },
+    {
+      "id": "e311",
+      "paper_id": "p28",
+      "page": 1,
+      "quote": "实证结果发现, 机器人应用显著促进中国制造业的就业, 机器人应用水平每 提高 1% , 制造业就业增加 0. 05% ;",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 162,
+      "char_end": 222
+    },
+    {
+      "id": "e312",
+      "paper_id": "p29",
+      "page": 1,
+      "quote": "人机之间：机器人兴起对中国劳动者收入的影响",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 21
+    },
+    {
+      "id": "e313",
+      "paper_id": "p29",
+      "page": 1,
+      "quote": "王永钦 董 雯",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 22,
+      "char_end": 29
+    },
+    {
+      "id": "e314",
+      "paper_id": "p29",
+      "page": 1,
+      "quote": "世界经济 * 2023年第7期",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 759,
+      "char_end": 774
+    },
+    {
+      "id": "e315",
+      "paper_id": "p29",
+      "page": 1,
+      "quote": "世界经济 * 2023年第7期",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 759,
+      "char_end": 774
+    },
+    {
+      "id": "e316",
+      "paper_id": "p29",
+      "page": 1,
+      "quote": "内容提要 本文利用中国城镇住户调查和流动人口动态监测数据，匹配区 域工业机器人渗透度水平，分析了机器人兴起对中国劳动者收入和工资结构的 影响，尤其关注了劳动力市场制度的作用。",
+      "quote_zh": "摘要说明本文使用微观调查与区域机器人渗透度数据，研究机器人对劳动者收入和工资结构的影响，并强调劳动力市场制度。",
+      "field": "abstract",
+      "verified": true,
+      "char_start": 30,
+      "char_end": 117
+    },
+    {
+      "id": "e317",
+      "paper_id": "p29",
+      "page": 28,
+      "quote": "how the rise of robots and AI affects China’s income inequality remains an important open question.",
+      "quote_zh": "机器人及人工智能的兴起如何影响中国收入不平等仍是一个重要的开放问题。",
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 918,
+      "char_end": 1017
+    },
+    {
+      "id": "e318",
+      "paper_id": "p29",
+      "page": 1,
+      "quote": "本文利用中国城镇住户调查和流动人口动态监测数据，匹配区 域工业机器人渗透度水平，分析了机器人兴起对中国劳动者收入和工资结构的 影响，尤其关注了劳动力市场制度的作用。",
+      "quote_zh": "研究问题是机器人应用如何影响劳动者收入和工资结构，并考察劳动力市场制度在其中的作用。",
+      "field": "research_question",
+      "verified": true,
+      "char_start": 35,
+      "char_end": 117
+    },
+    {
+      "id": "e319",
+      "paper_id": "p29",
+      "page": 10,
+      "quote": "其中，被解释变量lincomeU，M 表示t年c城市个人i的工资性收入的对数值，上标U 和 M分别表示以城镇住户调查（UHS）和流动人口动态监测调查数据（CMDS）进行回 归分析。Exposure_CHct表示以中国行业机器人应用数据计算的c城市t年的工业机器 人渗透度，是本文关注的核心解释变量。",
+      "quote_zh": "原文界定被解释变量为个人工资性收入对数，核心解释变量为区域工业机器人渗透度。",
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 167,
+      "char_end": 316
+    },
+    {
+      "id": "e320",
+      "paper_id": "p29",
+      "page": 3,
+      "quote": "采用Bartik工具变量因果关系识别策略",
+      "quote_zh": "原文说明采用Bartik工具变量策略识别因果关系。",
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 226,
+      "char_end": 246
+    },
+    {
+      "id": "e321",
+      "paper_id": "p29",
+      "page": 7,
+      "quote": "2010-2014年中国城镇住户调查（UHS）和 2011-2015年中国流动人口动态监测调查",
+      "quote_zh": "样本包括UHS 2010—2014年和CMDS 2011—2015年调查数据。",
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 606,
+      "char_end": 653
+    },
+    {
+      "id": "e322",
+      "paper_id": "p29",
+      "page": 25,
+      "quote": "研究发现，对于制造业部门劳动者，无论是本地居民还是流动人 口，工业机器人应用对劳动者工资性收入都有显著负面影响；但对于非制造业部门劳动 者，工业机器人应用对本地居民和流动人口工资的影响存在明显差异。",
+      "quote_zh": null,
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 301,
+      "char_end": 400
+    },
+    {
+      "id": "e323",
+      "paper_id": "p29",
+      "page": 18,
+      "quote": "由于本 文数据结构难以在企业层面直接验证机器人应用对利润分享弹性的影响，因此，我 们利用区域层面的生产力冲击验证上述分析。",
+      "quote_zh": null,
+      "field": "limitations",
+      "verified": true,
+      "char_start": 713,
+      "char_end": 774
+    },
+    {
+      "id": "e324",
+      "paper_id": "p30",
+      "page": 1,
+      "quote": "人工智能、企业市场势力与劳动收入份额",
+      "quote_zh": null,
+      "field": "title",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 18
+    },
+    {
+      "id": "e325",
+      "paper_id": "p30",
+      "page": 1,
+      "quote": "何小钢 毛莘娅*",
+      "quote_zh": null,
+      "field": "authors",
+      "verified": true,
+      "char_start": 19,
+      "char_end": 27
+    },
+    {
+      "id": "e326",
+      "paper_id": "p30",
+      "page": 1,
+      "quote": "劳动经济研究 2025年第13卷第5期",
+      "quote_zh": null,
+      "field": "year",
+      "verified": true,
+      "char_start": 819,
+      "char_end": 838
+    },
+    {
+      "id": "e327",
+      "paper_id": "p30",
+      "page": 1,
+      "quote": "劳动经济研究 2025年第13卷第5期",
+      "quote_zh": null,
+      "field": "venue",
+      "verified": true,
+      "char_start": 819,
+      "char_end": 838
+    },
+    {
+      "id": "e328",
+      "paper_id": "p30",
+      "page": 1,
+      "quote": "内容提要 利用BERT模型构建企业人工智能技术指标，本文系统考察了人工智能技术对 劳动收入份额的影响效应及其作用机制。",
+      "quote_zh": "摘要说明本文用BERT模型构建企业AI指标，考察AI技术对劳动收入份额的影响及机制。",
+      "field": "abstract",
+      "verified": true,
+      "char_start": 28,
+      "char_end": 87
+    },
+    {
+      "id": "e329",
+      "paper_id": "p30",
+      "page": 3,
+      "quote": "现有文献虽从技术进步的视角 出发，揭示了企业市场势力增强引起的劳动收入份额下降，但尚未聚焦于人工智能这 一新兴技术领域。",
+      "quote_zh": "作者指出既有研究未聚焦人工智能这一新兴技术领域。",
+      "field": "literature_gap",
+      "verified": true,
+      "char_start": 203,
+      "char_end": 263
+    },
+    {
+      "id": "e330",
+      "paper_id": "p30",
+      "page": 8,
+      "quote": "基于此，本文提出研究假设：在其他条件不变的情况下，人工智能技术应用能够 提高企业市场势力，进而降低企业劳动收入份额。",
+      "quote_zh": "研究假设体现AI技术通过提高企业市场势力进而降低劳动收入份额的机制框架。",
+      "field": "core_variables_framework",
+      "verified": true,
+      "char_start": 0,
+      "char_end": 58
+    },
+    {
+      "id": "e331",
+      "paper_id": "p30",
+      "page": 8,
+      "quote": "本文采用面板固定效应模型检验人工智能技术对企业劳动收入份额的影响：",
+      "quote_zh": "方法为面板固定效应模型。",
+      "field": "theory_method",
+      "verified": true,
+      "char_start": 71,
+      "char_end": 104
+    },
+    {
+      "id": "e332",
+      "paper_id": "p30",
+      "page": 8,
+      "quote": "本文使用的数据主要包括2012-2022年中国A股上市公司数据及专利数据",
+      "quote_zh": "样本为2012-2022年中国A股上市公司数据与专利数据。",
+      "field": "sample_data",
+      "verified": true,
+      "char_start": 440,
+      "char_end": 476
+    },
+    {
+      "id": "e333",
+      "paper_id": "p30",
+      "page": 1,
+      "quote": "研究发现，人工智能技术通过提升企业市场势力， 强化了企业的收入分配主导权，导致劳动收入份额下降。",
+      "quote_zh": "主要结论为AI技术经由企业市场势力提升而降低劳动收入份额。",
+      "field": "main_findings",
+      "verified": true,
+      "char_start": 87,
+      "char_end": 135
+    }
+  ],
+  "stats": {
+    "submitted": 389,
+    "verified": 333
+  }
+}

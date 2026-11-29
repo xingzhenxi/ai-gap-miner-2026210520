@@ -26,6 +26,7 @@ const FIELD_DEFS = [
   'year',
   'venue',
   'abstract',
+  'literature_gap',
   'research_question',
   'core_variables_framework',
   'theory_method',
@@ -161,7 +162,7 @@ async function extractOnePaper(task, paper, config, budget, signal, isMock, onWa
           { role: 'system', content: PROMPTS.extract },
           { role: 'user', content: JSON.stringify(userInput) }
         ],
-        maxTokens: 5000,
+        maxTokens: 16000,
         temperature: 0.2,
         timeoutMs: 120000,
         signal,
@@ -588,7 +589,7 @@ async function runTask(task, options) {
           { role: 'system', content: PROMPTS.gaps },
           { role: 'user', content: JSON.stringify(gapsInput) }
         ],
-        maxTokens: 5000,
+        maxTokens: 12000,
         temperature: 0.2,
         timeoutMs: 120000,
         signal: signalRef,
@@ -679,7 +680,7 @@ async function runTask(task, options) {
           { role: 'system', content: PROMPTS.topics },
           { role: 'user', content: JSON.stringify(topicsInput) }
         ],
-        maxTokens: 5000,
+        maxTokens: 16000,
         temperature: 0.2,
         timeoutMs: 120000,
         signal: signalRef,

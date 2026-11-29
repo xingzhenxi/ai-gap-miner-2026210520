@@ -11,6 +11,7 @@
     year: '年份',
     venue: '期刊/会议',
     abstract: '摘要',
+    literature_gap: '既有研究不足',
     research_question: '研究问题',
     core_variables_framework: '核心变量/理论框架',
     theory_method: '理论/方法',
